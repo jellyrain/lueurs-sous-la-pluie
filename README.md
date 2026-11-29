@@ -1,4 +1,10 @@
 
+# Lueurs Sous La Pluie
+
+雨中的微光，jellyrain 的个人博客。[访问博客](https://jellyrain.github.io/lueurs-sous-la-pluie/)
+
+本站使用 Firefly 主题。以下为上游主题说明。
+
 <img src="./docs/images/1131.png" width = "350" height = "500" alt="Firefly" align=right />
 
 <div align="center">

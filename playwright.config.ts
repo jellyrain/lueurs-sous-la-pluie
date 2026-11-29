@@ -1,7 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
+import { siteConfig } from "./src/config/siteConfig";
 
 const port = 4336;
-const baseURL = `http://127.0.0.1:${port}`;
+const baseURL = `http://127.0.0.1:${port}${new URL(siteConfig.site_url).pathname}`;
 
 export default defineConfig({
 	testDir: "src/components/features",
