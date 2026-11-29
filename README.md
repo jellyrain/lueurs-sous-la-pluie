@@ -1,5 +1,7 @@
 # Lueurs Sous La Pluie
 
+<img src="public/favicon/notebook-girl-180.png" width="112" height="112" alt="抱着蓝色笔记本眨眼的银发少女">
+
 雨中的微光，jellyrain 的个人博客。[阅读博客](https://jellyrain.github.io/lueurs-sous-la-pluie/)
 
 ## 写作与发布
