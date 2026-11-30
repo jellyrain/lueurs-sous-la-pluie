@@ -65,6 +65,7 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const showLicense = licenseConfig.enable && entry.data.showLicense;
 const { Content, headings } = await render(entry);
 
 const { remarkPluginFrontmatter } = await render(entry);
@@ -503,7 +504,7 @@ const seriesData = await getSeriesPosts(entry);
           }
 
           {
-            licenseConfig.enable && (
+            showLicense && (
               <License
                 title={entry.data.title}
                 id={entry.id}
@@ -593,7 +594,7 @@ const seriesData = await getSeriesPosts(entry);
           }
 
           {
-            licenseConfig.enable && (
+            showLicense && (
               <License
                 title={entry.data.title}
                 id={entry.id}

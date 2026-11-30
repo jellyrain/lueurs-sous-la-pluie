@@ -3,7 +3,7 @@ import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import { getCategoryUrl } from "@utils/url-utils";
 
-// // Retrieve posts and sort them by publication date
+// 同一发布时间的系列文章按章节顺序显示，避免批量迁移后落回文件名顺序。
 async function getRawSortedPosts() {
 	const allBlogPosts = await getCollection("posts", ({ data }) => {
 		return import.meta.env.PROD ? data.draft !== true : true;
@@ -14,27 +14,52 @@ async function getRawSortedPosts() {
 		if (a.data.pinned && !b.data.pinned) return -1;
 		if (!a.data.pinned && b.data.pinned) return 1;
 
-		// 如果置顶状态相同，则按发布日期排序
-		const dateA = new Date(a.data.published);
-		const dateB = new Date(b.data.published);
-		return dateA > dateB ? -1 : 1;
+		const dateDifference =
+			b.data.published.getTime() - a.data.published.getTime();
+		if (dateDifference !== 0) return dateDifference;
+
+		// 先固定系列分组的次序，再比较章节，确保混合多个系列时排序仍然一致。
+		const seriesA = a.data.series.trim();
+		const seriesB = b.data.series.trim();
+		const groupA = seriesA ? `series:${seriesA}` : `post:${a.id}`;
+		const groupB = seriesB ? `series:${seriesB}` : `post:${b.id}`;
+		return (
+			groupA.localeCompare(groupB) ||
+			sortBySeriesOrder(a, b) ||
+			a.id.localeCompare(b.id)
+		);
 	});
 	return sorted;
 }
 
 export async function getSortedPosts(): Promise<CollectionEntry<"posts">[]> {
 	const sorted = await getRawSortedPosts();
+	setPostNavigation(sorted);
 
-	for (let i = 1; i < sorted.length; i++) {
-		sorted[i].data.nextSlug = sorted[i - 1].id;
-		sorted[i].data.nextTitle = sorted[i - 1].data.title;
+	const seriesGroups = new Map<string, CollectionEntry<"posts">[]>();
+	for (const post of sorted) {
+		const name = post.data.series.trim();
+		if (!name) continue;
+		if (!seriesGroups.has(name)) seriesGroups.set(name, []);
+		seriesGroups.get(name)?.push(post);
 	}
-	for (let i = 0; i < sorted.length - 1; i++) {
-		sorted[i].data.prevSlug = sorted[i + 1].id;
-		sorted[i].data.prevTitle = sorted[i + 1].data.title;
+	for (const posts of seriesGroups.values()) {
+		setPostNavigation(posts.sort(sortBySeriesOrder));
 	}
 
 	return sorted;
+}
+
+function setPostNavigation(posts: CollectionEntry<"posts">[]): void {
+	for (let index = 0; index < posts.length; index++) {
+		const previous = posts[index - 1];
+		const next = posts[index + 1];
+		// 现有文章模板将 next* 渲染为左箭头，prev* 渲染为右箭头。
+		posts[index].data.nextSlug = previous?.id;
+		posts[index].data.nextTitle = previous?.data.title;
+		posts[index].data.prevSlug = next?.id;
+		posts[index].data.prevTitle = next?.data.title;
+	}
 }
 export type PostForList = {
 	id: string;

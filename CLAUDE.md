@@ -54,6 +54,12 @@ Scroll-linked work in `src/utils/` is rAF-throttled and must stay cheap on mobil
 
 ### Content Collections
 
+For article prose, follow the [article writing guidelines](AGENTS.md#article-writing).
+
+For article cover illustrations, follow the [cover art guide](docs/cover-art/README.md) and use its two image references.
+
+When migrating old notes or reconciling migration progress, use the [migration handoff](docs/learn-migration.md).
+
 Defined in `src/content.config.ts`:
 - `posts` — blog posts (`.md`/`.mdx`) with frontmatter: title, published, tags, category, draft, pinned, password, comment, etc.
 - `spec` — special pages (about, guestbook)

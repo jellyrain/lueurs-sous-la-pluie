@@ -626,7 +626,7 @@ onMount(() => {
 });
 
 $effect(() => {
-	if (hue || hue === 0) {
+	if (showThemeColor && (hue || hue === 0)) {
 		setHue(hue);
 	}
 });

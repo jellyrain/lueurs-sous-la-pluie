@@ -191,6 +191,14 @@
     border: none;
     word-break: break-word;
 
+    &[align="center"] {
+      text-align: center;
+    }
+
+    &[align="right"] {
+      text-align: right;
+    }
+
     &:not(:last-child) {
       border-right: 1px solid var(--line-color);
     }

@@ -347,6 +347,7 @@ const ogImageAlt = propsOgImageAlt ?? pageTitle;
       define:vars={{
         PAGE_WIDTH,
         configHue,
+        isHueSwitchable: displaySettingsConfig.themeColorSwitchable,
         defaultMode: siteConfig.themeColor.defaultMode ?? "light",
         defaultWallpaperMode: backgroundWallpaper.mode,
         isWallpaperSwitchable:
@@ -399,8 +400,7 @@ const ogImageAlt = propsOgImageAlt ?? pageTitle;
         isDark ? darkTheme : lightTheme
       );
 
-      // Load the hue from local storage
-      const hue = localStorage.getItem("hue") || configHue;
+      const hue = (isHueSwitchable && localStorage.getItem("hue")) || configHue;
       document.documentElement.style.setProperty("--hue", hue);
       // 首帧先匹配深浅背景，BrowserChrome 随后同步实际计算后的主题底色。
       const browserThemeMeta = document.querySelector('meta[name="theme-color"]');
