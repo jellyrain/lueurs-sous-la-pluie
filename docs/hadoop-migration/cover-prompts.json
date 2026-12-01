@@ -45,14 +45,40 @@
       "title": "HDFS：在命令行上传、查询与整理文件",
       "scene": "图书馆柜台，一位短发女孩将书放进传递篮，另一位打开架上的对应格子检查入库卡",
       "prompt": "为《HDFS：在命令行上传、查询与整理文件》画一张独立的原创日系 galgame 日常剧情插画，作为技术教程的视觉隐喻。场景动作：图书馆柜台，一位短发女孩将书放进传递篮，另一位打开架上的对应格子检查入库卡。人物目光落在手边关键物件，神情自然、专注且有彼此互动。采用与文章相关的具体日常动作，不要服务器、屏幕或技术图解。第一张参考图只决定画风：细而柔和的暖棕线条、通透眼睛、轻染脸颊、发丝细碎暖光，灯光照亮脸与手，背光透出灰紫或冷蓝，衣料与纸张木材质感细腻，背景比人物安静。场景人物的发型服装按主题重新设计，不照搬参考角色。第二张参考图决定主体大小和横向3:2构图，目标1536×1024，脸、手和能读懂动作的关键道具在中间七成，物件不能缩成一个点，两侧留环境。画面铺满，无标题、可读文字、标志、水印、拼贴或游戏界面。",
-      "cover": "src/content/posts/hdfs/images/commands-cover.webp"
+      "cover": "src/content/posts/hdfs/images/commands-cover.webp",
+      "repairs": [
+        {
+          "date": "2026-12-01",
+          "issue": "右侧人物同时持索引卡、翻抽屉内卡片并扶抽屉上沿，出现第三只手。",
+          "instruction": "Edit the THIRD reference image, the HDFS command-line article cover. The FIRST reference is the required galgame style guide, the SECOND is the required quality/composition example. Preserve the third image's two girls, faces, hair, detailed outfits, warm archive room, cool dusk windows, wooden index drawers, basket of books, lamp, flowers, overall framing, 3:2 landscape and 1536x1024 quality. Correct a definite anatomy error ONLY: the light-haired girl on the right currently has THREE hands: one holding an index card at chest level, one leafing through cards in the open drawer, and an extra upper hand gripping the drawer's top edge. Remove the entire extra upper hand AND its extra forearm/branching arm, filling the area naturally with archive cabinet background and the correct sweater silhouette. She must have EXACTLY TWO anatomically continuous arms and TWO hands: one holds the small index card at chest height, the other reaches forward and sorts the cards inside the open drawer. Each arm must connect shoulder to elbow to single wrist without branches. Keep the dark-haired girl on the left holding a book over the basket, with no extra limbs. Natural five-finger hands with appropriate occlusion; no duplicated fingers, floating hands, extra wrists, or impossible joints. Preserve the original illustration style and all unrelated details; no added text, logos or watermark.",
+          "references": [
+            "docs/cover-art/style-reference.png",
+            "docs/cover-art/git-history-sample.png",
+            "src/content/posts/hdfs/images/commands-cover.webp"
+          ],
+          "result": "已放大复核，额外手臂已移除，手部来源与遮挡合理。"
+        }
+      ]
     },
     {
       "file": "src/content/posts/hdfs/java-api.md",
       "title": "HDFS：用 Java 操作文件系统",
       "scene": "午后档案室，一位女孩用索引册找到抽屉并递出文件袋，另一位在桌上核对袋中的内容",
       "prompt": "为《HDFS：用 Java 操作文件系统》画一张独立的原创日系 galgame 日常剧情插画，作为技术教程的视觉隐喻。场景动作：午后档案室，一位女孩用索引册找到抽屉并递出文件袋，另一位在桌上核对袋中的内容。人物目光落在手边关键物件，神情自然、专注且有彼此互动。采用与文章相关的具体日常动作，不要服务器、屏幕或技术图解。第一张参考图只决定画风：细而柔和的暖棕线条、通透眼睛、轻染脸颊、发丝细碎暖光，灯光照亮脸与手，背光透出灰紫或冷蓝，衣料与纸张木材质感细腻，背景比人物安静。场景人物的发型服装按主题重新设计，不照搬参考角色。第二张参考图决定主体大小和横向3:2构图，目标1536×1024，脸、手和能读懂动作的关键道具在中间七成，物件不能缩成一个点，两侧留环境。画面铺满，无标题、可读文字、标志、水印、拼贴或游戏界面。",
-      "cover": "src/content/posts/hdfs/images/java-api-cover.webp"
+      "cover": "src/content/posts/hdfs/images/java-api-cover.webp",
+      "repairs": [
+        {
+          "date": "2026-12-01",
+          "issue": "左侧人物有三只手：两手拿文件袋，第三只手指账本。",
+          "instruction": "Use case: precise-object-edit. 修复第三张图片（编辑目标：《HDFS：用 Java 操作文件系统》的现有封面）中的人物肢体错误。第一张仅作线条、光色参考，第二张仅作横向构图与主体大小参考；第三张才是要修改的原图。严格保留第三张图的两位原创女孩、面容、服装、档案室、账本、文件抽屉、琥珀灯光和蓝紫窗光、3:2 1536×1024 构图。左侧深发女孩现在有三只手：两手拿文件袋，又有一只手指账本。把左侧女孩的双臂整体改成清楚而简单的递文件袋动作：一只手托住文件袋左下边缘，另一只手扶住右上边缘，恰好两只手；彻底移除指向桌上账本的多余手掌和整段多余手臂，用自然的衣料、书页和桌面补全。两条手臂从各自肩膀经上臂、肘、前臂连接到对应手腕，袖口、手腕不能分叉，不能有凭空冒出的手。右侧浅发女孩保留两只手拿纸张的动作。全图两个人一共四只自然的手，手指数量、拇指方向、抓握和遮挡正确，不要靠裁出画面掩盖错误。只修复肢体与必要的相邻遮挡，保留细柔暖棕线条与原图日系galgame质感，无文字、标志、水印。",
+          "references": [
+            "docs/cover-art/style-reference.png",
+            "docs/cover-art/git-history-sample.png",
+            "src/content/posts/hdfs/images/java-api-cover.webp"
+          ],
+          "result": "已放大复核，额外手臂已移除，手部来源与遮挡合理。"
+        }
+      ]
     },
     {
       "file": "src/content/posts/hdfs/read-write.md",
@@ -262,7 +288,20 @@
       "title": "Hive：区分全局排序、局部排序与分发",
       "scene": "画室长桌，两位女孩先把画稿分到几个托盘并在盘内排好，随后把所有画稿合成一条连续序列",
       "prompt": "为《Hive：区分全局排序、局部排序与分发》画一张独立的原创日系 galgame 日常剧情插画，作为技术教程的视觉隐喻。场景动作：画室长桌，两位女孩先把画稿分到几个托盘并在盘内排好，随后把所有画稿合成一条连续序列。人物目光落在手边关键物件，神情自然、专注且有彼此互动。采用与文章相关的具体日常动作，不要服务器、屏幕或技术图解。第一张参考图只决定画风：细而柔和的暖棕线条、通透眼睛、轻染脸颊、发丝细碎暖光，灯光照亮脸与手，背光透出灰紫或冷蓝，衣料与纸张木材质感细腻，背景比人物安静。场景人物的发型服装按主题重新设计，不照搬参考角色。第二张参考图决定主体大小和横向3:2构图，目标1536×1024，脸、手和能读懂动作的关键道具在中间七成，物件不能缩成一个点，两侧留环境。画面铺满，无标题、可读文字、标志、水印、拼贴或游戏界面。",
-      "cover": "src/content/posts/hive/images/sorting-cover.webp"
+      "cover": "src/content/posts/hive/images/sorting-cover.webp",
+      "repairs": [
+        {
+          "date": "2026-12-01",
+          "issue": "右侧人物已用两只手拿卡片和指向托盘，右下角又出现一只整理照片的手及袖口。",
+          "instruction": "Edit the THIRD reference image, the Hive sorting article cover. Reference ONE is the mandatory galgame art style reference, reference TWO is the mandatory composition/quality example. Keep the third image's two girls, faces, hairstyles, clothing, workshop, art prints, three wooden sorting trays, sequential landscape postcards across the foreground, warm lamp and cool windows, 3:2 landscape 1536x1024. Fix a definite EXTRA HAND: the light-haired girl on the right already has one hand holding the orange autumn card and the other pointing inside the right tray, but there is a THIRD disconnected hand and sweater sleeve at the lower-right foreground, touching the final blue postcard. Completely REMOVE this extra lower-right hand, wrist, sleeve and any associated arm fabric at the image edge. Reconstruct the wooden tabletop and the postcard edge behind that removed hand naturally; retain all the postcard row without a hand touching its end. The right girl must have exactly TWO hands, both already present at upper table height: holding the orange card and pointing into the tray. The left girl's two hands remain holding cards and pointing at the first foreground postcard. Exactly two people, four hands total, continuous shoulder-elbow-wrist connections, plausible five-finger anatomy and occlusion. Preserve the existing style, composition and all unrelated details. No new people, limbs, text, watermark or logos.",
+          "references": [
+            "docs/cover-art/style-reference.png",
+            "docs/cover-art/git-history-sample.png",
+            "src/content/posts/hive/images/sorting-cover.webp"
+          ],
+          "result": "已放大复核，额外手臂已移除，手部来源与遮挡合理。"
+        }
+      ]
     },
     {
       "file": "src/content/posts/hive/joins.md",
@@ -332,7 +371,20 @@
       "title": "ZooKeeper：部署三节点集群并检查状态",
       "scene": "雨后校园社团室，三位女孩把各自独有图案的名牌放入三座小屋模型，再一起核对连接小路是否完整",
       "prompt": "为《ZooKeeper：部署三节点集群并检查状态》画一张独立的原创日系 galgame 日常剧情插画，作为技术教程的视觉隐喻。场景动作：雨后校园社团室，三位女孩把各自独有图案的名牌放入三座小屋模型，再一起核对连接小路是否完整。人物目光落在手边关键物件，神情自然、专注且有彼此互动。采用与文章相关的具体日常动作，不要服务器、屏幕或技术图解。第一张参考图只决定画风：细而柔和的暖棕线条、通透眼睛、轻染脸颊、发丝细碎暖光，灯光照亮脸与手，背光透出灰紫或冷蓝，衣料与纸张木材质感细腻，背景比人物安静。场景人物的发型服装按主题重新设计，不照搬参考角色。第二张参考图决定主体大小和横向3:2构图，目标1536×1024，脸、手和能读懂动作的关键道具在中间七成，物件不能缩成一个点，两侧留环境。画面铺满，无标题、可读文字、标志、水印、拼贴或游戏界面。",
-      "cover": "src/content/posts/zookeeper/images/setup-cover.webp"
+      "cover": "src/content/posts/zookeeper/images/setup-cover.webp",
+      "repairs": [
+        {
+          "date": "2026-12-01",
+          "issue": "右侧人物同时托腮、拿雪花牌、指向模型，出现三只手。",
+          "instruction": "Edit the THIRD reference image, the ZooKeeper cluster setup article cover. Reference ONE supplies the mandatory galgame visual style and reference TWO the required quality/composition guide. Preserve the third image's three girls, faces, hair, outfits, workshop, three miniature cottages connected by paths, cherry blossom and snowflake and paw badges, lamp and flowers, warm indoor light and cool blue windows, framing and 3:2 landscape 1536x1024. Correct the rightmost blonde girl's THREE-HAND anatomy. She currently has a hand supporting her cheek, a hand placing the snowflake badge on the blue cottage, AND an extra large pointing hand and sweater forearm at the lower right. REMOVE the whole extra pointing hand, wrist, forearm and its lower-right sweater cuff/extra sleeve. Naturally reconstruct the cottage model, tiny path/garden and wooden tabletop where that extra arm was. Keep the girl's normal TWO arms: one supports her cheek, the other holds the snowflake badge over the blue cottage. Each of these must have one shoulder, one elbow and one wrist, no branching limbs. Leave the other girls' hands placing their badges, with any concealed arms remaining concealed. Exactly three people with no extra hands. Natural five-finger anatomy and plausible occlusion. Preserve all unrelated details and original art style, no text, logos or watermark.",
+          "references": [
+            "docs/cover-art/style-reference.png",
+            "docs/cover-art/git-history-sample.png",
+            "src/content/posts/zookeeper/images/setup-cover.webp"
+          ],
+          "result": "已放大复核，额外手臂已移除，手部来源与遮挡合理。"
+        }
+      ]
     }
   ]
 }
