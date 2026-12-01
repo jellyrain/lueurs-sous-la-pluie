@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-01",
+  "method": "全部30张逐张打开原始1536×1024 PNG目视检查，再转换为WebP。追溯可见手掌、手腕、前臂与肩部，检查额外肢体、明显多指、握持、遮挡及可读文字；不是自动解剖验证。",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "results": [
+    {
+      "key": "linux/intro",
+      "file": "src/content/posts/linux/images/intro-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "72ab130dad387dba7dfd93ea7b65e299b267dc42b1f020ddcfaa2d5b752e84d8",
+      "bytes": 418740,
+      "status": "pass",
+      "note": "两侧手臂各握导览图一边，腕部接袖口；无额外手掌。",
+      "webpSha256": "d93b5d89dea390dd02e910389ea37893aa1353ab1cb5629c5f89413a5381e9cf"
+    },
+    {
+      "key": "linux/paths",
+      "file": "src/content/posts/linux/images/paths-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "0770ef311652352414719b61b4094c3762bf171d82776af83c2cd1995df1dfd7",
+      "bytes": 379454,
+      "status": "pass",
+      "note": "一手指向模型通道，另一手托住底边；两条手臂连接独立，握持遮挡合理。",
+      "webpSha256": "867e559957ecc8b52f7bf168bf01f2f105f75d2d5c4b41828b03f1fd1e955a8d"
+    },
+    {
+      "key": "linux/files",
+      "file": "src/content/posts/linux/images/files-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "3baa5e44d6b272d3a20803304c9bf62717ce78fbefd505ade1b5a1536554ada5",
+      "bytes": 405370,
+      "status": "pass",
+      "note": "两手分别托住信封堆左右边缘，均能追溯至袖口与肩部。",
+      "webpSha256": "53c5b31c80bef36771869a8c6c5d695d4b4352c6f2f76d9c2aa88b22c68795a5"
+    },
+    {
+      "key": "linux/reading",
+      "file": "src/content/posts/linux/images/reading-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "8e9a56aa216260289fac8dd303fc7a2045362bac9612433f18e784e0313f31c4",
+      "bytes": 434988,
+      "status": "pass",
+      "note": "一手握放大镜，一手扶账册，手指与道具遮挡合理。",
+      "webpSha256": "2e0dc65d78c7c87ed8426b9bccffd4b82384818c730e420e7ba7e73911160132"
+    },
+    {
+      "key": "linux/finding",
+      "file": "src/content/posts/linux/images/finding-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "7f0c82e26b371e593fc04b97e073b57b477f5bf9ecc714428b252239c1f8b96e",
+      "bytes": 430370,
+      "status": "pass",
+      "note": "一手捏卡片上边，另一手扶抽屉前缘；没有分叉袖口或漂浮手掌。",
+      "webpSha256": "7d63cace7f0d990718f236d9b4ec491c4512a6eacc0d5e9ad10e4347ef1317e1"
+    },
+    {
+      "key": "linux/archives",
+      "file": "src/content/posts/linux/images/archives-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "96485dc9fe94ed0b181c660a6e5f051495893733f31ed7189850c61323fe535b",
+      "bytes": 402970,
+      "status": "pass",
+      "note": "双手整理盒上丝带，手掌各自接到一侧前臂，未见多余肢体。",
+      "webpSha256": "885ccc180fa73684cebb230b8681eb4fe1bf62cd75d12cfad979c227554a31d9"
+    },
+    {
+      "key": "linux/vim",
+      "file": "src/content/posts/linux/images/vim-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "59c34c273c009794151e932453a7a88277fb5c8182a06af8bc3178ff658f864d",
+      "bytes": 407888,
+      "status": "pass",
+      "note": "一手握橡皮，另一手压画纸，两臂位置与动作连贯。",
+      "webpSha256": "ffc6eb5d70c32831a5497454188846fcada12450014c9dc65c70082c79ba7d45"
+    },
+    {
+      "key": "linux/users",
+      "file": "src/content/posts/linux/images/users-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "decc5b69939eee3083ce596ed9c1a58282c5881718bd2ddb0473b2b7b2b75310",
+      "bytes": 438500,
+      "status": "pass",
+      "note": "一手捏钥匙，另一手扶钥匙板顶边；肩部虽有披肩遮挡，双臂走向可辨。",
+      "webpSha256": "ca46208e2b8979b260d1e7f4418d828368a2fbb79b419ed3c440cad2713e9e4d"
+    },
+    {
+      "key": "linux/permissions",
+      "file": "src/content/posts/linux/images/permissions-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "c1a32de15e2c89492910c720d44b92f066c785fb668f25d41eac6b7e0cd94b3b",
+      "bytes": 427302,
+      "status": "pass",
+      "note": "一手扶锁体，另一手靠锁扣操作；两手连接各自袖口，锁具遮挡可解释。",
+      "webpSha256": "d5a204b2d22c1c123fb29a137104326d9ece712c27bef089c28557a3f8b8a406"
+    },
+    {
+      "key": "linux/processes",
+      "file": "src/content/posts/linux/images/processes-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "82211397e52129c080d1bb5196540d330d3f9c7d2bf5810a4a814222d3d1bb5c",
+      "bytes": 423562,
+      "status": "pass",
+      "note": "一手靠近音乐盒摇柄，另一手落在桌面，两条前臂独立。",
+      "webpSha256": "c255af162b45e971c008e7abf8468d1000f85673b9bdcbe859d041bd3e47cfd3"
+    },
+    {
+      "key": "linux/storage",
+      "file": "src/content/posts/linux/images/storage-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "858594bf5935536eb9f3e19a7bdef1ba87154c54766438f7408006eabd2532e9",
+      "bytes": 438720,
+      "status": "pass",
+      "note": "一手握盒盖前边，另一手扶盒身，盒体前后的手指遮挡合理。",
+      "webpSha256": "ef6f5439377724a3357dfee6972135d7c8d1d7d8e456fdbeb6668dfec77a3787"
+    },
+    {
+      "key": "linux/scheduled",
+      "file": "src/content/posts/linux/images/scheduled-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "f0f5fce343072332f7f4929f9858c52dadff9f669a8298ab8d2fc245cb300ebf",
+      "bytes": 363490,
+      "status": "pass",
+      "note": "一手按星形图钉，另一手扶框顶，手指数量与握持姿势无明显异常。",
+      "webpSha256": "ccf59321390553d11ffb47006ab4f9b469e9347d816102d37b1fc719e162d48a"
+    },
+    {
+      "key": "linux/network",
+      "file": "src/content/posts/linux/images/network-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "0832b76662eedbfdcd542c8335deffdac4c358a37388dfe173f9ed8d59ac8f12",
+      "bytes": 400740,
+      "status": "pass",
+      "note": "双手在桌面整理绳结，手指与绳子的交叠合理。",
+      "webpSha256": "3a857cd22a7b538465cf293ccdd9af82185c1753349b979c2163b03920361a85"
+    },
+    {
+      "key": "linux/services",
+      "file": "src/content/posts/linux/images/services-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "e0b7d591db27b34a67d8557efab48caca1d9faeca7ce4d10251b02c3a2b6e2b2",
+      "bytes": 375050,
+      "status": "pass",
+      "note": "一手操作开关，另一手扶舞台模型底座；两臂连接与遮挡合理。",
+      "webpSha256": "557d62f4bd4d82c8d0beaca435720c1b02d9c79ef015f4e3d5c598d2089f9004"
+    },
+    {
+      "key": "linux/packages",
+      "file": "src/content/posts/linux/images/packages-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "aef8989511a9b454825af88db269a1af47a106b19da70e0cb69987f32de78132",
+      "bytes": 403114,
+      "status": "pass",
+      "note": "一手扶盒盖，另一手拿说明图，双腕分别接袖口，没有额外肢体。",
+      "webpSha256": "9593997d171c11fd8cfbeb7da23dc66a1048131de727dc57e026b81d7c16370e"
+    },
+    {
+      "key": "linux/configuration",
+      "file": "src/content/posts/linux/images/configuration-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "31114c432078adc612bf61ab255afbeb05c2a02ca9b8794146b445744e336e34",
+      "bytes": 448078,
+      "status": "pass",
+      "note": "双手各靠一侧水管接头，手腕与前臂连续，没有第三手。",
+      "webpSha256": "2ae4e52d166d356f5f48ad1980b86021cd2a6b50ba23e4d057fa1014e6e7222e"
+    },
+    {
+      "key": "linux/firewall",
+      "file": "src/content/posts/linux/images/firewall-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "b1f57ece8b7eee15cfbeee4b7b4798120d8dee3853693988b00b07b9c56d4b7e",
+      "bytes": 493962,
+      "status": "pass",
+      "note": "一手抱花盆，另一手握门把，双臂各从一侧肩部伸出。",
+      "webpSha256": "7eab676920932356e0c3dff20a09a94113a0fd6997b8d3fb6699cc90a4fe325f"
+    },
+    {
+      "key": "shell/executing",
+      "file": "src/content/posts/shell/images/executing-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "cdc052a1a55bf6d2b03ab34920e49254ed45bcb5653d5d4c47e657df2b1250ae",
+      "bytes": 389858,
+      "status": "pass",
+      "note": "一手引导音乐盒纸带，一手扶盒盖；两腕各接一条前臂，无额外手掌。",
+      "webpSha256": "8e01db0c2d7d549683035f5034db03e56d9852b86522220f2f199b6fe5013d3a"
+    },
+    {
+      "key": "shell/variables",
+      "file": "src/content/posts/shell/images/variables-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "8141ee0f4703e19cb81fb49ac924d537bcbd4ef2e252fd3e13194fa2b9599983",
+      "bytes": 435988,
+      "status": "pass",
+      "note": "一手牵丝带，一手扶玻璃罐，手腕、袖口与肩部走向连贯。",
+      "webpSha256": "9630e6b032d8e260bbdf34c2220ef597506df22b93d7c618ee87d4123aa30a24"
+    },
+    {
+      "key": "shell/parameters",
+      "file": "src/content/posts/shell/images/parameters-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "9f89458793a138f41d784ce6b9814914a906065df81fb17cb6ea3c3fddaf26a8",
+      "bytes": 382458,
+      "status": "pass",
+      "note": "一手将卡片放入分格盒，一手握其余卡片，双臂和抓握关系清楚。",
+      "webpSha256": "c6ab42cee67eff85d4a1dd0598528b2bbfcfdd83bed79f869ef1315526f5aed5"
+    },
+    {
+      "key": "shell/expansions",
+      "file": "src/content/posts/shell/images/expansions-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "4c5cadab1ee6e3817f300b52e3777bc7a69ce7cdcb32b45a6107150e2daaeacd",
+      "bytes": 428322,
+      "status": "pass",
+      "note": "双手各按住软尺一端，两侧袖口和前臂独立，未见多余手指。",
+      "webpSha256": "2d1993922279606d0c6e0aae66abacb42af228a1169199350c08625e38ec271b"
+    },
+    {
+      "key": "shell/control",
+      "file": "src/content/posts/shell/images/control-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "4df402a9d27af8ac140370b768eaf4b19e4baad9cbfbf99577337d9a3b3718b3",
+      "bytes": 377282,
+      "status": "pass",
+      "note": "一手操作分流拨片，一手扶木轨底板，手指与木件交叠合理。",
+      "webpSha256": "f6f928b3852c895576751f9c4de16407edccaaefd6f8764c2b07ca9493315ff2"
+    },
+    {
+      "key": "shell/functions",
+      "file": "src/content/posts/shell/images/functions-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "04582f933ccaa3c41e2ca36cfa1961e8530f1afc5a9b648ec69af76ab2cb3fd7",
+      "bytes": 402028,
+      "status": "pass",
+      "note": "双手各扶模具一侧，每只手都能沿前臂追溯到肩部。",
+      "webpSha256": "dd45606ec0f5206194e18bfeeb261dc324935a66d2524148838b013027b55ec6"
+    },
+    {
+      "key": "shell/streams",
+      "file": "src/content/posts/shell/images/streams-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "70e139a440067bd065139ff1f2598ed255d0848a0b870e84c50160ffaa8819df",
+      "bytes": 436652,
+      "status": "pass",
+      "note": "一手倾斜玻璃杯，一手扶纸漏斗，双腕和容器的遮挡可解释。",
+      "webpSha256": "657653b8efa80b88996e08ac0b7444788cfc1ef6ac9b39b5a0e745d19f4896d9"
+    },
+    {
+      "key": "shell/automation",
+      "file": "src/content/posts/shell/images/automation-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "0d45dff2c9a3cf9cbc9f19df2dcc4caa9f5045b9eb2917ba7a02b6fab92a0e92",
+      "bytes": 381314,
+      "status": "pass",
+      "note": "一手收起试色纸，一手扶盒盖，双臂独立，未见第三手。",
+      "webpSha256": "5c4465f070e58fc4546a09fa7465b9895251b05220ec5d14a8e5511f35094c37"
+    },
+    {
+      "key": "shell/columns",
+      "file": "src/content/posts/shell/images/columns-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "e468d1ce39a660085e58275c19dec781a2ec097f098cd78c7081c361835417da",
+      "bytes": 388924,
+      "status": "pass",
+      "note": "双手整理卡片堆，腕部接袖口，卡片边缘与手指交叠自然。",
+      "webpSha256": "6a0276b5a7697c255ddba903d96e03d8638162acd4962215abdb4ecc4746d489"
+    },
+    {
+      "key": "shell/grep",
+      "file": "src/content/posts/shell/images/grep-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "ff65d4cb7b701ae52ba690dc4352e685ea23501d88998ef26577f1f46fdd19e5",
+      "bytes": 372034,
+      "status": "pass",
+      "note": "一手持透明筛选片，一手扶卡片册，双臂各从一侧肩部伸出。",
+      "webpSha256": "390b017e28030669d97a51433fea4b3e3edb59d177499f9b35633a48b732a8e9"
+    },
+    {
+      "key": "shell/sed",
+      "file": "src/content/posts/shell/images/sed-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "a2f153d28bb1650b1c97b59f1a98d26b76844953f0202d576b721a51079fd618",
+      "bytes": 409650,
+      "status": "pass",
+      "note": "一手执细刷，一手压住印花纸，抓握与肩肘腕连接合理。",
+      "webpSha256": "49388c5cf2355cff76ce260bf80ace80e097ba480507dec74eb57c21c69bd09a"
+    },
+    {
+      "key": "shell/awk",
+      "file": "src/content/posts/shell/images/awk-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "40e14f3d8feee915d8ee125c6f51bc8d18fcf06d3a79eb3f2fc362f68f25d91d",
+      "bytes": 378760,
+      "status": "pass",
+      "note": "一手往浅盘放入图案片，一手持一叠图案片，无分叉袖口或漂浮手掌。",
+      "webpSha256": "f336f535416b4bb7348372a000a2103171ac59f552d9cab7d10723649f881588"
+    },
+    {
+      "key": "shell/awk-programs",
+      "file": "src/content/posts/shell/images/awk-programs-cover.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "beae0268690c4d6e6d492ac1d03dc636c1c3158ef50ebc9fb6d0eedfcfb8a046",
+      "bytes": 394882,
+      "status": "pass",
+      "note": "一手扶抽屉侧边，一手握抽屉前缘，两腕与前臂连接清楚。",
+      "webpSha256": "55fcfa87f9b0e2ee36c8268d24659891182260caadb885e154a8b08652e23d5c"
+    }
+  ]
+}

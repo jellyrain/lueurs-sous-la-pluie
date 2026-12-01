@@ -1,0 +1,775 @@
+{
+  "snapshot": "254f4d7a7849bcfd8001771e8bb89d899a74f238",
+  "date": "2026-12-01",
+  "sourcePages": 16,
+  "migratedSourcePages": 14,
+  "deferred": [
+    {
+      "path": "Linux&Shell/Linux/CentOS 7 安装软件/mysql 5.7/index.html",
+      "reason": "按确认方案移至后续数据库专题，另核对受支持版本与安装方式。"
+    },
+    {
+      "path": "Linux&Shell/Linux/CentOS 7 安装软件/oralce 11g/index.html",
+      "reason": "按确认方案移至后续数据库专题，不复制旧版静默安装脚本。"
+    }
+  ],
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "sourceInventory": [
+    {
+      "path": "Linux&Shell/Linux/CentOS 7 安装软件/mysql 5.7/index.html",
+      "title": "mysql 5.7",
+      "characters": 1075,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [],
+      "deferred": "按确认方案移至后续数据库专题，另核对受支持版本与安装方式。"
+    },
+    {
+      "path": "Linux&Shell/Linux/CentOS 7 安装软件/oralce 11g/index.html",
+      "title": "oralce 11g",
+      "characters": 396,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [],
+      "deferred": "按确认方案移至后续数据库专题，不复制旧版静默安装脚本。"
+    },
+    {
+      "path": "Linux&Shell/Linux/Linux包管理器/index.html",
+      "title": "Linux包管理器",
+      "characters": 2542,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "linux/packages"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Linux/Linux命令/index.html",
+      "title": "Linux命令",
+      "characters": 22062,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "linux/intro",
+        "linux/paths",
+        "linux/files",
+        "linux/reading",
+        "linux/finding",
+        "linux/archives",
+        "linux/users",
+        "linux/permissions",
+        "linux/processes",
+        "linux/storage",
+        "linux/scheduled",
+        "linux/network",
+        "linux/firewall",
+        "shell/streams",
+        "shell/columns",
+        "shell/grep"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Linux/Linux文件与目录结构/index.html",
+      "title": "Linux文件与目录结构",
+      "characters": 463,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "linux/paths"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Linux/Linux概述/index.html",
+      "title": "Linux概述",
+      "characters": 579,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "linux/intro"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Linux/Linux网络配置和系统配置/index.html",
+      "title": "Linux网络配置和系统配置",
+      "characters": 1777,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "linux/network",
+        "linux/services",
+        "linux/configuration",
+        "linux/firewall"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Linux/vim/index.html",
+      "title": "vim",
+      "characters": 42,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "linux/vim"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/Shell概述/index.html",
+      "title": "Shell概述",
+      "characters": 246,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/executing"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/函数/index.html",
+      "title": "函数",
+      "characters": 863,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/functions",
+        "shell/automation"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/变量/index.html",
+      "title": "变量",
+      "characters": 2458,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/variables",
+        "shell/parameters",
+        "shell/expansions",
+        "shell/streams"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/基础/index.html",
+      "title": "基础",
+      "characters": 977,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/executing",
+        "shell/automation"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/文本处理/index.html",
+      "title": "文本处理",
+      "characters": 12199,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/columns",
+        "shell/grep",
+        "shell/sed",
+        "shell/awk",
+        "shell/awk-programs"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/流程控制/index.html",
+      "title": "流程控制",
+      "characters": 945,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/control",
+        "shell/automation"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/获取控制台输入/index.html",
+      "title": "获取控制台输入",
+      "characters": 200,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/parameters"
+      ],
+      "deferred": null
+    },
+    {
+      "path": "Linux&Shell/Shell/运算符/index.html",
+      "title": "运算符",
+      "characters": 779,
+      "images": 0,
+      "imageAttachments": 0,
+      "posts": [
+        "shell/expansions",
+        "shell/control"
+      ],
+      "deferred": null
+    }
+  ],
+  "series": [
+    {
+      "name": "Linux 日常操作",
+      "posts": [
+        "linux/intro",
+        "linux/paths",
+        "linux/files",
+        "linux/reading",
+        "linux/finding",
+        "linux/archives",
+        "linux/vim"
+      ]
+    },
+    {
+      "name": "Linux 账户与系统管理",
+      "posts": [
+        "linux/users",
+        "linux/permissions",
+        "linux/processes",
+        "linux/storage",
+        "linux/scheduled"
+      ]
+    },
+    {
+      "name": "Linux 网络、服务与软件",
+      "posts": [
+        "linux/network",
+        "linux/services",
+        "linux/packages",
+        "linux/configuration",
+        "linux/firewall"
+      ]
+    },
+    {
+      "name": "Bash 脚本与自动化",
+      "posts": [
+        "shell/executing",
+        "shell/variables",
+        "shell/parameters",
+        "shell/expansions",
+        "shell/control",
+        "shell/functions",
+        "shell/streams",
+        "shell/automation"
+      ]
+    },
+    {
+      "name": "命令行文本处理",
+      "posts": [
+        "shell/columns",
+        "shell/grep",
+        "shell/sed",
+        "shell/awk",
+        "shell/awk-programs"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "key": "linux/intro",
+      "topic": "linux",
+      "slug": "intro",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 1,
+      "title": "Linux：认识终端、命令与工作环境",
+      "description": "分清内核、发行版、终端和 Shell，识别当前环境并查找命令帮助。",
+      "sources": [
+        "Linux&Shell/Linux/Linux概述/index.html",
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "雨后校园图书馆门厅，一位短发女孩双手展开一张没有文字的社团楼层导览图，目光从入口看向各个房间",
+      "file": "src/content/posts/linux/intro.md",
+      "cover": "src/content/posts/linux/images/intro-cover.webp"
+    },
+    {
+      "key": "linux/paths",
+      "topic": "linux",
+      "slug": "paths",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 2,
+      "title": "Linux：沿着路径找到文件",
+      "description": "用绝对路径、相对路径和目录职责定位文件，区分逻辑路径与物理路径。",
+      "sources": [
+        "Linux&Shell/Linux/Linux文件与目录结构/index.html",
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "傍晚社团走廊，一位扎低马尾的女孩一手拿小型楼层模型，另一手指向模型中相连的房间通道",
+      "file": "src/content/posts/linux/paths.md",
+      "cover": "src/content/posts/linux/images/paths-cover.webp"
+    },
+    {
+      "key": "linux/files",
+      "topic": "linux",
+      "slug": "files",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 3,
+      "title": "Linux：创建、复制与整理文件",
+      "description": "在自己的练习目录中创建、复制、移动和删除文件，并理解符号链接。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "木质书桌前，一位编辫子的女孩双手把一叠同款花纹信封从一个浅木盘移到旁边空盘",
+      "file": "src/content/posts/linux/files.md",
+      "cover": "src/content/posts/linux/images/files-cover.webp"
+    },
+    {
+      "key": "linux/reading",
+      "topic": "linux",
+      "slug": "reading",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 4,
+      "title": "Linux：查看文本并追踪日志",
+      "description": "用分页、行首行尾和计数命令阅读文本，比较 tail 按文件与按名称追踪。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "夜晚档案室，一位戴圆框眼镜的女孩一手扶住摊开的长账册，另一手用放大镜查看页边细节",
+      "file": "src/content/posts/linux/reading.md",
+      "cover": "src/content/posts/linux/images/reading-cover.webp"
+    },
+    {
+      "key": "linux/finding",
+      "topic": "linux",
+      "slug": "finding",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 5,
+      "title": "Linux：按名称、内容与属性查找文件",
+      "description": "用 find、grep 和可选的 locate 缩小查找范围，处理带空格的文件名。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "午后植物标本室，一位短发女孩一手从整齐卡片匣取出一张银杏标本卡，另一手扶住匣子",
+      "file": "src/content/posts/linux/finding.md",
+      "cover": "src/content/posts/linux/images/finding-cover.webp"
+    },
+    {
+      "key": "linux/archives",
+      "topic": "linux",
+      "slug": "archives",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 6,
+      "title": "Linux：打包、压缩与还原文件",
+      "description": "区分 tar 归档与 gzip 压缩，检查归档目录再还原到独立位置。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "下雨的礼物包装工坊，一位长发女孩双手给装着薄画册的牛皮纸包系好一条深红丝带",
+      "file": "src/content/posts/linux/archives.md",
+      "cover": "src/content/posts/linux/images/archives-cover.webp"
+    },
+    {
+      "key": "linux/vim",
+      "topic": "linux",
+      "slug": "vim",
+      "category": "Linux",
+      "series": "Linux 日常操作",
+      "seriesOrder": 7,
+      "title": "Vim：编辑并保存文本文件",
+      "description": "从模式切换开始，完成移动、修改、搜索替换、撤销与保存退出。",
+      "sources": [
+        "Linux&Shell/Linux/vim/index.html"
+      ],
+      "scene": "温暖画室，一位戴发夹的女孩一手扶住练习本，另一手用小橡皮擦修改铅笔草图，旁边放着削好的铅笔",
+      "file": "src/content/posts/linux/vim.md",
+      "cover": "src/content/posts/linux/images/vim-cover.webp"
+    },
+    {
+      "key": "linux/users",
+      "topic": "linux",
+      "slug": "users",
+      "category": "Linux",
+      "series": "Linux 账户与系统管理",
+      "seriesOrder": 1,
+      "title": "Linux：管理用户、组与 sudo 权限",
+      "description": "查询账户与组，区分附加组和主要组，用明确的权限完成管理操作。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "社团器材借用处，一位戴贝雷帽的女孩一手拿一把小钥匙，另一手扶着按不同丝带分组的钥匙板",
+      "file": "src/content/posts/linux/users.md",
+      "cover": "src/content/posts/linux/images/users-cover.webp"
+    },
+    {
+      "key": "linux/permissions",
+      "topic": "linux",
+      "slug": "permissions",
+      "category": "Linux",
+      "series": "Linux 账户与系统管理",
+      "seriesOrder": 2,
+      "title": "Linux：读懂文件与目录权限",
+      "description": "结合实际读写与进入目录的动作理解权限位、所有权和 umask。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "冬夜书房，一位扎双辫的女孩双手给木制日记盒扣上一把小铜锁，盒旁是打开的同款日记本",
+      "file": "src/content/posts/linux/permissions.md",
+      "cover": "src/content/posts/linux/images/permissions-cover.webp"
+    },
+    {
+      "key": "linux/processes",
+      "topic": "linux",
+      "slug": "processes",
+      "category": "Linux",
+      "series": "Linux 账户与系统管理",
+      "seriesOrder": 3,
+      "title": "Linux：查看进程并发送信号",
+      "description": "观察进程、资源和负载，理解 TERM 与 KILL 的区别并等待程序退出。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "社团音乐教室，一位卷发女孩一手轻按机械音乐盒的停止拨杆，另一手平放桌边，目光看着逐渐停下的齿轮",
+      "file": "src/content/posts/linux/processes.md",
+      "cover": "src/content/posts/linux/images/processes-cover.webp"
+    },
+    {
+      "key": "linux/storage",
+      "topic": "linux",
+      "slug": "storage",
+      "category": "Linux",
+      "series": "Linux 账户与系统管理",
+      "seriesOrder": 4,
+      "title": "Linux：检查磁盘空间与挂载关系",
+      "description": "联系 df、du、lsblk 和 findmnt 的结果，区分设备、文件系统与目录。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "手工材料仓库，一位围围裙的女孩双手把透明收纳盒放进有空位的柜格，周围盒中材料多少不同",
+      "file": "src/content/posts/linux/storage.md",
+      "cover": "src/content/posts/linux/images/storage-cover.webp"
+    },
+    {
+      "key": "linux/scheduled",
+      "topic": "linux",
+      "slug": "scheduled",
+      "category": "Linux",
+      "series": "Linux 账户与系统管理",
+      "seriesOrder": 5,
+      "title": "Linux：安排定时任务并核对运行环境",
+      "description": "阅读 cron 时间表达式，为周期任务设置路径、日志与时区条件。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "黄昏社团值日室，一位短发女孩一手拿星形图钉，另一手扶着没有文字的七列值日看板，旁边有一只小钟",
+      "file": "src/content/posts/linux/scheduled.md",
+      "cover": "src/content/posts/linux/images/scheduled-cover.webp"
+    },
+    {
+      "key": "linux/network",
+      "topic": "linux",
+      "slug": "network",
+      "category": "Linux",
+      "series": "Linux 网络、服务与软件",
+      "seriesOrder": 1,
+      "title": "Linux：排查地址、路由、解析与端口",
+      "description": "按连通路径检查网卡、路由、名字解析和监听端口，区分各层故障。",
+      "sources": [
+        "Linux&Shell/Linux/Linux网络配置和系统配置/index.html",
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "模型工坊，一位长发女孩双手把连接两座纸屋的蓝色细绳在中间节点重新扣好，桌上连接路径清楚",
+      "file": "src/content/posts/linux/network.md",
+      "cover": "src/content/posts/linux/images/network-cover.webp"
+    },
+    {
+      "key": "linux/services",
+      "topic": "linux",
+      "slug": "services",
+      "category": "Linux",
+      "series": "Linux 网络、服务与软件",
+      "seriesOrder": 2,
+      "title": "Linux：用 systemd 管理服务与日志",
+      "description": "区分运行状态与开机启用，使用用户服务和 journalctl 追踪一次运行。",
+      "sources": [
+        "Linux&Shell/Linux/Linux网络配置和系统配置/index.html"
+      ],
+      "scene": "小剧场后台，一位戴眼镜的女孩一手打开桌面舞台模型的灯光开关，另一手扶着模型底座，灯泡刚亮起",
+      "file": "src/content/posts/linux/services.md",
+      "cover": "src/content/posts/linux/images/services-cover.webp"
+    },
+    {
+      "key": "linux/packages",
+      "topic": "linux",
+      "slug": "packages",
+      "category": "Linux",
+      "series": "Linux 网络、服务与软件",
+      "seriesOrder": 3,
+      "title": "Linux：理解软件包、仓库与依赖",
+      "description": "认识软件包与仓库的关系，按 APT 或 DNF 环境查询、安装和移除工具。",
+      "sources": [
+        "Linux&Shell/Linux/Linux包管理器/index.html"
+      ],
+      "scene": "社团模型装配桌，一位编辫子的女孩一手翻开模型套件盒盖，另一手拿着装配图卡，盒内零件按格整齐收纳",
+      "file": "src/content/posts/linux/packages.md",
+      "cover": "src/content/posts/linux/images/packages-cover.webp"
+    },
+    {
+      "key": "linux/configuration",
+      "topic": "linux",
+      "slug": "configuration",
+      "category": "Linux",
+      "series": "Linux 网络、服务与软件",
+      "seriesOrder": 4,
+      "title": "Linux：配置网络连接与主机名",
+      "description": "识别网络管理组件，再配置连接、主机名和本机名字映射。",
+      "sources": [
+        "Linux&Shell/Linux/Linux网络配置和系统配置/index.html"
+      ],
+      "scene": "校园温室，一位围围巾的女孩双手调整小型灌溉模型的分流接头，让细管分别接入两排花盆",
+      "file": "src/content/posts/linux/configuration.md",
+      "cover": "src/content/posts/linux/images/configuration-cover.webp"
+    },
+    {
+      "key": "linux/firewall",
+      "topic": "linux",
+      "slug": "firewall",
+      "category": "Linux",
+      "series": "Linux 网络、服务与软件",
+      "seriesOrder": 5,
+      "title": "Linux：区分监听端口、防火墙与访问控制",
+      "description": "把监听地址、防火墙规则和文件访问策略分开检查，按工具调整必要规则。",
+      "sources": [
+        "Linux&Shell/Linux/Linux网络配置和系统配置/index.html",
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "花园温室入口，一位长发女孩一手扶着半开的精致木栅小门，另一手拿一盆小花，门旁围栏完整可见",
+      "file": "src/content/posts/linux/firewall.md",
+      "cover": "src/content/posts/linux/images/firewall-cover.webp"
+    },
+    {
+      "key": "shell/executing",
+      "topic": "shell",
+      "slug": "executing",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 1,
+      "title": "Bash：选择解释器并运行脚本",
+      "description": "比较显式执行、可执行脚本和 source，理解解释器、权限与当前环境。",
+      "sources": [
+        "Linux&Shell/Shell/Shell概述/index.html",
+        "Linux&Shell/Shell/基础/index.html"
+      ],
+      "scene": "音乐社团桌前，一位扎马尾的女孩一手给手摇纸带音乐盒插入纸带，另一手扶住木盒，纸带孔位清晰",
+      "file": "src/content/posts/shell/executing.md",
+      "cover": "src/content/posts/shell/images/executing-cover.webp"
+    },
+    {
+      "key": "shell/variables",
+      "topic": "shell",
+      "slug": "variables",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 2,
+      "title": "Bash：用变量、引号与环境传递数据",
+      "description": "用带空格的值比较单引号、双引号和未引用展开，分清变量作用域与 export。",
+      "sources": [
+        "Linux&Shell/Shell/变量/index.html"
+      ],
+      "scene": "手工香料室，一位戴圆框眼镜的女孩一手拿带紫色丝带的玻璃罐，另一手把相同丝带夹在罐口标签上",
+      "file": "src/content/posts/shell/variables.md",
+      "cover": "src/content/posts/shell/images/variables-cover.webp"
+    },
+    {
+      "key": "shell/parameters",
+      "topic": "shell",
+      "slug": "parameters",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 3,
+      "title": "Bash：读取参数与交互输入",
+      "description": "保留每个参数的边界，用 read 读取完整一行，再检查参数与输入状态。",
+      "sources": [
+        "Linux&Shell/Shell/变量/index.html",
+        "Linux&Shell/Shell/获取控制台输入/index.html"
+      ],
+      "scene": "校园茶点准备台，一位短发女孩一手拿一叠不同颜色的点单卡，另一手把最上面一张放进对应托盘，卡片无文字",
+      "file": "src/content/posts/shell/parameters.md",
+      "cover": "src/content/posts/shell/images/parameters-cover.webp"
+    },
+    {
+      "key": "shell/expansions",
+      "topic": "shell",
+      "slug": "expansions",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 4,
+      "title": "Bash：展开字符串、数组与整数表达式",
+      "description": "通过具体结果理解参数替换、默认值、数组和整数运算。",
+      "sources": [
+        "Linux&Shell/Shell/变量/index.html",
+        "Linux&Shell/Shell/运算符/index.html"
+      ],
+      "scene": "服装社工坊，一位长发女孩双手在有花纹的长布条上展开软尺，长短不同的裁片整齐放在旁边",
+      "file": "src/content/posts/shell/expansions.md",
+      "cover": "src/content/posts/shell/images/expansions-cover.webp"
+    },
+    {
+      "key": "shell/control",
+      "topic": "shell",
+      "slug": "control",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 5,
+      "title": "Bash：用判断与循环处理一组文件",
+      "description": "用 if、case、for 和逐行读取构造清楚的分支与循环，保留文件名边界。",
+      "sources": [
+        "Linux&Shell/Shell/流程控制/index.html",
+        "Linux&Shell/Shell/运算符/index.html"
+      ],
+      "scene": "木工模型桌，一位编辫子的女孩一手调整弹珠轨道的分岔拨片，另一手扶住轨道底板，分出的两条路线清楚",
+      "file": "src/content/posts/shell/control.md",
+      "cover": "src/content/posts/shell/images/control-cover.webp"
+    },
+    {
+      "key": "shell/functions",
+      "topic": "shell",
+      "slug": "functions",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 6,
+      "title": "Bash：用函数组织步骤并返回结果",
+      "description": "区分退出状态与标准输出，使用局部变量和路径工具组成可复用函数。",
+      "sources": [
+        "Linux&Shell/Shell/函数/index.html"
+      ],
+      "scene": "烘焙社团厨房，一位扎低马尾的女孩双手把一枚花形饼干模具压在擀平的面团上，旁边是重复成形的饼干",
+      "file": "src/content/posts/shell/functions.md",
+      "cover": "src/content/posts/shell/images/functions-cover.webp"
+    },
+    {
+      "key": "shell/streams",
+      "topic": "shell",
+      "slug": "streams",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 7,
+      "title": "Bash：连接输入输出、重定向与管道",
+      "description": "分清标准输出和错误输出，解释重定向顺序、管道退出状态和命令替换。",
+      "sources": [
+        "Linux&Shell/Linux/Linux命令/index.html",
+        "Linux&Shell/Shell/变量/index.html"
+      ],
+      "scene": "手工珠饰桌前，一位戴发夹的女孩一手倾斜装彩珠的小玻璃杯，另一手扶住纸漏斗，珠子落进透明分格盒",
+      "file": "src/content/posts/shell/streams.md",
+      "cover": "src/content/posts/shell/images/streams-cover.webp"
+    },
+    {
+      "key": "shell/automation",
+      "topic": "shell",
+      "slug": "automation",
+      "category": "Shell",
+      "series": "Bash 脚本与自动化",
+      "seriesOrder": 8,
+      "title": "Bash：检查失败并清理临时文件",
+      "description": "用显式状态检查、trap 与临时目录写出能解释失败原因的脚本。",
+      "sources": [
+        "Linux&Shell/Shell/基础/index.html",
+        "Linux&Shell/Shell/流程控制/index.html",
+        "Linux&Shell/Shell/函数/index.html"
+      ],
+      "scene": "画室清理时间，一位戴围裙的女孩一手把临时试色纸收进回收盒，另一手扶着盒盖，完成的画稿留在干净桌面",
+      "file": "src/content/posts/shell/automation.md",
+      "cover": "src/content/posts/shell/images/automation-cover.webp"
+    },
+    {
+      "key": "shell/columns",
+      "topic": "shell",
+      "slug": "columns",
+      "category": "Shell",
+      "series": "命令行文本处理",
+      "seriesOrder": 1,
+      "title": "文本处理：提取字段、排序与去重",
+      "description": "用 cut、sort、uniq 与 wc 从固定分隔的数据生成可核对的结果。",
+      "sources": [
+        "Linux&Shell/Shell/文本处理/index.html",
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "档案整理桌，一位短发女孩双手把三张相同花纹卡片叠成一摞，旁边不同花纹卡片各自成组",
+      "file": "src/content/posts/shell/columns.md",
+      "cover": "src/content/posts/shell/images/columns-cover.webp"
+    },
+    {
+      "key": "shell/grep",
+      "topic": "shell",
+      "slug": "grep",
+      "category": "Shell",
+      "series": "命令行文本处理",
+      "seriesOrder": 2,
+      "title": "grep：按模式筛选文本行",
+      "description": "区分固定字符串、基本正则和扩展正则，用退出状态判断是否匹配。",
+      "sources": [
+        "Linux&Shell/Shell/文本处理/index.html",
+        "Linux&Shell/Linux/Linux命令/index.html"
+      ],
+      "scene": "日光书房，一位扎辫子的女孩一手拿半透明彩色筛选片，另一手扶住印有简单花纹的卡片册，对齐相同图案",
+      "file": "src/content/posts/shell/grep.md",
+      "cover": "src/content/posts/shell/images/grep-cover.webp"
+    },
+    {
+      "key": "shell/sed",
+      "topic": "shell",
+      "slug": "sed",
+      "category": "Shell",
+      "series": "命令行文本处理",
+      "seriesOrder": 3,
+      "title": "sed：选取行并替换文本",
+      "description": "理解默认输出、地址范围和替换命令，先预览结果，再保存修改。",
+      "sources": [
+        "Linux&Shell/Shell/文本处理/index.html"
+      ],
+      "scene": "版画社工坊，一位长发女孩一手扶住印花纸，另一手用细刷把其中一条花纹替换为新的蓝色花纹",
+      "file": "src/content/posts/shell/sed.md",
+      "cover": "src/content/posts/shell/images/sed-cover.webp"
+    },
+    {
+      "key": "shell/awk",
+      "topic": "shell",
+      "slug": "awk",
+      "category": "Shell",
+      "series": "命令行文本处理",
+      "seriesOrder": 4,
+      "title": "awk：按记录与字段统计文本",
+      "description": "用字段、条件、累加与格式化输出统计一份完整的数据文件。",
+      "sources": [
+        "Linux&Shell/Shell/文本处理/index.html"
+      ],
+      "scene": "文化祭结算桌，一位戴眼镜的女孩一手拿几枚圆形筹码，另一手把筹码放进不同颜色的小碟，目光核对数量",
+      "file": "src/content/posts/shell/awk.md",
+      "cover": "src/content/posts/shell/images/awk-cover.webp"
+    },
+    {
+      "key": "shell/awk-programs",
+      "topic": "shell",
+      "slug": "awk-programs",
+      "category": "Shell",
+      "series": "命令行文本处理",
+      "seriesOrder": 5,
+      "title": "awk：用数组、函数与脚本处理数据",
+      "description": "使用关联数组、循环和函数组织统计程序，分清通用 awk 与 GNU 扩展。",
+      "sources": [
+        "Linux&Shell/Shell/文本处理/index.html"
+      ],
+      "scene": "校园收藏室，一位编辫子的女孩双手把一个装满分组标本卡的小木抽屉放入整齐柜格，抽屉内卡片分区清楚",
+      "file": "src/content/posts/shell/awk-programs.md",
+      "cover": "src/content/posts/shell/images/awk-programs-cover.webp"
+    }
+  ]
+}

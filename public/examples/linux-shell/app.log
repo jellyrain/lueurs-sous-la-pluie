@@ -1,0 +1,4 @@
+INFO start
+WARN retry
+ERROR timeout
+INFO done

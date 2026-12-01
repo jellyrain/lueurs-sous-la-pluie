@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "scope": "Linux 17 张封面的原始 PNG 逐张目视验收",
+  "method": "逐张打开原始 1536×1024 图，追溯可见手掌、手腕、前臂与肩部，检查额外肢体、明显多指、握持、遮挡和可读文字。该记录只描述人工目视检查，不代表自动解剖验证。",
+  "results": [
+    { "key": "linux/intro", "status": "pass", "note": "两侧手臂各握导览图一边，腕部接袖口；无额外手掌。" },
+    { "key": "linux/paths", "status": "pass", "note": "一手指向模型通道，另一手托住底边；两条手臂连接独立，握持遮挡合理。" },
+    { "key": "linux/files", "status": "pass", "note": "两手分别托住信封堆左右边缘，均能追溯至袖口与肩部。" },
+    { "key": "linux/reading", "status": "pass", "note": "一手握放大镜，一手扶账册，手指与道具遮挡合理。" },
+    { "key": "linux/finding", "status": "pass", "note": "一手捏卡片上边，另一手扶抽屉前缘；没有分叉袖口或漂浮手掌。" },
+    { "key": "linux/archives", "status": "pass", "note": "双手整理盒上丝带，手掌各自接到一侧前臂，未见多余肢体。" },
+    { "key": "linux/vim", "status": "pass", "note": "一手握橡皮，另一手压画纸，两臂位置与动作连贯。" },
+    { "key": "linux/users", "status": "pass", "note": "一手捏钥匙，另一手扶钥匙板顶边；肩部虽有披肩遮挡，双臂走向可辨。" },
+    { "key": "linux/permissions", "status": "pass", "note": "一手扶锁体，另一手靠锁扣操作；两手连接各自袖口，锁具遮挡可解释。" },
+    { "key": "linux/processes", "status": "pass", "note": "一手靠近音乐盒摇柄，另一手落在桌面，两条前臂独立。" },
+    { "key": "linux/storage", "status": "pass", "note": "一手握盒盖前边，另一手扶盒身，盒体前后的手指遮挡合理。" },
+    { "key": "linux/configuration", "status": "pass", "note": "双手各靠一侧水管接头，手腕与前臂连续，没有第三手。" },
+    { "key": "linux/firewall", "status": "pass", "note": "一手抱花盆，另一手握门把，双臂各从一侧肩部伸出。" },
+    { "key": "linux/network", "status": "pass", "note": "双手在桌面整理绳结，手指与绳子的交叠合理。" },
+    { "key": "linux/scheduled", "status": "pass", "note": "一手按星形图钉，另一手扶框顶，手指数量与握持姿势无明显异常。" },
+    { "key": "linux/packages", "status": "pass", "note": "一手扶盒盖，另一手拿说明图，双腕分别接袖口，没有额外肢体。" },
+    { "key": "linux/services", "status": "pass", "note": "一手操作开关，另一手扶舞台模型底座；两臂连接与遮挡合理。" }
+  ],
+  "sharedFindings": "17 张均未发现第三只手、分叉手臂、明显多指或脱离手腕的手掌；均无可读标题、标志、水印或界面。"
+}
