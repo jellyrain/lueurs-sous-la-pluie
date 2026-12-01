@@ -1,0 +1,1269 @@
+{
+  "sha": "254f4d7a7849bcfd8001771e8bb89d899a74f238",
+  "sourceCount": 74,
+  "posts": [
+    {
+      "topic": "hadoop",
+      "slug": "intro",
+      "title": "Hadoop：把存储、计算与资源管理连起来",
+      "series": "Hadoop 入门与集群搭建",
+      "keys": [
+        "Hadoop简介"
+      ],
+      "description": "从一个离线统计任务出发，认识 HDFS、MapReduce、YARN 的分工与适用场景。",
+      "opening": "一份日志超过一台机器的存储与处理能力时，可以把数据分散存放，再把计算安排到多台机器上。Hadoop 把这件事拆成存储、资源调度和批处理三个部分。先看清各部分的边界，再决定是否需要这样的集群。",
+      "scene": "文化祭筹备室，两位女孩把存放卡片、拼接纸片、分配夹子的三个托盘连成工作流程",
+      "index": 1,
+      "category": "Hadoop",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hadoop%E7%AE%80%E4%BB%8B/",
+      "file": "src/content/posts/hadoop/intro.md",
+      "draft": "outputs/hadoop-migration/drafts/hadoop/intro.md",
+      "assets": [
+        {
+          "source": "assets/images/20220416132933-2de426397add4a1d765ff90e16b5777f.png",
+          "target": "src/content/posts/hadoop/images/intro-bb99f3d4f2.png",
+          "heading": "大数据生态体系"
+        }
+      ]
+    },
+    {
+      "topic": "hadoop",
+      "slug": "environment",
+      "title": "Hadoop：准备 Java 与安装目录",
+      "series": "Hadoop 入门与集群搭建",
+      "keys": [
+        "Hadoop搭建"
+      ],
+      "description": "准备 Hadoop 3.1.3 的 Java 8 实验环境，设置目录、用户权限与环境变量。",
+      "opening": "安装包已经下载，终端却找不到 hadoop 或 java，通常是环境变量和用户权限还没准备好。本文先在一台 Linux 实验机上把安装目录、Java 8 和 Hadoop 命令配置完整，后续集群机器沿用相同路径。",
+      "scene": "晨光中的手工教室，一位扎马尾女孩把尺子、剪刀和画笔逐件放进有隔层的工具箱",
+      "index": 2,
+      "category": "Hadoop",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hadoop%E6%90%AD%E5%BB%BA/",
+      "file": "src/content/posts/hadoop/environment.md",
+      "draft": "outputs/hadoop-migration/drafts/hadoop/environment.md",
+      "assets": []
+    },
+    {
+      "topic": "hadoop",
+      "slug": "cluster",
+      "title": "Hadoop：搭建三节点实验集群",
+      "series": "Hadoop 入门与集群搭建",
+      "keys": [
+        "Hadoop完全分布式搭建"
+      ],
+      "description": "配置 SSH、HDFS、YARN 与 MapReduce，启动三节点集群并提交首个任务。",
+      "opening": "单机命令可用之后，需要让三台机器使用一致的配置，并知道服务各自运行在哪里。本例使用 hadoop102、hadoop103、hadoop104 三台隔离的实验虚拟机；所有示例路径保持一致，先启动服务，再用实际读写和任务结果检查集群。",
+      "scene": "傍晚社团工坊，三位女孩用细绳把三座纸制小屋连起来，一人扶住中心小屋另一人接好最后的绳结",
+      "index": 3,
+      "category": "Hadoop",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hadoop%E5%AE%8C%E5%85%A8%E5%88%86%E5%B8%83%E5%BC%8F%E6%90%AD%E5%BB%BA/",
+      "file": "src/content/posts/hadoop/cluster.md",
+      "draft": "outputs/hadoop-migration/drafts/hadoop/cluster.md",
+      "assets": [
+        {
+          "source": "assets/images/20220416193615-0a2ce1f34aa53e83990ca8f6154a2ea4.png",
+          "target": "src/content/posts/hadoop/images/cluster-7860972c51.png",
+          "heading": "SSH 无密登录"
+        }
+      ]
+    },
+    {
+      "topic": "hadoop",
+      "slug": "scripts",
+      "title": "Hadoop：用脚本分发配置与启停服务",
+      "series": "Hadoop 入门与集群搭建",
+      "keys": [
+        "Hadoop常用脚本"
+      ],
+      "description": "编写文件分发、服务启停和 Java 进程检查脚本，减少集群维护时的重复操作。",
+      "opening": "修改一次配置就逐台登录、复制文件、启动服务，很容易漏掉某一台。把重复步骤放进脚本之后，仍要保留每台机器的执行结果和失败状态，才能判断整组操作是否完成。",
+      "scene": "雨天画室，一位戴发夹的女孩按同一模板向三个信封装入材料，另一位拿清单逐项核对",
+      "index": 4,
+      "category": "Hadoop",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hadoop%E5%B8%B8%E7%94%A8%E8%84%9A%E6%9C%AC/",
+      "file": "src/content/posts/hadoop/scripts.md",
+      "draft": "outputs/hadoop-migration/drafts/hadoop/scripts.md",
+      "assets": []
+    },
+    {
+      "topic": "hdfs",
+      "slug": "architecture",
+      "title": "HDFS：理解文件块、副本与节点分工",
+      "series": "HDFS 原理与文件操作",
+      "keys": [
+        "HDFS/HDFS概述"
+      ],
+      "description": "理解 HDFS 的文件块、数据副本、元数据与适用场景，判断文件怎样分布在节点上。",
+      "opening": "把一个大文件上传到 HDFS 后，文件并不是完整地落在某一台服务器上。客户端看到的是目录和文件，底层保存的是分散的数据块及其副本。理解这两层视角，才能读懂上传、读取和故障恢复时的行为。",
+      "scene": "图书社仓库，两位女孩将长卷画稿分装成几只颜色对应的文件盒，并在另一个架子放好副本",
+      "index": 1,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/HDFS/HDFS%E6%A6%82%E8%BF%B0/",
+      "file": "src/content/posts/hdfs/architecture.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/architecture.md",
+      "assets": []
+    },
+    {
+      "topic": "hdfs",
+      "slug": "commands",
+      "title": "HDFS：在命令行上传、查询与整理文件",
+      "series": "HDFS 原理与文件操作",
+      "keys": [
+        "HDFS/HDFS操作"
+      ],
+      "description": "用 hdfs dfs 管理文件，区分本地路径与 HDFS 路径，并检查上传和删除结果。",
+      "opening": "本地文件存在，并不意味着集群任务已经能读取它。本文从上传一份文本开始，依次检查目录、内容、空间和副本，再演示下载、移动与删除。执行命令前先分清哪些路径属于本地文件系统。",
+      "scene": "图书馆柜台，一位短发女孩将书放进传递篮，另一位打开架上的对应格子检查入库卡",
+      "index": 2,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/HDFS/HDFS%E6%93%8D%E4%BD%9C/",
+      "file": "src/content/posts/hdfs/commands.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/commands.md",
+      "assets": []
+    },
+    {
+      "topic": "hdfs",
+      "slug": "java-api",
+      "title": "HDFS：用 Java 操作文件系统",
+      "series": "HDFS 原理与文件操作",
+      "keys": [
+        "HDFS/HDFS操作"
+      ],
+      "description": "创建 Hadoop FileSystem 客户端，完成上传、下载、移动与文件详情查询。",
+      "opening": "程序需要自动上传数据时，可以通过 FileSystem 调用 HDFS。下面把配置、连接和关闭资源写清楚，再逐项完成文件操作；命令行与 Java 客户端最终访问的是同一个命名空间。",
+      "scene": "午后档案室，一位女孩用索引册找到抽屉并递出文件袋，另一位在桌上核对袋中的内容",
+      "index": 3,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/HDFS/HDFS%E6%93%8D%E4%BD%9C/",
+      "file": "src/content/posts/hdfs/java-api.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/java-api.md",
+      "assets": []
+    },
+    {
+      "topic": "hdfs",
+      "slug": "read-write",
+      "title": "HDFS：沿着一次文件读写追踪数据",
+      "series": "HDFS 原理与文件操作",
+      "keys": [
+        "HDFS/HDFS读写流程"
+      ],
+      "description": "追踪客户端、NameNode 与 DataNode 之间的请求，理解写入管线、确认与副本选择。",
+      "opening": "上传时为什么先联系 NameNode，却由 DataNode 传输正文？读取时为什么同一文件可能从不同机器取数据？沿着一次完整的请求走一遍，就能把元数据查询、数据传输和失败重试分开。",
+      "scene": "夜晚校园走廊，两位女孩依次传递一个装画稿的透明筒，接收者把确认用的彩色夹子传回",
+      "index": 4,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/HDFS/HDFS%E8%AF%BB%E5%86%99%E6%B5%81%E7%A8%8B/",
+      "file": "src/content/posts/hdfs/read-write.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/read-write.md",
+      "assets": [
+        {
+          "source": "assets/images/20220419154935-30fd82f4fa94f8b66ae4a8383ff29b0d.png",
+          "target": "src/content/posts/hdfs/images/read-write-3e7e85ab7e.png",
+          "heading": "文件写入"
+        },
+        {
+          "source": "assets/images/20220419171756-aa0ef8861c29e592193adf2f22e8725e.png",
+          "target": "src/content/posts/hdfs/images/read-write-37d08782a7.png",
+          "heading": "网络拓扑-节点距离计算"
+        },
+        {
+          "source": "assets/images/20220419172108-e9cb145cf533a10eb3cac0910308bbd9.png",
+          "target": "src/content/posts/hdfs/images/read-write-a70067d9ce.png",
+          "heading": "网络拓扑-节点距离计算"
+        },
+        {
+          "source": "assets/images/20220419172351-58505ed326fc73f04031a0dcb7999668.png",
+          "target": "src/content/posts/hdfs/images/read-write-434ce73139.png",
+          "heading": "文件读取"
+        }
+      ]
+    },
+    {
+      "topic": "hdfs",
+      "slug": "metadata",
+      "title": "HDFS：理解元数据检查点与数据节点心跳",
+      "series": "HDFS 原理与文件操作",
+      "keys": [
+        "HDFS/NameNode和SecondaryNameNode",
+        "HDFS/DataNode"
+      ],
+      "description": "理解 FsImage、Edits、检查点和块报告，区分 SecondaryNameNode 与高可用备用节点。",
+      "opening": "目录树由 NameNode 管理，数据块由 DataNode 保存。两者使用检查点、编辑日志、心跳和块报告维持不同层面的状态。本篇把这些状态的来龙去脉讲清楚，也说明 SecondaryNameNode 能做什么。",
+      "scene": "灯光温暖的档案室，一位女孩把变动便条誊到总账，另一位拿着盒子清单报告架上现存物品",
+      "index": 5,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/HDFS/NameNode%E5%92%8CSecondaryNameNode/",
+      "file": "src/content/posts/hdfs/metadata.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/metadata.md",
+      "assets": [
+        {
+          "source": "assets/images/20220420085958-be40591e25f80c3af617804ff5e0c02e.png",
+          "target": "src/content/posts/hdfs/images/metadata-636fb92888.png",
+          "heading": "2NN（SecondaryNameNode）"
+        },
+        {
+          "source": "data:image/png;base64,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",
+          "target": "src/content/posts/hdfs/images/metadata-0578a9e4b7.png",
+          "heading": "Fsimage 和 Edits 解析",
+          "embedded": true
+        },
+        {
+          "source": "assets/images/20220420093229-0ab8dbc12a21fcdd0d1d7ebb99414548.png",
+          "target": "src/content/posts/hdfs/images/metadata-5a6674c3c7.png",
+          "heading": "DataNode工作机制"
+        },
+        {
+          "source": "assets/images/20220420094040-ad46caa66e95c417ddcc2bdab116a7c5.png",
+          "target": "src/content/posts/hdfs/images/metadata-5dab019015.png",
+          "heading": "DataNode 默认用 crc（32）来验证数据完整性"
+        },
+        {
+          "source": "assets/images/20220420094314-753ab034ebbc7393639846c2d20ed359.png",
+          "target": "src/content/posts/hdfs/images/metadata-3fe8c6d4a1.png",
+          "heading": "掉线时限参数设置"
+        }
+      ]
+    },
+    {
+      "topic": "hdfs",
+      "slug": "configuration",
+      "title": "HDFS：配置内存、数据目录与回收站",
+      "series": "HDFS 生产运维与优化",
+      "keys": [
+        "生产调优/HDFS 核心参数",
+        "生产调优/HDFS 多目录"
+      ],
+      "description": "结合实际文件数量和磁盘布局配置 NameNode、DataNode、数据目录与回收站。",
+      "opening": "集群能启动，还不代表内存和磁盘布局适合当前数据。配置前先估算元数据规模、确认每块磁盘的挂载目录，再调整服务内存、RPC 并发和回收站；参数值要与观测结果一起检查。",
+      "scene": "清晨储物间，一位女孩量好不同抽屉的空间后重新安排文件盒，旁边留出回收纸张的小篮",
+      "index": 1,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/%E7%94%9F%E4%BA%A7%E8%B0%83%E4%BC%98/HDFS%20%E6%A0%B8%E5%BF%83%E5%8F%82%E6%95%B0/",
+      "file": "src/content/posts/hdfs/configuration.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/configuration.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-04_09-22-50-05fcb6ebef9698e19ddf626d94b22bad.png",
+          "target": "src/content/posts/hdfs/images/configuration-b978083733.png",
+          "heading": "NameNode内存计算"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-04_09-29-27-1fdb7f9b24ef158f68e80a3508ed0656.png",
+          "target": "src/content/posts/hdfs/images/configuration-324cc22a16.png",
+          "heading": "Hadoop3.x系列，配置 NameNode 内存"
+        },
+        {
+          "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAi4AAAAkCAIAAAAhLCbHAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAEXRFWHRTb2Z0d2FyZQBTbmlwYXN0ZV0Xzt0AABPiSURBVHic7V3fi1NH+3/2y/e2+Gb3VkrZk4UuCBF7siuyFFawJ+qNhZVkvRIUuonSq7KrSUXEH2xSpSBlk5V6U7DJokIpTUwUdqFJi3aj5NAWC/WEUlavEte1f0Deiw8+jHNOTk6yu277dj4XYubMj2eemXmemWeeZ7av1WqRgoKCgoLC1uH/tpoABQUFBYV/O5QqUlBQUFDYYihVpKCgoKCwxVCqSEFBQUFhi6FUkYKCgoLCFkOpIgUFBQWFLYZSRQoKCgpbjFAo1NfX5/f7t5qQrpFKpfr6+tZfj1dVlEqlUqlUb20kEolKpcI/I5FIvV73UrDZbIZCIffMHqtyzBYKhUTCFBQUFDYVpmlGIpG+vr6+vr7+/v5IJIL0YrGo67qu6+tvIhgM9iyr28E0zUQiMT8/n8vlgsFgKBTiT4uLixtC9v97ydRsNmdnZ4nIMIxAINBtGw8fPrx7926xWBwYGCCihYUFTdMuXrzYseC9e/dKpdK9e/c++ugjIpqfn19bWxMzrK2tXbp0KZvN8ogywdevXxdTZmdno9Go2GihUCiVSh9++OHY2Fi3PVJQUFDoFrlcbnJyMhqNNhoNIjpx4sSLFy/4a7VaPX78+DqbqFQq1Wr1888/X2c9IprN5vj4+LfffgtRuX379qNHj/LXYrG4Mc20PCCZTBJRPB6v1Wpe8kswDCOZTPJPIiqXy14K6roej8f5p2VZjUZDymAYhpQISKQSkZRiGEY0GhXr3yRks1nDMAzDkNIbjUY0GvX5fESkaVo+n99sSv5ZaMc3jyiXy9FotOfiPbcorqk3T4NCz2CRuEkrsVarEVE0GuWUfD7PP/GVBWM8HiciXdc5M1LE2gzDAMGapmWzWc7DECderVYLh8NIh9BrNBqoIR6PNxoNlNU0zU55NpslIsuypPRyuYwKmWz0QgIXFCWeXW53VkWWZRERdEk4HHaU++7oTRWVy2VN07g5e7uZTMbn83mhB3sQqXKUzWazHvVib8hmsxBPkjxqNBq6rmcyGRCj67rP59s8Mv5xaMc3jyiXy1hab0wNlMtl7Nh4ptVqtTdMw98fWHHhcBjyiIjC4bDjArQsCxMAEvkNbNQajYamaY4yd0NgGIaLvMpkMjxzstlsNpvN5/NExPmlbZmmaVBj0CjMw3A4bFcnqCqZTDYaDTSEyYl/sSmv1WrJZFLUlAy7EmVghjORmUwGZz4uBR3ZarUsy/L5fOFw2LIsfIL0Y3RWRSILLMtqdwph2L+6q6J2tem6ztmy2aymaeKxplar+Xw+dy0SDofRLhSPRBIYAZXQg371DvBdkkeYEJva7j8djnzrCm9eDUDCbi0NbwbiivYObMNZWmEV2PemEFtYmNhKi0Jt86BpmuOxYP3Aht5RmgPhcFiaJ9jZ8E8+Dzj+ZLCKYjQaDegA/IRaYnWLo1JHcxeGQNd1KWc8HhePbgzIZ5ESwzD4aIGzgTSgHVQRWhIlJrbwLqRnMhlJwrqrong8zlNTrEQsommaeCCD/mDmtoNhGOhtuVwWhzmfz4s/M5lMx6rWCbs8wgzY1Eb/B/CPU0UQtVtLwxsApFsPBe0WV8g4SXoiUTTs+Hw+jyaQngH5uEmiALYsl7OdpmnSZYFhGEwMiotiE0YzwzBEUQyFJ4l46HvLsizLymazkoaQfrogn89jpyWSoeu6vbhdD/EJqdFo5PN5OGh0YaAD3SgAqzcmB9LbsdWyLGk43VWRpmnS+QbHRv6ZyWQkSx36D2spTp2OlHC1mUyGFwCO4dIZHKO+eRPdLo/sMkvBDqWK/obAAtyo2Yu9v8giqARpr42tm8vBCNKg3RKGvdedErZidUO+V6Cb7aw4jipEJAbFpd6xYZ+1keOlDl8R+Xw+3p2L7Xo3fkKjsHh3PNzY9VBLOP5irB2Fdltn7lwud+XKlWq1Cre3sbGxdDp969YtIopEInNzcwcPHnR0yx4cHCQij07SpmlaljU3N8dubM1mc+fOnQ8fPoTLYCKRmJqaun37NsiAe/fx48fn5uYCgUCxWFxbWxsaGnJ0XlxdXR0eHiaitbW19957D4lnzpy5ffs2iOQWjx49alnW0NBQIpFoNpteKHdHoVAIBoPw15RoQwBBqVQiIvh0IkOz2UwkEkgJhUKiu6SESqUSi8WQIZVK9ff39/X1JRIJMU+9XmefUb/fPz8/L35CKVQFOoPBoGmaoNzv94MGiRXNZjMWi6G5YDAoDnEulwuFQqlUCnnQ8Vwu58KWWCxmnzwufLNn8D5YPXDJC5Ppdd/cWCzmhR4vbDRN0+/39/f3Y1DsNaRSKQyT3++XGCXVL45C3ytwEU5hMtw7Xq/XR0dHq9Uql92QcAhxPT548ICIgsGgmGHXrl1E9PPPP7er4fHjx6VSyT5p6ZXfWkcafvnlFyLas2dPN4R7xY4dO6SUWCzG8+23334jopGREf4KroKYer0+Ozur6zpkIGNsbGx5ebm/vx/ChIj+/PNPep2ZRPTixQto+ufPnxeLxX379jGLfvrpJyJ69913PfYiEAgYhsFef48fPyYiyFjANM3x8XEoCCLiMCl4PkPlFIvF6elpyReaqM3WBs5L8gHqda3O5zVd16WtRD6fF02uLqeiaDRqN84mk0nWtKIah2HNbhvEXkA63kKB4//xeBwExONxXC+LwM4ClW+ICwPoYZcE9hgR89i3z/F4HCcz9mZxrFy8DI/H43C7wC6VicfJj03t4tdGo5FMJkEStop8367rupQinm5RD9hYq9VwwYuxyOfz2HnB1prP5zE3JItKPB7ncyrYIm7ovPAtm82ycRhMcDen9MwlL0xuCRvARqNhWRZHV9hp6JaNMGSR7Wq3JVgFwFsugq+4ZcFXvmURt6jol7geUUNXHd/AM729csw9SaSwPcqlKsc8SPRig2rXKThQYDb6fL52PrdYWRhQTdOSyWQ8HufMfGEjXpJxr/nQw5YnNuihdcwHGJxEuw6WCUtIDHej0SiXy7w04vE454dk5kWHfrmzRbqkF11IJLLRR2Y1Lvjxf5w4eY5B1EgNyayHHLQvgJaT5xu8GByHGYOB/7dTRSDdRfpnMhmMpWVZWBguOSWpJN4PQZ9lMhmMR28u6R4hOhwCjivEPu8lm6fjZSADq4JP4pi43Kj00255QOsiPyERxBQsKv6ZTCal+zZRE6BFcfsiWSSQQaxfYktHvtlnC2h2GU1wiTN0yyV3JoNFIk/QBXdV5IWNolXc3insJJjPKMJrEJfDYn6MozQQYi/stqOOHZdmL3sVt0M7FYLuS8LdURXxBHOshyEpHu96qNVqwVHCsUL4fbVeqRC7NsL+gJcwNgTSTkJyvxblFfY0YkQH742ge8AobMSlekRGoR4SHENagtM29IRovut4446y2KNjhyrKKCYb65o9Hh3HnR3N2/lMyi7OyWSSaZUaptd3lO4WRmyBwY52qkhalhJwO8XNubSVz+ftGeDUiHMPVqMkCiV2ON4VWZaFqyzv5lRwXBxvSKiOqoh36PjpuBtgSBVKCxVThGnuKEq8pPh8PmldiWK3nYDjFN6vSV1mXdKRb/DdF4tjO+9i3HfkEq+9jlxyZzKkg7Q9kvS3vZJu2WiHyz0zOCYJSham7ZpwVEUuHW9t0KkI8touAdajilqC+ulKDzn6K4Ofkn6CQJCKgyHirsieouCO115bGB4eFp8eWFxcvHnz5ujoKNsov/766x9//JGIbt68Wa1W7c8cMPbv33/p0qXr169PT087ZsALDjA622Ga5p07d+bm5prN5uPHj3/99dfdu3c/ffoU9lwReHBB13V+zQE4ffr0X3/9he5MT0/X63VN0yKRSKVSQeIXX3wxPDyMIqZpOr4BcevWLUzHq1evHjhwwJFUCQsLC/S6uVYy3bbDhQsXJicnh4aGTp06dezYMTww0RsCgcDz58/p1asT165d67kqoF6vr66uTk1NTU1N2T956SBuLCRjt67rlmWVSqVAINCRb6Zprq6u2l+7+uOPP7roCRFbutfJpe+++46Itm/fLib6/X4+G9mxfjZWKpXV1dV33nnH8eu9e/eIaNu2bWIiTPkLCwv2q7stRLPZxGbxxo0bG1szJNLk5GQ6nY5Go7i06Ahce0hPyVy+fJmIzp07JybivCim4N2WaDQqFsd9TA9v0/xr8ZrbgiQpiOjw4cNi4pEjR6anp6enp5eXl1utVjs9REQQ94uLi+0yXL9+/dSpU47Lr1KpwHOhv7//xIkTKysrExMTgUBgdHR0YmICBMzMzOzZs2d6evrixYutVmt5eVkiPhAIiGr12bNnOLqurKzgtvDQoUMnTpzA1/v37zu+RTQxMYFQg48//rhdRyS4SCJ3RCKRcrnc398/MzMzNDRUKBR6qweAE8TQ0BARXbhwYT1VEdGzZ8+ojaeNR0W7urpqT8RdNNCRb/V63dFo6VHWOGI9XPL4+KGI9bPRHQ5XwW9EGsITxwWSDw6cj4hI2j664OXLl5tC+it8//33RLR7924xMZ1O+3w+aQ9q3z1/9dVXRHTkyBFOaTab1Wq1o91SQYSnN+h6g8tIrKysLC4utnu8aHh4WNO0vXv33rhxQ5ypAwMDHieuCNM0nz59+vLlSziojIyM6Lo+MTExMjIyOTl58uTJsbGxpaUlR0k0ODj45MmTblvsGWNjY0+ePMnlcrFY7ODBg/l83uNRTAIv9d9//31gYGD9Pk5vvfUWEf3www+90cMwTdMuGd9++20vZf/zn/+USqVms9nDHHDEhnOpIzaKjYuLi+2MDUT06NEjeyLbqDcD3b5CdubMGcuy2DtXAuaD1AuYQ/bu3duxcn7n7f3334fjnJfNyvLyMr2utjEfRK82TmT3aODu3bv0avMN4HjqhVoFxib+kYjBwcFPP/3U8dOVK1dc5sfAwMCTJ0+mp6d7Fjpwig2FQrFY7OnTp6Ojo7xhxPbz1q1bg4ODPp8P9sZqtbpv377e2pKAy8b1nGkikcjS0hIRXb16tbcazpw5U61Wv/zyy42S2oFAwOfzLSwsSJ6y3m0+WL33798XEzEoWO0d+TY+Pk5ECCfojQYJ6+QSwgPu3Lnjvcj62Qh5VyqVpDMZDvrY/EEyMtDWBx984J3OTcX8/Hw6nV5aWmp3EIRFUTp8wAxrd4mWwHpobm4uEolks9l0Oh2LxdxLuRxiJHWC4T506JCYaD/xX7lyxQu1CiI2URWJ0UISzp07590iYZpmt3+iYnh4+OjRo8VicW5u7sCBAwMDA2Jo0cjICAvBHTt2FAqFcDjsKI/cwzsccfjwYSI6e/YsixuPsS+itRP++/yz2WxWKhXvAU+SnGpn3OgqgioSiViWJf7NDtM0v/nmG4/FT548SUSfffaZmLiwsBCNRjETOvINe4WpqSkx+icWi/FtTb1e7+pk45FL7bB//34iSqfT4tzoyFIvbJTsbKZpik3AASQcDnNbuVwOGTBtVldXRd2GHfonn3zSrgmcP1ZWVjp0uA26MlTW6/XTp08nk0nx/IHoLv4ZCATgfCz2OpfLaZrmfpoU9RBSPGojXBSxfBAh3kTW6/V0Oo0rZ5faWFJJ8TpivJdj/NO/HS4uDe6vJHhHD/WUy2X4Z+NJJfsDhd0Sw4/OtVqtZDIperbE4/F2DyDyA5feY7DZCxMO+Hh8l4h8Ph/HGLPPpehMRUT2qAJ8kqJD4O0jutvCx5TfpOA4IbhEQquBA3D/h7mGvb/sKXAdFGngfqEqKcwbBIjO3DgGia6i3AsOebE/ouHON/hEoaeGYUi+ZFIX1smljsW5RwjsgMMnaOA37NlBTnzDxoWNIEl8DYSv0KRXcOhV8LzkeImpJcVvSd6YyIAHNxH7Aj4gm/eOI/6vq6fh+IlbEXY/Osx/eLVwdJT7enfxlwNXXVzp0BweqA6HwzwcGB3mpDRYDEx1+PGCJ+iUmKfjY6AK61VF2Wy2o8Oiez2YaqKbL//dBLxZ5Ey3jRg7beVyGcWxntvRyXPU/hwF4halIK+O4MXDkhfyFGub1RsDlEOmsKgVL7exzLDmpeIsQ8XaOJIA9YAATdMQHCBmRsSAewqPndgvccXaCZA6yB1hx3oOw/TONwAxemSLqGi9itcDVR251BLiLexc8sJk7hGH4iLgA09SOdLQLRtbr1SX9GAXQh1FRol8EP8cgOOb1uVyGTxEAAN65312tYQgh26fyaE2sHtpc2gttY9EEeH+tA98u12Ko5viE8yt1/mMPbGjOOJQZeY22YKvjU6PgSr0tYT5YZomvyFBRNeuXfP7/WwtnZmZiUajoiMpHKl9Pt/S0hJO3IVCwe5v7V4P/MJFb+xUKrVt2zbRm9n+R/OkSh49erSwsCA5l9fr9cuXL8NYMTIyUiwW7eStra1ZlrVr1y7UoOs6LjAVFBQU3GGa5szMjORdVSgUDh48mMlkWIKZprlz585sNrtv374HDx6cPXuWuvEe/JfgNVVEbXycvAMG0A1ncb1e37ZtW2/Vwkx8/vz5gYGBTSJPQUHhXwj8RXDJAysWi6XTacuy+Dp8fn6eI8kMw9i7d++xY8eUFJIgO3OvMwphk/i7nqgLcaKo4VdQUNgQOIYbm6aJ0FpRZPFjoJxSr9eVLJKwiR50CgoKCv+rGBsb0zRtdnaW/TYLhcL4+Liu6+fPnxdzwqsb2UzTDAaDeBJbQYRsoFNQUFBQ8AK+jUZoka7rhw8fdjS+JRKJS5cuEVE4HEZY/RaQ+/eGUkUKCgoKClsMZaBTUFBQUNhiKFWkoKCgoLDFUKpIQUFBQWGLoVSRgoKCgsIW47+iNknhSfPn4gAAAABJRU5ErkJggg==",
+          "target": "src/content/posts/hdfs/images/configuration-e0505ef461.png",
+          "heading": "NameNode心跳并发配置",
+          "embedded": true
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-04_09-39-30-06ed5eeef54bf595fe0bfd54b047f8e1.png",
+          "target": "src/content/posts/hdfs/images/configuration-184c0103d6.png",
+          "heading": "开启回收站配置（除非需要 一般不开启）"
+        }
+      ]
+    },
+    {
+      "topic": "hdfs",
+      "slug": "benchmark",
+      "title": "HDFS：测量集群读写吞吐",
+      "series": "HDFS 生产运维与优化",
+      "keys": [
+        "生产调优/HDFS 集群测压"
+      ],
+      "description": "运行 TestDFSIO 读写测试，理解吞吐、任务平均速率与测试条件对结果的影响。",
+      "opening": "复制一次小文件的耗时，很难代表整个集群的吞吐。TestDFSIO 会让多个任务读写一组测试文件；只有同时记录文件数量、大小、副本、并发和磁盘状态，结果才具有比较意义。",
+      "scene": "运动场边的傍晚，两位女孩用秒表记录几条传球通道完成同样数量彩球的时间",
+      "index": 2,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/%E7%94%9F%E4%BA%A7%E8%B0%83%E4%BC%98/HDFS%20%E9%9B%86%E7%BE%A4%E6%B5%8B%E5%8E%8B/",
+      "file": "src/content/posts/hdfs/benchmark.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/benchmark.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-04_10-02-23-0b28eeb51b72f0a8d2838658e32426bb.png",
+          "target": "src/content/posts/hdfs/images/benchmark-3cbf4250f5.png",
+          "heading": "测试HDFS写性能"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-04_10-16-05-b396c42df85fd87af265507593f95a35.png",
+          "target": "src/content/posts/hdfs/images/benchmark-27e54a0602.png",
+          "heading": "测试HDFS写性能"
+        }
+      ]
+    },
+    {
+      "topic": "hdfs",
+      "slug": "scaling",
+      "title": "HDFS：增加节点、退役节点与均衡数据",
+      "series": "HDFS 生产运维与优化",
+      "keys": [
+        "生产调优/HDFS 集群扩容及缩容"
+      ],
+      "description": "配置节点准入和退役流程，在确认副本完整后调整容量并运行数据均衡。",
+      "opening": "加入一台新服务器后，旧数据不会立刻平均搬过去；准备移除服务器时，也不能直接关机。扩容关注节点准入和数据均衡，缩容则先迁移副本并确认退役完成。",
+      "scene": "社团仓库，两位女孩把旧架上的文件盒分到新书架，先核对副本标签才把空架推走",
+      "index": 3,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/%E7%94%9F%E4%BA%A7%E8%B0%83%E4%BC%98/HDFS%20%E9%9B%86%E7%BE%A4%E6%89%A9%E5%AE%B9%E5%8F%8A%E7%BC%A9%E5%AE%B9/",
+      "file": "src/content/posts/hdfs/scaling.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/scaling.md",
+      "assets": [
+        {
+          "source": "data:image/png;base64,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",
+          "target": "src/content/posts/hdfs/images/scaling-cb05dadd03.png",
+          "heading": "黑名单退役服务器",
+          "embedded": true
+        },
+        {
+          "source": "data:image/png;base64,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",
+          "target": "src/content/posts/hdfs/images/scaling-47a5c30b3c.png",
+          "heading": "黑名单退役服务器",
+          "embedded": true
+        }
+      ]
+    },
+    {
+      "topic": "hdfs",
+      "slug": "recovery",
+      "title": "HDFS：检查安全模式并处理节点故障",
+      "series": "HDFS 生产运维与优化",
+      "keys": [
+        "生产调优/HDFS 故障排除"
+      ],
+      "description": "从日志、块状态与安全模式定位问题，区分检查点恢复和高可用切换。",
+      "opening": "客户端无法写入时，先查看集群处于什么状态，再决定是否需要恢复操作。安全模式、缺失块、NameNode 元数据损坏和慢磁盘有不同的证据，处理顺序也不同。",
+      "scene": "雨夜档案室，一位女孩拿手电核查受潮盒子的标签，另一位对照备份册把完好的文件放到干燥桌面",
+      "index": 4,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/%E7%94%9F%E4%BA%A7%E8%B0%83%E4%BC%98/HDFS%20%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4/",
+      "file": "src/content/posts/hdfs/recovery.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/recovery.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-04_12-55-07-b0ba346a6d08839f3f3e1f83da9edb01.png",
+          "target": "src/content/posts/hdfs/images/recovery-7f7417676a.png",
+          "heading": "小文件归档"
+        }
+      ]
+    },
+    {
+      "topic": "hdfs",
+      "slug": "storage",
+      "title": "HDFS：选择存储策略并处理小文件",
+      "series": "HDFS 生产运维与优化",
+      "keys": [
+        "生产调优/HDFS 存储优化",
+        "生产调优/HDFS 小文件优化"
+      ],
+      "description": "比较副本与纠删码、冷热存储、HAR 与输入合并，分别解决容量和小文件开销。",
+      "opening": "磁盘容量不足和文件数量太多是两类问题。纠删码与存储策略改变数据如何落盘；归档、上游合并和输入切片影响文件数量或计算任务数量。先识别瓶颈，再选择对应办法。",
+      "scene": "旧书店的下午，两位女孩把零散便条装订成册，再把常用书移近桌边、旧册放到高处",
+      "index": 5,
+      "category": "HDFS",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/%E7%94%9F%E4%BA%A7%E8%B0%83%E4%BC%98/HDFS%20%E5%AD%98%E5%82%A8%E4%BC%98%E5%8C%96/",
+      "file": "src/content/posts/hdfs/storage.md",
+      "draft": "outputs/hadoop-migration/drafts/hdfs/storage.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-04_11-52-50-67ce1cb0136bc8045d67444437e5746e.png",
+          "target": "src/content/posts/hdfs/images/storage-6f90cac525.png",
+          "heading": "异构存储（冷热数据分离）"
+        }
+      ]
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "model",
+      "title": "MapReduce：把输入记录变成分组统计结果",
+      "series": "MapReduce 编程与执行",
+      "keys": [
+        "MapReduce/MapReduce概述",
+        "MapReduce/MapReduce工作流程",
+        "MapReduce/MapReduce内核解析",
+        "MapReduce/MapReduce开发总结"
+      ],
+      "description": "沿输入、Map、Shuffle 和 Reduce 理解作业执行，明确各接口和并行任务的职责。",
+      "opening": "一份日志需要按用户汇总时，可以让多个 Mapper 独立处理记录，再把相同键的数据交给同一个 Reducer。本文沿数据流说明每个接口做什么，以及并行度在哪里决定。",
+      "scene": "暖光教室，两位女孩先各自整理一叠彩卡，再按颜色送入分组盒中统计数量",
+      "index": 1,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/MapReduce%E6%A6%82%E8%BF%B0/",
+      "file": "src/content/posts/mapreduce/model.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/model.md",
+      "assets": [
+        {
+          "source": "assets/images/20220420102058-b3224512f2a7cf757da2da58043cac66.png",
+          "target": "src/content/posts/mapreduce/images/model-afb5518ad5.png",
+          "heading": "MapReduce核心思想"
+        },
+        {
+          "source": "assets/images/20220420154255-ee7e0eb8398bcda2b95a227833f4e759.png",
+          "target": "src/content/posts/mapreduce/images/model-ae18e8d7a0.png",
+          "heading": "MapReduce原理图"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-22_11-01-06-d788b1be381da8a74910fdd5a50ab355.png",
+          "target": "src/content/posts/mapreduce/images/model-49e629d628.png",
+          "heading": "MapReduce原理图"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-22_11-16-53-ac57641dcde658d88cf6fd6f23373881.png",
+          "target": "src/content/posts/mapreduce/images/model-5bbcacd487.png",
+          "heading": "MapReduce原理图"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-23_16-06-05-5959333f8041dc733790c03b1ecee2d4.png",
+          "target": "src/content/posts/mapreduce/images/model-f4a7a619ec.png",
+          "heading": "MapTask 工作机制"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-23_16-13-31-0a72f92351c8b27d2d682e0bc9cac7f1.png",
+          "target": "src/content/posts/mapreduce/images/model-656cd82a3c.png",
+          "heading": "ReduceTask工作机制"
+        }
+      ]
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "wordcount",
+      "title": "MapReduce：编写并提交 WordCount",
+      "series": "MapReduce 编程与执行",
+      "keys": [
+        "MapReduce/WordCount案例",
+        "Yarn/Yarn的Tool接口案例"
+      ],
+      "description": "实现完整 WordCount，使用 ToolRunner 解析通用参数，在本地和集群上检查输出。",
+      "opening": "词频统计把 MapReduce 的输入、映射、分组与汇总连成一个可以运行的程序。本篇提供完整 Maven 项目结构和 Java 代码，再通过 ToolRunner 把配置参数与输入输出路径分开。",
+      "scene": "午后阅读室，一位女孩逐页把词语记在小卡上，另一位将相同图案的卡片叠起清点",
+      "index": 2,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/WordCount%E6%A1%88%E4%BE%8B/",
+      "file": "src/content/posts/mapreduce/wordcount.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/wordcount.md",
+      "assets": []
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "serialization",
+      "title": "MapReduce：用 Writable 传递自定义数据",
+      "series": "MapReduce 编程与执行",
+      "keys": [
+        "MapReduce/Hadoop序列化"
+      ],
+      "description": "实现 Writable 的读写协议，用流量统计示例传递并累加结构化数据。",
+      "opening": "一条统计结果可能同时包含上传流量、下载流量和总量，单个 LongWritable 已经不够。自定义 Writable 可以把这些字段作为一个值在任务之间传输，关键是写入与读取遵守同一顺序。",
+      "scene": "夜晚工作台，一位女孩把三种颜色的珠子按固定顺序装入小袋，另一位依顺序取出复原",
+      "index": 3,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/Hadoop%E5%BA%8F%E5%88%97%E5%8C%96/",
+      "file": "src/content/posts/mapreduce/serialization.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/serialization.md",
+      "assets": []
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "input",
+      "title": "MapReduce：理解输入切片与小文件合并",
+      "series": "MapReduce 编程与执行",
+      "keys": [
+        "MapReduce/InputFormat数据输入"
+      ],
+      "description": "分清 HDFS 块与 InputSplit，理解 TextInputFormat 和 CombineTextInputFormat 的任务划分。",
+      "opening": "同样大小的数据，有时启动几个 Mapper，有时却启动成千上万个。决定 MapTask 数量的是逻辑输入切片；文件格式、可切分性和文件数量都会影响切片，不能只用总字节数判断。",
+      "scene": "晨间画室，一位女孩把长纸带分成适合加工的段落，另一位把许多小纸片合放进一个工作托盘",
+      "index": 4,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/InputFormat%E6%95%B0%E6%8D%AE%E8%BE%93%E5%85%A5/",
+      "file": "src/content/posts/mapreduce/input.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/input.md",
+      "assets": [
+        {
+          "source": "assets/images/20220420154547-afdf742e571f961a0730b5780cc0fb75.png",
+          "target": "src/content/posts/mapreduce/images/input-bfe05d9e65.png",
+          "heading": "切片与MapTask并行度决定机制"
+        },
+        {
+          "source": "assets/images/20220420154740-2545b87fcfc1767effa0f22aec34c959.png",
+          "target": "src/content/posts/mapreduce/images/input-3570adbca8.png",
+          "heading": "Job提交流程源码和切片源码详解"
+        }
+      ]
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "shuffle",
+      "title": "MapReduce：配置分区、排序与 Combiner",
+      "series": "MapReduce 编程与执行",
+      "keys": [
+        "MapReduce/Shuffle机制"
+      ],
+      "description": "用流量统计理解分区和 WritableComparable 排序，并判断何时可以使用 Combiner。",
+      "opening": "Mapper 输出的键值对在进入 Reducer 前，还要经历分区、缓存、排序、合并和网络传输。这里的规则决定相同键能否汇合、结果按什么顺序出现，以及中间数据能否提前汇总。",
+      "scene": "文化祭准备台，两位女孩将彩色书签先按区域装盒，再按长度排齐，把相同的小束合在一起",
+      "index": 5,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/Shuffle%E6%9C%BA%E5%88%B6/",
+      "file": "src/content/posts/mapreduce/shuffle.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/shuffle.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-22_14-22-48-aa9a3658ae5958b25b6f336f4e392806.png",
+          "target": "src/content/posts/mapreduce/images/shuffle-3d8432d431.png",
+          "heading": ""
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-22_14-45-50-340a650278da3d9b0c963c41fc85bea4.png",
+          "target": "src/content/posts/mapreduce/images/shuffle-d8a5445e39.png",
+          "heading": "默认分区逻辑"
+        }
+      ]
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "output",
+      "title": "MapReduce：用 OutputFormat 分流写出结果",
+      "series": "MapReduce 编程与执行",
+      "keys": [
+        "MapReduce/OutputFormat数据输出"
+      ],
+      "description": "实现自定义 RecordWriter 与 OutputFormat，把不同类型记录写到对应输出文件。",
+      "opening": "清洗后的记录需要按规则写入不同文件时，可以把输出策略放进 OutputFormat。实现时除了写出内容，还要考虑任务重试、输出提交和资源关闭，避免多个尝试直接覆盖同一文件。",
+      "scene": "夕阳下的邮务社，一位女孩按信封上的图案将两类信放到不同投递箱，另一位封好已完成的一叠",
+      "index": 6,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/OutputFormat%E6%95%B0%E6%8D%AE%E8%BE%93%E5%87%BA/",
+      "file": "src/content/posts/mapreduce/output.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/output.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-23_14-20-02-14b973701435b7f15a87d9c4681a9a22.png",
+          "target": "src/content/posts/mapreduce/images/output-31bb4d4cfb.png",
+          "heading": "OutputFormat实现类"
+        }
+      ]
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "joins",
+      "title": "MapReduce：连接两份数据并处理倾斜",
+      "series": "MapReduce 数据处理",
+      "keys": [
+        "MapReduce/Join应用"
+      ],
+      "description": "比较 Reduce Join 与 Map Join，用订单和商品数据完成连接并分析热点键。",
+      "opening": "订单中只有商品编号，报表却需要商品名称。可以在 Reducer 汇合两份数据，也可以把足够小的商品表送到 Mapper 本地。两种方式的数据传输与内存要求不同，热点键还可能拖慢整个作业。",
+      "scene": "咖啡馆柜台，两位女孩对照订单小票和菜品卡配齐托盘，一旁把重复最多的订单分成几叠",
+      "index": 1,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/Join%E5%BA%94%E7%94%A8/",
+      "file": "src/content/posts/mapreduce/joins.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/joins.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-24_10-30-05-00beeddd9fa5c895ed53f5752d7b8be2.png",
+          "target": "src/content/posts/mapreduce/images/joins-66ce2438fb.png",
+          "heading": "Map Join"
+        }
+      ]
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "etl",
+      "title": "MapReduce：清洗日志并统计无效记录",
+      "series": "MapReduce 数据处理",
+      "keys": [
+        "MapReduce/MapReduce ETL用法"
+      ],
+      "description": "在 Mapper 中校验和清洗日志，使用 Counter 记录无效数据并检查输出。",
+      "opening": "直接把异常行丢掉，最后只能看到记录变少，却不知道原因。日志清洗应明确输入格式、保留条件和输出格式，并把拒绝的原因计数，才能发现上游格式是否变化。",
+      "scene": "雨后美术室，一位女孩筛选印刷稿，把污损页放进单独托盘，并在小本上记下每类问题的数量",
+      "index": 2,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/MapReduce%20ETL%E7%94%A8%E6%B3%95/",
+      "file": "src/content/posts/mapreduce/etl.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/etl.md",
+      "assets": []
+    },
+    {
+      "topic": "mapreduce",
+      "slug": "compression",
+      "title": "Hadoop：为输入、中间结果与输出选择压缩",
+      "series": "MapReduce 数据处理",
+      "keys": [
+        "MapReduce/Hadoop数据压缩",
+        "Hive/压缩/Hadoop数据压缩"
+      ],
+      "description": "比较压缩率、CPU 开销与可切分性，分别配置 Map 输出和最终结果压缩。",
+      "opening": "压缩减少磁盘和网络字节，却需要额外 CPU。输入文件、Map 输出和最终输出处于不同阶段，对可切分性和后续读取的要求也不同，不能用一个配置代替所有阶段的选择。",
+      "scene": "旅行准备中的卧室，两位女孩把衣物折入不同收纳袋，一人对比压紧前后的体积，另一位留出容易取用的小袋",
+      "index": 3,
+      "category": "MapReduce",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/MapReduce/Hadoop%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9/",
+      "file": "src/content/posts/mapreduce/compression.md",
+      "draft": "outputs/hadoop-migration/drafts/mapreduce/compression.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-24_16-05-18-214d9279656b9a6020a467687bd3ad93.png",
+          "target": "src/content/posts/mapreduce/images/compression-5d5bfdaec7.png",
+          "heading": "压缩位置选择"
+        }
+      ]
+    },
+    {
+      "topic": "yarn",
+      "slug": "architecture",
+      "title": "YARN：追踪应用从提交到容器运行",
+      "series": "YARN 资源管理与调度",
+      "keys": [
+        "Yarn/Yarn概述"
+      ],
+      "description": "理解 ResourceManager、NodeManager、ApplicationMaster 与 Container 的协作。",
+      "opening": "一个 MapReduce 作业提交之后，YARN 负责分配执行所需的资源。ApplicationMaster 再协调具体任务；把这两个层次分开，才能看懂应用、尝试和容器之间的关系。",
+      "scene": "夜晚剧场后台，一位女孩拿总排期分配房间，另一位带着小组安排每个人到对应工作台",
+      "index": 1,
+      "category": "YARN",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Yarn/Yarn%E6%A6%82%E8%BF%B0/",
+      "file": "src/content/posts/yarn/architecture.md",
+      "draft": "outputs/hadoop-migration/drafts/yarn/architecture.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-24_16-53-44-b4c406d7ab3f9c404682c8ebec14240f.png",
+          "target": "src/content/posts/yarn/images/architecture-2786a41b67.png",
+          "heading": "Yarn 继承架构"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-24_16-57-16-243dda3b8663042ef8867967489497ca.png",
+          "target": "src/content/posts/yarn/images/architecture-0cf1d062d5.png",
+          "heading": "Yarn工作机制"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-24_16-59-17-668c2762354bf06a91845743b61ad10d.png",
+          "target": "src/content/posts/yarn/images/architecture-264b484304.png",
+          "heading": "HDFS、YARN、MapReduce三者关系"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-24_16-57-16-243dda3b8663042ef8867967489497ca.png",
+          "target": "src/content/posts/yarn/images/architecture-0cf1d062d5.png",
+          "heading": "作业提交之YARN"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-24_17-02-21-06551758cd7ae8b0e428c43cff9eb52b.png",
+          "target": "src/content/posts/yarn/images/architecture-f50df68868.png",
+          "heading": "作业提交之HDFS&MapReduce"
+        }
+      ]
+    },
+    {
+      "topic": "yarn",
+      "slug": "commands",
+      "title": "YARN：查询应用、容器与聚合日志",
+      "series": "YARN 资源管理与调度",
+      "keys": [
+        "Yarn/Yarn常用命令"
+      ],
+      "description": "沿 application、attempt 与 container 标识定位任务，查询节点、队列与日志。",
+      "opening": "网页上显示应用失败，还需要知道失败发生在哪一次尝试、哪个容器。本文从 Application ID 开始，逐层查看状态和日志，再检查节点与队列资源。",
+      "scene": "图书馆服务台，一位女孩沿目录卡、借阅单和盒号逐级查找文件，另一位递来对应的记录册",
+      "index": 2,
+      "category": "YARN",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Yarn/Yarn%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/",
+      "file": "src/content/posts/yarn/commands.md",
+      "draft": "outputs/hadoop-migration/drafts/yarn/commands.md",
+      "assets": []
+    },
+    {
+      "topic": "yarn",
+      "slug": "schedulers",
+      "title": "YARN：比较队列调度与资源公平",
+      "series": "YARN 资源管理与调度",
+      "keys": [
+        "Yarn/Yarn调度器和调度算法"
+      ],
+      "description": "比较 FIFO、Capacity 与 Fair 调度器，理解容量保证、共享资源和 DRF。",
+      "opening": "多个团队共用一套集群时，调度器需要决定谁先得到资源、谁至少应得到多少，以及空闲资源能否借用。队列策略决定的是资源分配，具体任务如何推进仍由各应用管理。",
+      "scene": "活动室里三组女孩等候使用不同大小的画架，一位拿着预约册协调顺序并把空闲画架借给下一组",
+      "index": 3,
+      "category": "YARN",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Yarn/Yarn%E8%B0%83%E5%BA%A6%E5%99%A8%E5%92%8C%E8%B0%83%E5%BA%A6%E7%AE%97%E6%B3%95/",
+      "file": "src/content/posts/yarn/schedulers.md",
+      "draft": "outputs/hadoop-migration/drafts/yarn/schedulers.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-24_17-12-10-0c674f114c105de012cf98717e783978.png",
+          "target": "src/content/posts/yarn/images/schedulers-306df9e2fe.png",
+          "heading": "先进先出调度器（FIFO）"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-24_17-26-06-49f90e0463180bb27ce77a033923b761.png",
+          "target": "src/content/posts/yarn/images/schedulers-a0b4bb1001.png",
+          "heading": "容量调度器（Capacity Scheduler）"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-24_17-28-57-8f13fdc8985ea738706c6b7c20922497.png",
+          "target": "src/content/posts/yarn/images/schedulers-0bf5af829d.png",
+          "heading": "容量调度器资源分配算法"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_09-46-12-1a2f37343c8fc7c994188408c6dd4545.png",
+          "target": "src/content/posts/yarn/images/schedulers-9981858da3.png",
+          "heading": "公平调度器（Fair Scheduler）"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_09-48-43-2d283a9e8cd898efc90b3a6f3710abf1.png",
+          "target": "src/content/posts/yarn/images/schedulers-6b26ea02fe.png",
+          "heading": "公平调度器——缺额"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_10-57-48-e1e8df5e682aa219e08a44f810a91b72.png",
+          "target": "src/content/posts/yarn/images/schedulers-ac365b602d.png",
+          "heading": "Fair"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_10-34-01-6c1888bdf5cce1a316dbefd33314bcca.png",
+          "target": "src/content/posts/yarn/images/schedulers-2ddfe1488d.png",
+          "heading": "公平调度器资源分配算法"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_10-36-11-eca50c0ec4a557ace8a6112529f0065a.png",
+          "target": "src/content/posts/yarn/images/schedulers-4ae8a5486e.png",
+          "heading": "公平调度器资源分配算法"
+        }
+      ]
+    },
+    {
+      "topic": "yarn",
+      "slug": "resources",
+      "title": "YARN：计算节点与任务的资源配置",
+      "series": "YARN 资源管理与调度",
+      "keys": [
+        "Yarn/Yarn案例实操"
+      ],
+      "description": "根据节点容量和任务需求配置容器内存、虚拟核与 ApplicationMaster，检查资源等待。",
+      "opening": "机器有多少内存，不等于容器就能全部使用。先扣除系统和服务开销，再确定节点可供调度的资源、单个容器范围以及 Map/Reduce 任务申请量，才能判断并发为何受限。",
+      "scene": "手工教室，两位女孩根据工作台尺寸摆放不同大小的材料垫，留出通道并核对可同时工作的座位",
+      "index": 4,
+      "category": "YARN",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Yarn/Yarn%E6%A1%88%E4%BE%8B%E5%AE%9E%E6%93%8D/",
+      "file": "src/content/posts/yarn/resources.md",
+      "draft": "outputs/hadoop-migration/drafts/yarn/resources.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-25_15-15-50-0d54cd80120db84d71d60750e51b8098.png",
+          "target": "src/content/posts/yarn/images/resources-63dbc93b85.png",
+          "heading": "Yarn生产环境核心参数"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_15-39-17-e300a2007028930889a848cabe327369.png",
+          "target": "src/content/posts/yarn/images/resources-ee68de6d63.png",
+          "heading": "Yarn生产环境核心参数配置案例"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_15-45-09-3b253f29055d0e50a4535552edd3dd9e.png",
+          "target": "src/content/posts/yarn/images/resources-e5179bb235.png",
+          "heading": "关闭虚拟内存检查原因"
+        }
+      ]
+    },
+    {
+      "topic": "yarn",
+      "slug": "queues",
+      "title": "YARN：配置多队列并提交任务",
+      "series": "YARN 资源管理与调度",
+      "keys": [
+        "Yarn/Yarn案例实操"
+      ],
+      "description": "为 Capacity 和 Fair 调度器分别配置队列，提交作业并检查容量、优先级与资源分配。",
+      "opening": "不同团队的作业需要各自的队列，并能在其他队列空闲时使用剩余资源。本篇分别给出两种调度器的实验配置，修改后通过刷新和实际提交核对队列行为。",
+      "scene": "午后社团活动室，两位女孩把不同颜色的预约卡放入两条队列，空出来的工作台旁放着可借用的牌子",
+      "index": 5,
+      "category": "YARN",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Yarn/Yarn%E6%A1%88%E4%BE%8B%E5%AE%9E%E6%93%8D/",
+      "file": "src/content/posts/yarn/queues.md",
+      "draft": "outputs/hadoop-migration/drafts/yarn/queues.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-25_16-17-02-4898687318691ded04cf0b8fe1b252ec.png",
+          "target": "src/content/posts/yarn/images/queues-32e6a792eb.png",
+          "heading": "容量调度器多队列提交案例"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_16-18-48-a4f41b5cae2130c4c0021ddaae113b52.png",
+          "target": "src/content/posts/yarn/images/queues-b8e9887d92.png",
+          "heading": "容量调度器多队列提交案例"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_16-36-51-376ff618553a09dc06837147b161a387.png",
+          "target": "src/content/posts/yarn/images/queues-92eb53567c.png",
+          "heading": "pi 底层原理"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-25_16-57-57-1ad607c3b444a417c43097fc13bd73c5.png",
+          "target": "src/content/posts/yarn/images/queues-74a00a6ca5.png",
+          "heading": "测试提交任务"
+        }
+      ]
+    },
+    {
+      "topic": "hive",
+      "slug": "basics",
+      "title": "Hive：从表结构理解离线数据查询",
+      "series": "Hive 入门与数据管理",
+      "keys": [
+        "Hive/Hive概述",
+        "Hive/Hive数据类型"
+      ],
+      "description": "理解 Hive 表、元数据与执行引擎，认识基本类型、集合类型和类型转换。",
+      "opening": "文件已经放在 HDFS 上，怎样用 SQL 查询其中的数据？Hive 用元数据描述文件和列，再把查询交给执行引擎处理。表结构决定数据如何被解释，也决定后续查询能使用哪些表达式。",
+      "scene": "窗边阅读室，一位女孩给文件盒贴上列示内容的索引卡，另一位打开盒子按索引找出对应材料",
+      "index": 1,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/Hive%E6%A6%82%E8%BF%B0/",
+      "file": "src/content/posts/hive/basics.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/basics.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-04-29_10-44-20-da25647146d3e77d5899371e6246a57f.png",
+          "target": "src/content/posts/hive/images/basics-803e01da91.png",
+          "heading": "Hive 本质"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-29_11-01-48-2dbc024dadfbb6902d993f6dbe181f05.png",
+          "target": "src/content/posts/hive/images/basics-68b19eee78.png",
+          "heading": "Hive 架构原理"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-04-29_11-08-00-8d3d3948ca4b1e56e4289b0727ef35f6.png",
+          "target": "src/content/posts/hive/images/basics-db45c24a59.png",
+          "heading": "Hive 架构原理"
+        }
+      ]
+    },
+    {
+      "topic": "hive",
+      "slug": "setup",
+      "title": "Hive：配置元数据库并使用 Beeline 查询",
+      "series": "Hive 入门与数据管理",
+      "keys": [
+        "Hive/Hive安装",
+        "Hive/Hive常用交互命令"
+      ],
+      "description": "安装 Hive 3.1.2，初始化 MySQL 元数据，启动服务并用 Beeline 执行脚本。",
+      "opening": "Hive 命令能启动，却可能因为元数据库未初始化、驱动缺失或服务地址不一致而无法查询。本篇依次准备元数据库、初始化 schema、启动服务，再分别执行一条 SQL 和一个脚本文件。",
+      "scene": "夜晚咖啡馆，两位女孩把菜单索引册放到柜台，一人接好服务铃，另一位照着点单卡验证能找到餐点",
+      "index": 2,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/Hive%E5%AE%89%E8%A3%85/",
+      "file": "src/content/posts/hive/setup.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/setup.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "tables",
+      "title": "Hive：创建数据库、管理表与外部表",
+      "series": "Hive 入门与数据管理",
+      "keys": [
+        "Hive/DDL/库",
+        "Hive/DDL/表"
+      ],
+      "description": "创建与修改库表，比较管理表和外部表的数据生命周期及删除行为。",
+      "opening": "同样是 DROP TABLE，有的表会连文件一起删除，有的只移除元数据。建表时先决定数据由谁管理，再选择表类型、存储路径和分隔符，才能让后续维护符合预期。",
+      "scene": "档案馆午后，两位女孩把自有藏书和借来的文件分别放进不同托盘，逐一核对归还标签",
+      "index": 3,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DDL/%E5%BA%93/",
+      "file": "src/content/posts/hive/tables.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/tables.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "data-transfer",
+      "title": "Hive：导入、写入与导出表数据",
+      "series": "Hive 入门与数据管理",
+      "keys": [
+        "Hive/DML/数据导入",
+        "Hive/DML/数据导出"
+      ],
+      "description": "比较 LOAD、INSERT、LOCATION、IMPORT 与 EXPORT，区分移动文件和执行查询写入。",
+      "opening": "将文件关联到 Hive 表，有时只需移动文件，有时必须执行查询并转换数据。不同操作还会决定是否覆盖原有内容。本文用一张小表说明各条路径及其检查方法。",
+      "scene": "午后厨房，两位女孩将食材从篮子移到准备台，一人照配方加工后装入新盒，另一位保留原料标签",
+      "index": 4,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DML/%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5/",
+      "file": "src/content/posts/hive/data-transfer.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/data-transfer.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "partitions",
+      "title": "Hive：管理静态分区与动态分区",
+      "series": "Hive 入门与数据管理",
+      "keys": [
+        "Hive/DML/分区表"
+      ],
+      "description": "创建单级和多级分区，修复目录与元数据关联，并正确配置动态分区写入。",
+      "opening": "按天查询日志时，如果表能按日期分区，就可以只扫描相关目录。目录存在和 Hive 已登记该分区是两件事；写入和修复时要同时检查文件路径与元数据。",
+      "scene": "温暖的档案室，两位女孩先按月份再按日期把照片放进抽屉，一人给新抽屉补上目录卡",
+      "index": 5,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DML/%E5%88%86%E5%8C%BA%E8%A1%A8/",
+      "file": "src/content/posts/hive/partitions.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/partitions.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "buckets",
+      "title": "Hive：理解分桶、写入与抽样查询",
+      "series": "Hive 入门与数据管理",
+      "keys": [
+        "Hive/DML/分桶表"
+      ],
+      "description": "理解分桶列、桶数和写入约束，使用 TABLESAMPLE 检查分桶数据。",
+      "opening": "分区按目录缩小扫描范围，分桶则按列值的哈希规则组织数据文件。只有写入过程遵守分桶规则，桶信息才有意义；建表声明本身不会把已有文件重新整理。",
+      "scene": "午后社团工坊，两位女孩按卡片上的圆点规则将卡片分到四个篮子，再从固定篮子抽取一叠检查",
+      "index": 6,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DML/%E5%88%86%E6%A1%B6%E8%A1%A8/",
+      "file": "src/content/posts/hive/buckets.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/buckets.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "queries",
+      "title": "Hive：选择列、筛选行与限制结果",
+      "series": "Hive 查询与分析",
+      "keys": [
+        "Hive/DQL/select",
+        "Hive/DQL/from",
+        "Hive/DQL/where",
+        "Hive/DQL/limit"
+      ],
+      "description": "用一组订单数据练习 SELECT、WHERE、别名、去重与 LIMIT，正确处理 NULL。",
+      "opening": "一张表里有很多行列，查询通常先确定数据来源，再选择列和筛选条件。本文使用同一组订单数据，让每条 SQL 都有明确输入和结果，并说明 NULL、模式匹配和结果顺序的边界。",
+      "scene": "窗边长桌，一位女孩从一盒明信片中挑出符合图案和日期条件的几张，另一位排出准备展示的一小组",
+      "index": 1,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/select/",
+      "file": "src/content/posts/hive/queries.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/queries.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "aggregation",
+      "title": "Hive：分组统计并筛选汇总结果",
+      "series": "Hive 查询与分析",
+      "keys": [
+        "Hive/DQL/分组",
+        "Hive/DQL/函数/聚合函数"
+      ],
+      "description": "结合 GROUP BY、HAVING 与聚合函数统计订单，区分行过滤和分组过滤。",
+      "opening": "统计每个地区的订单数量时，一行明细会变成一个分组中的成员。WHERE 在分组前筛选行，HAVING 在分组后筛选结果；COUNT 对 NULL 的处理也会改变统计值。",
+      "scene": "傍晚阅读室，两位女孩按封面颜色分好书堆，逐堆记录数量，再挑出达到展示数量的书堆",
+      "index": 2,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E5%88%86%E7%BB%84/",
+      "file": "src/content/posts/hive/aggregation.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/aggregation.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "sorting",
+      "title": "Hive：区分全局排序、局部排序与分发",
+      "series": "Hive 查询与分析",
+      "keys": [
+        "Hive/DQL/排序"
+      ],
+      "description": "比较 ORDER BY、SORT BY、DISTRIBUTE BY 与 CLUSTER BY 的排序范围和分发规则。",
+      "opening": "输出文件内部有序，并不意味着所有文件合起来也有序。Hive 的几组排序和分发语句解决不同问题：是否全局有序、哪些行进入同一 Reducer，以及每个 Reducer 内部的顺序。",
+      "scene": "画室长桌，两位女孩先把画稿分到几个托盘并在盘内排好，随后把所有画稿合成一条连续序列",
+      "index": 3,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E6%8E%92%E5%BA%8F/",
+      "file": "src/content/posts/hive/sorting.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/sorting.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "joins",
+      "title": "Hive：连接多张表并比较查询结果集",
+      "series": "Hive 查询与分析",
+      "keys": [
+        "Hive/DQL/联合查询/join连接类型",
+        "Hive/DQL/联合查询/union",
+        "Hive/DQL/联合查询/union all",
+        "Hive/DQL/联合查询/intersect",
+        "Hive/DQL/联合查询/minus"
+      ],
+      "description": "通过小数据集比较内外连接、UNION 与集合差异，并说明 Hive 版本支持范围。",
+      "opening": "连接把匹配的列放到同一行，集合运算把兼容的查询结果组合起来。两者对重复行和 NULL 的处理不同，先用小数据集看清结果，再把规则用于实际报表。",
+      "scene": "午后相册桌，两位女孩对照两本相册找出同一地点的照片，把共同照片和各自独有的照片放到不同区域",
+      "index": 4,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E8%81%94%E5%90%88%E6%9F%A5%E8%AF%A2/join%E8%BF%9E%E6%8E%A5%E7%B1%BB%E5%9E%8B/",
+      "file": "src/content/posts/hive/joins.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/joins.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "strings",
+      "title": "Hive：清理字符串并提取结构化字段",
+      "series": "Hive 函数与窗口分析",
+      "keys": [
+        "Hive/DQL/函数/查询函数用法",
+        "Hive/DQL/函数/字符串函数"
+      ],
+      "description": "查找函数签名，使用字符串、正则、URL 与 JSON 函数清理和提取字段。",
+      "opening": "日志字段常混有空格、大小写、URL 或 JSON。先用函数帮助确认签名和返回类型，再把原始字符串变成可以分组统计的字段，比一次写很长的表达式更容易检查。",
+      "scene": "雨天手帐桌，一位女孩修整纸条边缘，另一位从剪报中取出地址和日期并贴进对应格子",
+      "index": 1,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E5%87%BD%E6%95%B0/%E6%9F%A5%E8%AF%A2%E5%87%BD%E6%95%B0%E7%94%A8%E6%B3%95/",
+      "file": "src/content/posts/hive/strings.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/strings.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "numbers-conditions",
+      "title": "Hive：计算数值并处理条件与空值",
+      "series": "Hive 函数与窗口分析",
+      "keys": [
+        "Hive/DQL/函数/数值计算",
+        "Hive/DQL/函数/条件运算"
+      ],
+      "description": "使用数值函数、CASE、IF 与 COALESCE，明确取整、精度和 NULL 的影响。",
+      "opening": "金额计算和状态分类经常出现在同一条查询中。数值类型、舍入方式和 NULL 会一起影响结果，所以先确认字段类型，再编写计算和条件表达式。",
+      "scene": "夜晚社团账桌，两位女孩用算盘和分类夹整理零钱，一人将缺失金额的格子留空并贴上待核对便条",
+      "index": 2,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E5%87%BD%E6%95%B0/%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97/",
+      "file": "src/content/posts/hive/numbers-conditions.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/numbers-conditions.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "dates",
+      "title": "Hive：转换日期时间并计算时间区间",
+      "series": "Hive 函数与窗口分析",
+      "keys": [
+        "Hive/DQL/函数/日期函数"
+      ],
+      "description": "转换时间戳和日期，计算日期差、月份边界，并检查时区及格式模式。",
+      "opening": "同一个时间戳在不同时区可能落到不同日期。日期计算前先确定输入是秒、毫秒还是文本，再明确会话时区和格式模式，避免日报边界偏移。",
+      "scene": "窗边夜景中，两位女孩把旅行照片按日历排好，一人对照两地时钟把跨日的照片移到正确日期",
+      "index": 3,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E5%87%BD%E6%95%B0/%E6%97%A5%E6%9C%9F%E5%87%BD%E6%95%B0/",
+      "file": "src/content/posts/hive/dates.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/dates.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "windows",
+      "title": "Hive：保留明细并计算排名与累计值",
+      "series": "Hive 函数与窗口分析",
+      "keys": [
+        "Hive/DQL/函数/开窗函数"
+      ],
+      "description": "结合 PARTITION BY、ORDER BY 与窗口 frame 计算排名、累计值和相邻行。",
+      "opening": "需要在每条订单旁显示地区累计金额时，GROUP BY 会把明细压成一行。窗口函数让明细保留下来，再为每行定义参与计算的数据范围。排序键相同的行尤其需要分清 ROWS 与 RANGE。",
+      "scene": "傍晚教室，两位女孩把一列卡片排成时间顺序，一人移动透明取景框圈住邻近几张并累计星形贴纸",
+      "index": 4,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E5%87%BD%E6%95%B0/%E5%BC%80%E7%AA%97%E5%87%BD%E6%95%B0/",
+      "file": "src/content/posts/hive/windows.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/windows.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-02_14-52-48-bbf5e0e411c8a8f456becc667f8e3df7.png",
+          "target": "src/content/posts/hive/images/windows-b085bf0572.png",
+          "heading": "物理开窗（真实往上下移动多少行 rows between）"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-02_14-55-20-ff4b801ee1d3c7b6bd6706ea4357aa0f.png",
+          "target": "src/content/posts/hive/images/windows-05835aee35.png",
+          "heading": "逻辑窗口（满足条件上下多少行 range between）"
+        }
+      ]
+    },
+    {
+      "topic": "hive",
+      "slug": "explode",
+      "title": "Hive：展开数组并关联原始记录",
+      "series": "Hive 函数与窗口分析",
+      "keys": [
+        "Hive/DQL/函数/炸裂函数"
+      ],
+      "description": "通过 explode、LATERAL VIEW 与 OUTER 展开集合，理解展开后行数的变化。",
+      "opening": "一行订单包含多个标签时，需要把数组展开成多行才能按标签统计。展开会改变行数，空数组和多个集合一起展开时尤其要先检查语义。",
+      "scene": "午后手作桌，一位女孩把一袋彩色纽扣倒入一排小格，每格旁保留相同的袋子标记，另一位清点展开后的数量",
+      "index": 5,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/DQL/%E5%87%BD%E6%95%B0/%E7%82%B8%E8%A3%82%E5%87%BD%E6%95%B0/",
+      "file": "src/content/posts/hive/explode.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/explode.md",
+      "assets": []
+    },
+    {
+      "topic": "hive",
+      "slug": "optimization",
+      "title": "Hive：用执行计划定位扫描与连接开销",
+      "series": "Hive 查询优化与存储",
+      "keys": [
+        "Hive/优化/执行计划（Explain）",
+        "Hive/优化/Fetch抓取",
+        "Hive/优化/本地模式",
+        "Hive/优化/表的优化",
+        "Hive/优化/合理设置Map及Reduce数",
+        "Hive/优化/并行执行",
+        "Hive/优化/严格模式"
+      ],
+      "description": "先读 EXPLAIN 与任务指标，再选择分区裁剪、连接策略、并发和 MapReduce 参数。",
+      "opening": "查询慢时先找出扫描了多少文件、在哪个阶段传输了数据、哪个任务拖尾，再调整对应策略。本文按观察、验证、改动的顺序组织优化，所有依赖执行引擎的参数都明确适用范围。",
+      "scene": "晚间画室，两位女孩俯看一张工序草图，一人指出拥挤的材料通道，另一位把小批材料移到就近工作台",
+      "index": 1,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/%E4%BC%98%E5%8C%96/%E6%89%A7%E8%A1%8C%E8%AE%A1%E5%88%92%EF%BC%88Explain%EF%BC%89/",
+      "file": "src/content/posts/hive/optimization.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/optimization.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-02_19-27-40-e35c355c179cce554970823bc4a07cbc.png",
+          "target": "src/content/posts/hive/images/optimization-bcbdfba883.png",
+          "heading": "MapJoin 工作机制"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-03_14-31-48-05317afc27f1d3aacf84e7ae5ca890dc.png",
+          "target": "src/content/posts/hive/images/optimization-6a2b9d8187.png",
+          "heading": "谓词下推"
+        }
+      ]
+    },
+    {
+      "topic": "hive",
+      "slug": "storage",
+      "title": "Hive：选择 TextFile、ORC、Parquet 与压缩",
+      "series": "Hive 查询优化与存储",
+      "keys": [
+        "Hive/压缩/文件存储格式",
+        "Hive/压缩/开启MR压缩"
+      ],
+      "description": "比较行列存储，创建 ORC 与 Parquet 表，并按执行引擎配置中间与最终数据压缩。",
+      "opening": "格式决定数据如何组织，压缩决定这些字节如何编码。分析查询通常只读取部分列，选择格式时还要考虑谓词下推、列裁剪以及后续工具是否兼容。",
+      "scene": "安静的图书社，两位女孩比较整页装订的册子和按栏目分格的卡片盒，一人直接取出需要的那一列卡片",
+      "index": 2,
+      "category": "Hive",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Hive/%E5%8E%8B%E7%BC%A9/%E6%96%87%E4%BB%B6%E5%AD%98%E5%82%A8%E6%A0%BC%E5%BC%8F/",
+      "file": "src/content/posts/hive/storage.md",
+      "draft": "outputs/hadoop-migration/drafts/hive/storage.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-02_18-19-10-c2049aad6e077df1d1d715a9179b4501.png",
+          "target": "src/content/posts/hive/images/storage-432f34e909.png",
+          "heading": "列式存储和行式存储"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-02_18-28-33-1e220ac28dfd1c8fc3e84ddc17602852.png",
+          "target": "src/content/posts/hive/images/storage-3aa76b0aaa.png",
+          "heading": "Orc 格式（推荐使用）"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-02_18-33-31-f44112453cf09609ffcdbc61df124148.png",
+          "target": "src/content/posts/hive/images/storage-01b0152a7e.png",
+          "heading": "Parquet 格式"
+        }
+      ]
+    },
+    {
+      "topic": "zookeeper",
+      "slug": "overview",
+      "title": "ZooKeeper：理解协调服务、节点与多数派",
+      "series": "ZooKeeper 原理与部署",
+      "keys": [
+        "Zookeeper/Zookeeper概述"
+      ],
+      "description": "理解 znode、会话、临时节点与多数派，认识协调服务的能力和边界。",
+      "opening": "多个进程需要知道谁持有一个角色、哪些服务仍在线时，可以把少量协调状态交给 ZooKeeper。它保存的是协调元数据；会话、节点类型和多数派共同决定状态如何变化。",
+      "scene": "夜晚社团门厅，几位女孩围着值班牌确认在场人数，一人把自己的名牌挂上临时值班的位置",
+      "index": 1,
+      "category": "ZooKeeper",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Zookeeper/Zookeeper%E6%A6%82%E8%BF%B0/",
+      "file": "src/content/posts/zookeeper/overview.md",
+      "draft": "outputs/hadoop-migration/drafts/zookeeper/overview.md",
+      "assets": [
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-09-20-39f544a9f49148acdd7a0a229ee8c81b.png",
+          "target": "src/content/posts/zookeeper/images/overview-246098c65c.png",
+          "heading": "Zookeeper 的工作机制"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-10-19-6315447f64fe811c7c4eb22d7513baad.png",
+          "target": "src/content/posts/zookeeper/images/overview-000f716df3.png",
+          "heading": "Zookeeper 特点"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-15-27-d2d5737a217d84e0463b44c5b814c521.png",
+          "target": "src/content/posts/zookeeper/images/overview-4248990e96.png",
+          "heading": "Zookeeper 数据结构"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-31-18-5cc1a0db156d21fad0657cf3cbd0869f.png",
+          "target": "src/content/posts/zookeeper/images/overview-d937b42f41.png",
+          "heading": "应用场景"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-31-52-4e2cd802554477f32fca7108dc5bcdb4.png",
+          "target": "src/content/posts/zookeeper/images/overview-f9b0e13891.png",
+          "heading": "应用场景"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-32-10-bcc5e4260d5f94fce1efac55f577c9b8.png",
+          "target": "src/content/posts/zookeeper/images/overview-9f54f71a17.png",
+          "heading": "应用场景"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-33-39-9d0ef8248d57c32e96ca9614dda29be1.png",
+          "target": "src/content/posts/zookeeper/images/overview-8d8afab0d3.png",
+          "heading": "应用场景"
+        },
+        {
+          "source": "assets/images/Snipaste_2022-05-05_10-33-52-bbb461cd038984be30eca475607c2486.png",
+          "target": "src/content/posts/zookeeper/images/overview-57a49c2864.png",
+          "heading": "应用场景"
+        }
+      ]
+    },
+    {
+      "topic": "zookeeper",
+      "slug": "setup",
+      "title": "ZooKeeper：部署三节点集群并检查状态",
+      "series": "ZooKeeper 原理与部署",
+      "keys": [
+        "Zookeeper/Zookeeper安装"
+      ],
+      "description": "配置 server 列表、myid 与数据目录，启动三节点集群并检查角色和四字命令白名单。",
+      "opening": "三台服务进程只有使用一致的成员列表和不同的 myid，才能组成预期的集群。下面先准备独立的数据目录，再启动并逐节点检查状态，最后通过客户端写入与读取验证服务。",
+      "scene": "雨后校园社团室，三位女孩把各自独有图案的名牌放入三座小屋模型，再一起核对连接小路是否完整",
+      "index": 2,
+      "category": "ZooKeeper",
+      "sourceLink": "https://jellyrain.github.io/learn/Hadoop/Zookeeper/Zookeeper%E5%AE%89%E8%A3%85/",
+      "file": "src/content/posts/zookeeper/setup.md",
+      "draft": "outputs/hadoop-migration/drafts/zookeeper/setup.md",
+      "assets": []
+    }
+  ]
+}

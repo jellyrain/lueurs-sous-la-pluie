@@ -1,6 +1,6 @@
 # 旧站笔记迁移交接
 
-旧站只剩 Docusaurus 构建后的 HTML，来源是 [jellyrain/learn 的 gh-pages 分支](https://github.com/jellyrain/learn/tree/gh-pages)。目前已完成 Git 13 篇、Markdown 1 篇、正则表达式 3 篇、XPath 3 篇，共 20 篇，逐篇有独立封面；Git 的 15 张原技术示意图已保留。接下一批时，先看两篇成品：[《Git：检查修改并创建提交》](../src/content/posts/git/recording-changes.md)展示命令、输出和表格怎么排，[《Git：把功能分支接到新的起点》](../src/content/posts/git/rebasing.md)展示连续多张图怎么配合讲解。
+旧站只剩 Docusaurus 构建后的 HTML，来源是 [jellyrain/learn 的 gh-pages 分支](https://github.com/jellyrain/learn/tree/gh-pages)。目前已完成 Git 13 篇、Markdown 1 篇、正则表达式 3 篇、XPath 3 篇，以及 Hadoop 模块 47 篇，共 67 篇，逐篇有独立封面；Git 的 15 张原技术示意图已保留。接下一批时，先看两篇成品：[《Git：检查修改并创建提交》](../src/content/posts/git/recording-changes.md)展示命令、输出和表格怎么排，[《Git：把功能分支接到新的起点》](../src/content/posts/git/rebasing.md)展示连续多张图怎么配合讲解。
 
 Git 系列于 2026-12-01 按现行写作规范改写，以 `notes`、`README.md` 和 `main` 串联基础示例，切换分支统一使用 `switch`。阅读顺序为：提交模型 → 配置 → 建仓库 → 记录修改 → 查询历史 → 撤销 → 远程同步 → 创建与合并分支 → 分支管理 → 远程分支与上游 → 变基 → 开发与发布流程 → 别名。所有原有文章 URL、独立封面和技术示意图保留，顺序以各篇 `seriesOrder` 为准。
 
@@ -38,3 +38,7 @@ Git 系列于 2026-12-01 按现行写作规范改写，以 `notes`、`README.md`
 ## 交付前核对
 
 对照旧站页面集合与新文章的 `sourceLink`，核实每篇有对应文章、独立封面，正文里的原图和图片附件都已还原。执行 `pnpm check`、`pnpm type-check`、`pnpm build`。打开本地构建预览，从分类和分页卡片进入文章，检查系列顺序、封面、正文图与文末显示。抽一篇在实际宽度下读过代码和表格，再交付可打开的预览或截图。
+
+## Hadoop 模块（2026-12-01）
+
+整个 Hadoop 栏目已覆盖：同一快照中的 74 个旧页整理为 47 篇，分为 Hadoop 4、HDFS 10、MapReduce 9、YARN 5、Hive 17、ZooKeeper 2。来源映射、合并与拆篇关系、图片和验证说明见 [Hadoop 模块迁移记录](hadoop-migration.md)；版本语义与原文问题的官方核对见 [资料核对](hadoop-fact-check.md)。全部 71 张去重技术图片已引用，47 篇各有独立封面；正文不包含迁移过程说明。
