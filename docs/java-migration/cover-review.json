@@ -1,0 +1,425 @@
+{
+  "expected": 56,
+  "reviewedCount": 56,
+  "passCount": 56,
+  "needsRepairCount": 0,
+  "status": "complete",
+  "inspection": {
+    "mode": "逐张原尺寸检查原PNG",
+    "references": [
+      "docs/cover-art/style-reference.png",
+      "docs/cover-art/git-history-sample.png"
+    ],
+    "checks": [
+      "脸部线条、比例与表情",
+      "逐只可见手追溯腕、前臂、肘到肩部归属",
+      "无第三只手、分叉手臂或多余手指",
+      "关节、握持、受力与物体遮挡合理",
+      "动作、关键道具与构图清楚"
+    ]
+  },
+  "thumbnailReview": {
+    "verdict": "pass",
+    "width": 300,
+    "reference": "docs/cover-art/git-history-sample.png",
+    "sheets": [
+      "outputs/java-migration/cover-contact-sheet.jpg",
+      "outputs/java-migration/cover-contact-sheet-2.jpg"
+    ],
+    "notes": "两张sheet均按每幅300×200呈现并各置入同尺寸横版参考图。逐格比较全部56张：人物表情、双手动作及关键道具仍可辨，主体大小与参考协调；细节文字不承担动作识别。第2张的模型接头、护理标签和小印章虽较细小，仍借由握持和邻近大物件清楚定位，没有缩成不可辨的一点。"
+  },
+  "reviews": [
+    {
+      "slug": "java/abstract-classes-and-interfaces",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-0e110367-bac8-464d-a9c5-8d2867a5d407.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：分拣两色信封动作明确；双手分别沿袖口、前臂回接各自肩部，握持自然，无多余手臂或手指；脸部和暖光冷影协调。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/arrays",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-fafb9dc8-d287-4dd5-b494-57fed9792724.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：七张明信片及排列动作清楚；一手托腮、一手捏卡角，双腕前臂与肩部归属明确，指节无异常，面部自然。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/classes-and-methods",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-20612b4d-603c-4795-9f24-f8106e2c4a1f.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：左人一手托腮一手食指按铃，臂腕连续；右人握花束的手及袖臂归属清晰，遮挡不产生额外肢体，按铃与交付花束可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/collections",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-546ba8da-9e8f-4ebd-9eb4-2766d5b6b2fb.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角两手分别捏持玫瑰和百合，腕臂接回两肩自然；背景人物手臂归属清楚，三篮分类与花材一眼可辨，脸部正常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/enums-and-annotations",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-8fd62155-6342-4db6-a982-8728def60bde.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：握章手指围合章柄、另一手压住册页，腕肘肩连续；背景售票员手掌自然落在柜台，三色印记与动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/exception-design",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-dedc09c3-7fcf-404c-9ad9-6dfc5fc7450e.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：顾客两手分别递凭证与搭台面，店员两手分别取信封与扶抽屉；四手归属清楚，握持合理，找回票封的互动明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/exceptions",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-07411c26-88b2-4373-84b2-d7dae126e7d2.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角两手接住倾斜花瓶，五指分布与环抱合理，臂腕对应两肩；配角两手伸出协助，未见分叉手臂，少量洒水能说明失误。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/generics",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-8906c56d-a050-4e0c-ba6e-ea57c75b8b77.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手夹入红丝带，一手托书，握书手拇指由封面遮挡合理，腕臂完整；不同书与不同色丝带对应清楚，脸部无异常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/getting-started",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-7eb29b96-7f00-4aee-832d-127f04824fdb.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：右人一手拉帘、一手指向画册，均沿独立袖臂回接肩部；左人托腮手归属明确，其余遮挡合理，表情与晨光自然。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/inheritance-and-polymorphism",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-f696acc2-5b3e-47e6-8e49-0ef7f2d97518.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角一手捏衣夹、一手扶衣领，两前臂连接清楚且没有分叉；背景人物扶篮手自然，衣夹固定衬衫的动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "maven/getting-started",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-6bce8b39-c303-49bd-ad2d-0d807a27fde7.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握螺丝刀、一手扶木箱，手腕与前臂分别归属两肩，抓握与支撑自然；木料、工具和装配动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/nested-classes",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-f48f9519-17da-4e4a-ae5a-88d53fd311cb.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：两手分别引导针脚处布料与压住围裙，指节合理，腕臂没有分叉；缝纫机、口袋和布偶构成可读的嵌套动作。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/operators-and-control-flow",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-8cef833d-9772-4b35-b7fe-df9ac3981756.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：盛汤者一手握长柄勺、一手托碗，双臂各有完整归属；同伴双手托腮，未见额外肢体，汤流与成列瓷碗清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/static-and-initialization",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-a2cea8a2-1cfd-4ff6-888a-ca14c0e00b85.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：前景一手旋计时器、一手稳住底座，指节与拇指位置合理；后景双手放面团各接独立袖臂，动作道具可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/strings",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-2bfa4792-44d4-4020-b4b1-b3ff403b7509.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：裁刀手与压纸手各自接回独立腕臂，手指数量和握刀方式合理；刀沿尺边、纸屑和修整后的边缘可辨，脸部自然。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/variables-and-types",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-7cc459c9-4d50-417b-9270-e8e030a2bcaa.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：左人一手插花签、一手稳盆，右人双手托腮，四手均有清晰归属且遮挡合理；不同大小花盆与标签动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/wrappers",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-cd954654-6661-4b16-8f4e-e6a5dc243a2b.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手隔软布擦杯、一手握杯柄，拇指与其他手指围合自然，双腕各接回袖臂；杯、布、托碟和清洁动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/date-time",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-df746b36-a9de-4f3b-a95a-56f751136637.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手翻行程页、一手托日程本，手指与腕部自然，两臂归属清楚；海边站台、列车与日出完整，动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/files-and-paths",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-f7d8ee03-398c-4662-9090-f9fe3d479baf.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角一手从书架取书、一手抱书，双腕与肩臂连续；背景人物持书手归属明确，无多余肢体，取放书的动作可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/lists-and-iteration",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-3f4e4f98-63bd-4801-99f4-c09a373be4ba.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角两手分别移除标签与握住番茄盒，腕臂自然；背景持购物袋手与胳膊归属清晰，清单和逐项处理动作可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/maps-and-equality",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-1e9a32d2-4ef8-45f5-a947-f846319643dd.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角一手握伞柄一手看木牌，肩肘腕连续且五指无异常；背景毛巾持握合理，凭牌找对应伞的动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "maven/dependencies-and-repositories",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-5e9721bf-9691-4948-9a8e-a7bf9a290c18.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：左人指书与持借阅卡两手各接独立袖臂，右人托腮手归属清晰；图书版本与卡片能辨，脸部比例正常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "maven/lifecycle-and-plugins",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-675ed487-dcee-4162-b4fb-145f3bbfa537.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手举杯检查裂纹，另一手扶住待检杯，握持与指节合理，双腕连接自然；合格/破损杯与检验动作可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "maven/multi-module",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-89d1d820-bcdb-4aa3-8b5d-15c52cf1eb68.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：两手各扶一个花园模型底座，拇指在上、其余手指沿侧面自然围合，肩肘腕归属明确；模块插销与拼合动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "maven/toolchains-and-wrapper",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-73cd2133-a584-4bdc-b7da-a3a8294aeede.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：右人一手提袋口一手托袋底，左人双手承接，四腕分别接回自己的前臂与肩部；交接工具袋的遮挡和受力自然。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/numbers-and-random",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-efd05ced-93eb-4624-b195-ad303f437188.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：两手分别捏草莓叶与提砝码纽，腕部、肘部和肩部连接自然，无多余指臂；天平两盘和称量动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/byte-and-character-streams",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-c8f6e46f-5040-4c23-bd96-8e7100a22e5d.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：双手分别扶卷盘与夹住胶片，指节、拇指位置和腕臂方向自然；两臂可追溯至双肩，连续胶片与收放动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/encoding-and-resources",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-519a2613-3905-4f21-9a8e-1f7d022e24f6.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：前景两手分别旋墨水盖与稳瓶，双腕袖口清楚且无多余手指；背景抱信件手臂归属合理，封盖动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/executors-and-futures",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-c2215473-77cf-45df-b8f0-4176d26a6325.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角双手将针织衣物送入滚筒，各自腕肘肩连续；背景装衣人物可见手臂归属清楚，衣篮与多台机器的动作自然。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/synchronization-and-coordination",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-d5078fe2-52a8-4a04-89ac-59c0fe226049.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：两人交接点心盘，可见三手及被盘遮挡的第四手均能对应各自独立前臂，未见分叉；托盘受力与交接动作合理。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/threads-and-tasks",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-c9dad6d6-586b-4979-a15e-a81f01424db7.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：前景双拳揉面，两前臂、双腕和拇指位置自然且各接回两肩；后景双手装面包袋，四手归属清楚，并行工作动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/constructors-and-encapsulation",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-611c71af-768e-4650-8623-2587347e6594.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：学生一手旋弦轴、一手扶琴颈，腕肘肩归属清楚，调音握持自然；老师耳侧手掌与前臂连续，听音动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/serialization",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-8a16d42d-b749-49d3-b575-ec2dce8433f0.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手取放玻璃纪念球、一手举起分格盒，指节与拇指遮挡合理，双腕臂各有归属；对应清单及物件能读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/sets-and-ordering",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-b5fd1ea5-0b08-4a7a-84bf-dd28d2dc8ccc.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手夹纽扣、一手扶陈列架，指尖夹持与腕臂关系自然；分级排列的纽扣清晰，脸部比例与光色协调。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/tcp",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-7fe5d3be-4232-4358-b982-6bf360371ae8.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：前景一手持纸杯、一手轻扶线，双腕与肩臂归属明确，远处持杯人物无异常；两端纸杯与连续连线清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-10",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-b9b159f7-afae-40bd-ae75-e2e5b3a1dec8.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手贴标签、一手稳玻璃罐，五指围合与腕臂关系自然，无额外肢体；按样品给各罐标记的动作与花材清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-11",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-b76c4e7e-7b9d-4cd5-a062-fb42488354dd.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角一手抽出信纸、一手握信封，两前臂和袖口归属明确，指节自然；柜员旁观与收取回执动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/udp",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-cb685ccd-88e1-417e-bd5f-16f5a25023e2.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角双手分握网柄两处，拇指与弯曲手指受力自然，双臂连续；背景放船者手臂归属清楚，捞取独立纸船动作可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/class-loading",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-02f87b9a-29ee-4c3f-9b1b-cdc509a4f63c.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：主角一手推舞台滑杆、一手按控制键，手指与腕臂清楚；后台持板者和舞台人物肢体归属正常，准备/登场的场景可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-14",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-64ce1dea-b46c-44f1-ae22-46e40304d39e.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握线路扳柄、一手撑台，指节、拇指和腕臂关系自然；岔道、模型列车与切换动作清楚，面部比例正常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/reflection",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-b956c2ba-ae0a-4571-b07f-589ab7c06f40.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握放大镜、一手检查怀表机芯，手指与关节合理，双腕前臂接回两肩；背景修表者手臂无异常，机芯与图纸动作可读。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-12",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-f45a5a28-52f3-4d62-817b-0d3a368050b0.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握橘子装箱、一手扶箱壁，指尖落点和五指结构合理，双腕臂连续；图形计数标签与分箱动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-13",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-89179872-b258-482e-b18a-2660e974e6fc.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手把书放入分隔袋、一手扶住袋口，手指、腕部与两肩连线自然；背景取书人物结构合理，拉链包和分隔收纳动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-16",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-62ed30a3-f23d-4356-bde9-074fd751fe0a.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手插照片、一手撑透明分格套，指尖夹持与腕臂归属自然；照片、标签和封装动作清楚，背景人物无异常肢体。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-17",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-449eebaa-da0a-4378-96e8-db84090a6d89.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手持木槌、一手扶篱笆桩，拇指及其余指节合理，两臂可追至各自肩部；花圃封边与固定动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-18",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-78147896-8646-46aa-aa15-ee0d4dd394a4.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手持菜单、一手握粉笔，拇指/食指夹笔自然，腕肘肩连续；多语言菜单对照与抄写动作清楚，面部无异常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-15",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-24f656f0-15f5-4401-a3c7-154ea240ee16.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手以正确指位握钢笔、一手压住展开的长信纸，腕肘肩归属清楚；长幅模板与书写动作可读，脸部无异常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-8",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-261a8c05-fb17-4db3-a846-c7a36135e465.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握刀、一手弯指扶胡萝卜，指节和刀具握持合理，双臂独立完整；筛选蔬菜、切分与饭盒分装动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-21",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-9d8e7e89-a97f-421c-abb2-4a52e164f6c6.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：前景一手写任务夹板、一手托板，腕臂连接及握笔手指自然；三位背景送餐者可见手部各归其人，托盘握持和多任务分派动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-19",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-a77193a3-0dac-4320-8a70-d44668b55f1e.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手触下巴思考、一手握大购物篮把手，两腕臂归属明确；背景收银员手臂正常，大/小篮容量与选择动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-20",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-0f1e7a8a-8ef7-4a0d-8c42-231e352ce853.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握放大镜、一手夹衣物护理标签，拇指、指节和腕臂关系自然；观察符号的动作与衣篮道具清楚，脸部及猫前爪正常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-22",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-90db4d7e-b2d9-4568-8247-88cb1f88a74e.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：戴手套双手分别握量杯与稳分格盘，五指结构及指节皱褶自然，腕臂连接完整；配釉、计量和分格容器动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-23",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-01cc9caa-d920-4327-ae88-27f646db72bb.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握笔整理文档、一手翻页，夹页指位与腕臂归属自然；条目层次、翻阅和书写动作明确，面部正常。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-24",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-6e515995-1f5e-459e-a6f4-083ea976bdaf.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手捏麻绳结、一手束住花茎，五指与腕臂结构自然，握持受力合理；相同规格花束成批排列与分组动作清楚。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "java/java-9",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-87a66f1f-0283-458f-af81-29e558af91fb.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手持螺丝刀拧柜门铰链、一手扶门框，手指、指节、双腕臂归属自然；背景抱书人物肢体清楚，独立书格门动作明确。",
+      "thumbnailReadability": "pass"
+    },
+    {
+      "slug": "maven/maven-4-preview",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-bf02eeb7-57cd-4d73-afe8-58508fde7f51.png",
+      "verdict": "pass",
+      "notes": "原尺寸检查：一手握透明连接件、一手扶模型轨道，拇指与其他指节合理，腕肘肩连续；测试新旧接头与模型铁路道具清楚。",
+      "thumbnailReadability": "pass"
+    }
+  ]
+}

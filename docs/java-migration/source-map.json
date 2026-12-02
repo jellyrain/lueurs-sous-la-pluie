@@ -1,0 +1,2489 @@
+{
+  "snapshot": {
+    "repository": "https://github.com/jellyrain/learn",
+    "branch": "gh-pages",
+    "commit": "254f4d7a7849bcfd8001771e8bb89d899a74f238",
+    "tree": "https://github.com/jellyrain/learn/tree/254f4d7a7849bcfd8001771e8bb89d899a74f238/Java",
+    "localRoot": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238",
+    "bodySelector": ".theme-doc-markdown"
+  },
+  "generatedOn": "2026-12-02",
+  "summary": {
+    "oldPages": 37,
+    "coveredOldPages": 37,
+    "articles": 56,
+    "articlesCoveringOld": 39,
+    "newArticles": 17,
+    "newVersionArticles": 16,
+    "newMavenArticles": 1,
+    "technicalImages": 11,
+    "uniqueTechnicalImageHashes": 11,
+    "embeddedPngs": 2,
+    "imageAttachments": 0,
+    "otherAttachments": 0,
+    "embeddedMedia": 0
+  },
+  "mappingRules": [
+    "旧路由按URL解码并移除末尾斜杠归一化；合并/拆篇关系直接聚合四个manifest的sources。",
+    "sourceLink保存主要来源，不能只按sourceLink唯一值计数；oldPages.mappedArticles保存全部映射。",
+    "status=new的文章没有旧页来源，不计入37页覆盖。Java9—24共16篇与Maven4候选版1篇为独立补写。",
+    "原技术图按SHA-256匹配固定快照；preservedFile保留原始字节。iterator.bmp另有无损PNG显示副本，正文引用displayFile，原BMP仍保留。"
+  ],
+  "manifestFiles": [
+    {
+      "name": "foundations",
+      "file": "outputs/java-migration/foundations-manifest.json"
+    },
+    {
+      "name": "library",
+      "file": "outputs/java-migration/library-manifest.json"
+    },
+    {
+      "name": "features",
+      "file": "outputs/java-migration/features-manifest.json"
+    },
+    {
+      "name": "maven",
+      "file": "outputs/java-migration/maven-manifest.json"
+    }
+  ],
+  "series": [
+    {
+      "name": "Java 语言基础",
+      "category": "Java",
+      "count": 18,
+      "articles": [
+        {
+          "order": 1,
+          "slug": "java/getting-started",
+          "path": "src/content/posts/java-basics/getting-started.md",
+          "title": "Java：编译并运行第一份程序",
+          "status": "covers-old"
+        },
+        {
+          "order": 2,
+          "slug": "java/variables-and-types",
+          "path": "src/content/posts/java-basics/variables-and-types.md",
+          "title": "Java：为一张订单选择数据类型",
+          "status": "covers-old"
+        },
+        {
+          "order": 3,
+          "slug": "java/operators-and-control-flow",
+          "path": "src/content/posts/java-basics/operators-and-control-flow.md",
+          "title": "Java：用判断和循环计算订单",
+          "status": "covers-old"
+        },
+        {
+          "order": 4,
+          "slug": "java/arrays",
+          "path": "src/content/posts/java-basics/arrays.md",
+          "title": "Java：用数组整理一周的记录",
+          "status": "covers-old"
+        },
+        {
+          "order": 5,
+          "slug": "java/classes-and-methods",
+          "path": "src/content/posts/java-basics/classes-and-methods.md",
+          "title": "Java：把数据和操作放进类",
+          "status": "covers-old"
+        },
+        {
+          "order": 6,
+          "slug": "java/constructors-and-encapsulation",
+          "path": "src/content/posts/java-basics/constructors-and-encapsulation.md",
+          "title": "Java：让对象从创建起就保持有效",
+          "status": "covers-old"
+        },
+        {
+          "order": 7,
+          "slug": "java/inheritance-and-polymorphism",
+          "path": "src/content/posts/java-basics/inheritance-and-polymorphism.md",
+          "title": "Java：让不同对象响应同一种操作",
+          "status": "covers-old"
+        },
+        {
+          "order": 8,
+          "slug": "java/abstract-classes-and-interfaces",
+          "path": "src/content/posts/java-basics/abstract-classes-and-interfaces.md",
+          "title": "Java：用抽象类和接口约定行为",
+          "status": "covers-old"
+        },
+        {
+          "order": 9,
+          "slug": "java/static-and-initialization",
+          "path": "src/content/posts/java-basics/static-and-initialization.md",
+          "title": "Java：分清共享状态和初始化顺序",
+          "status": "covers-old"
+        },
+        {
+          "order": 10,
+          "slug": "java/nested-classes",
+          "path": "src/content/posts/java-basics/nested-classes.md",
+          "title": "Java：为局部任务组织嵌套类",
+          "status": "covers-old"
+        },
+        {
+          "order": 11,
+          "slug": "java/enums-and-annotations",
+          "path": "src/content/posts/java-basics/enums-and-annotations.md",
+          "title": "Java：用枚举表达状态并标注代码",
+          "status": "covers-old"
+        },
+        {
+          "order": 12,
+          "slug": "java/wrappers",
+          "path": "src/content/posts/java-basics/wrappers.md",
+          "title": "Java：处理装箱、解析与空值",
+          "status": "covers-old"
+        },
+        {
+          "order": 13,
+          "slug": "java/strings",
+          "path": "src/content/posts/java-basics/strings.md",
+          "title": "Java：清理、比较并拼接文本",
+          "status": "covers-old"
+        },
+        {
+          "order": 14,
+          "slug": "java/numbers-and-random",
+          "path": "src/content/posts/java-basics/numbers-and-random.md",
+          "title": "Java：精确计算金额并生成随机值",
+          "status": "covers-old"
+        },
+        {
+          "order": 15,
+          "slug": "java/date-time",
+          "path": "src/content/posts/java-basics/date-time.md",
+          "title": "Java：安排带时区的日期和时间",
+          "status": "covers-old"
+        },
+        {
+          "order": 16,
+          "slug": "java/exceptions",
+          "path": "src/content/posts/java-basics/exceptions.md",
+          "title": "Java：在失败处恢复并保留诊断信息",
+          "status": "covers-old"
+        },
+        {
+          "order": 17,
+          "slug": "java/exception-design",
+          "path": "src/content/posts/java-basics/exception-design.md",
+          "title": "Java：为失败设计清楚的方法契约",
+          "status": "covers-old"
+        },
+        {
+          "order": 18,
+          "slug": "java/generics",
+          "path": "src/content/posts/java-basics/generics.md",
+          "title": "Java：用类型参数连接输入与输出",
+          "status": "covers-old"
+        }
+      ]
+    },
+    {
+      "name": "Java 标准库与并发",
+      "category": "Java",
+      "count": 15,
+      "articles": [
+        {
+          "order": 1,
+          "slug": "java/collections",
+          "path": "src/content/posts/java-library/collections.md",
+          "title": "Java：按数据关系选择容器",
+          "status": "covers-old"
+        },
+        {
+          "order": 2,
+          "slug": "java/lists-and-iteration",
+          "path": "src/content/posts/java-library/lists-and-iteration.md",
+          "title": "Java：整理清单并安全遍历",
+          "status": "covers-old"
+        },
+        {
+          "order": 3,
+          "slug": "java/sets-and-ordering",
+          "path": "src/content/posts/java-library/sets-and-ordering.md",
+          "title": "Java：去除重复并排好顺序",
+          "status": "covers-old"
+        },
+        {
+          "order": 4,
+          "slug": "java/maps-and-equality",
+          "path": "src/content/posts/java-library/maps-and-equality.md",
+          "title": "Java：按键查找并统计数据",
+          "status": "covers-old"
+        },
+        {
+          "order": 5,
+          "slug": "java/files-and-paths",
+          "path": "src/content/posts/java-library/files-and-paths.md",
+          "title": "Java：定位文件并整理目录",
+          "status": "covers-old"
+        },
+        {
+          "order": 6,
+          "slug": "java/byte-and-character-streams",
+          "path": "src/content/posts/java-library/byte-and-character-streams.md",
+          "title": "Java：复制文件并读写文本",
+          "status": "covers-old"
+        },
+        {
+          "order": 7,
+          "slug": "java/encoding-and-resources",
+          "path": "src/content/posts/java-library/encoding-and-resources.md",
+          "title": "Java：正确转换编码并关闭资源",
+          "status": "covers-old"
+        },
+        {
+          "order": 8,
+          "slug": "java/serialization",
+          "path": "src/content/posts/java-library/serialization.md",
+          "title": "Java：保存并恢复对象状态",
+          "status": "covers-old"
+        },
+        {
+          "order": 9,
+          "slug": "java/threads-and-tasks",
+          "path": "src/content/posts/java-library/threads-and-tasks.md",
+          "title": "Java：启动任务并等待线程完成",
+          "status": "covers-old"
+        },
+        {
+          "order": 10,
+          "slug": "java/synchronization-and-coordination",
+          "path": "src/content/posts/java-library/synchronization-and-coordination.md",
+          "title": "Java：保护共享数据并协调交接",
+          "status": "covers-old"
+        },
+        {
+          "order": 11,
+          "slug": "java/executors-and-futures",
+          "path": "src/content/posts/java-library/executors-and-futures.md",
+          "title": "Java：提交并发任务并收集结果",
+          "status": "covers-old"
+        },
+        {
+          "order": 12,
+          "slug": "java/tcp",
+          "path": "src/content/posts/java-library/tcp.md",
+          "title": "Java：建立连接并交换完整消息",
+          "status": "covers-old"
+        },
+        {
+          "order": 13,
+          "slug": "java/udp",
+          "path": "src/content/posts/java-library/udp.md",
+          "title": "Java：收发数据报并处理超时",
+          "status": "covers-old"
+        },
+        {
+          "order": 14,
+          "slug": "java/class-loading",
+          "path": "src/content/posts/java-library/class-loading.md",
+          "title": "Java：观察类的加载与初始化",
+          "status": "covers-old"
+        },
+        {
+          "order": 15,
+          "slug": "java/reflection",
+          "path": "src/content/posts/java-library/reflection.md",
+          "title": "Java：检查类型并动态调用成员",
+          "status": "covers-old"
+        }
+      ]
+    },
+    {
+      "name": "Java 版本新特性",
+      "category": "Java",
+      "count": 17,
+      "articles": [
+        {
+          "order": 1,
+          "slug": "java/java-8",
+          "path": "src/content/posts/java-features/java-8.md",
+          "title": "Java 8 新特性",
+          "status": "covers-old"
+        },
+        {
+          "order": 2,
+          "slug": "java/java-9",
+          "path": "src/content/posts/java-features/java-9.md",
+          "title": "Java 9 新特性",
+          "status": "new"
+        },
+        {
+          "order": 3,
+          "slug": "java/java-10",
+          "path": "src/content/posts/java-features/java-10.md",
+          "title": "Java 10 新特性",
+          "status": "new"
+        },
+        {
+          "order": 4,
+          "slug": "java/java-11",
+          "path": "src/content/posts/java-features/java-11.md",
+          "title": "Java 11 新特性",
+          "status": "new"
+        },
+        {
+          "order": 5,
+          "slug": "java/java-12",
+          "path": "src/content/posts/java-features/java-12.md",
+          "title": "Java 12 新特性",
+          "status": "new"
+        },
+        {
+          "order": 6,
+          "slug": "java/java-13",
+          "path": "src/content/posts/java-features/java-13.md",
+          "title": "Java 13 新特性",
+          "status": "new"
+        },
+        {
+          "order": 7,
+          "slug": "java/java-14",
+          "path": "src/content/posts/java-features/java-14.md",
+          "title": "Java 14 新特性",
+          "status": "new"
+        },
+        {
+          "order": 8,
+          "slug": "java/java-15",
+          "path": "src/content/posts/java-features/java-15.md",
+          "title": "Java 15 新特性",
+          "status": "new"
+        },
+        {
+          "order": 9,
+          "slug": "java/java-16",
+          "path": "src/content/posts/java-features/java-16.md",
+          "title": "Java 16 新特性",
+          "status": "new"
+        },
+        {
+          "order": 10,
+          "slug": "java/java-17",
+          "path": "src/content/posts/java-features/java-17.md",
+          "title": "Java 17 新特性",
+          "status": "new"
+        },
+        {
+          "order": 11,
+          "slug": "java/java-18",
+          "path": "src/content/posts/java-features/java-18.md",
+          "title": "Java 18 新特性",
+          "status": "new"
+        },
+        {
+          "order": 12,
+          "slug": "java/java-19",
+          "path": "src/content/posts/java-features/java-19.md",
+          "title": "Java 19 新特性",
+          "status": "new"
+        },
+        {
+          "order": 13,
+          "slug": "java/java-20",
+          "path": "src/content/posts/java-features/java-20.md",
+          "title": "Java 20 新特性",
+          "status": "new"
+        },
+        {
+          "order": 14,
+          "slug": "java/java-21",
+          "path": "src/content/posts/java-features/java-21.md",
+          "title": "Java 21 新特性",
+          "status": "new"
+        },
+        {
+          "order": 15,
+          "slug": "java/java-22",
+          "path": "src/content/posts/java-features/java-22.md",
+          "title": "Java 22 新特性",
+          "status": "new"
+        },
+        {
+          "order": 16,
+          "slug": "java/java-23",
+          "path": "src/content/posts/java-features/java-23.md",
+          "title": "Java 23 新特性",
+          "status": "new"
+        },
+        {
+          "order": 17,
+          "slug": "java/java-24",
+          "path": "src/content/posts/java-features/java-24.md",
+          "title": "Java 24 新特性",
+          "status": "new"
+        }
+      ]
+    },
+    {
+      "name": "Maven 项目构建",
+      "category": "Maven",
+      "count": 6,
+      "articles": [
+        {
+          "order": 1,
+          "slug": "maven/getting-started",
+          "path": "src/content/posts/maven/getting-started.md",
+          "title": "Maven：安装并构建第一个 Java 项目",
+          "status": "covers-old"
+        },
+        {
+          "order": 2,
+          "slug": "maven/dependencies-and-repositories",
+          "path": "src/content/posts/maven/dependencies-and-repositories.md",
+          "title": "Maven：管理依赖、版本与仓库",
+          "status": "covers-old"
+        },
+        {
+          "order": 3,
+          "slug": "maven/lifecycle-and-plugins",
+          "path": "src/content/posts/maven/lifecycle-and-plugins.md",
+          "title": "Maven：用生命周期编译、测试与打包",
+          "status": "covers-old"
+        },
+        {
+          "order": 4,
+          "slug": "maven/multi-module",
+          "path": "src/content/posts/maven/multi-module.md",
+          "title": "Maven：用继承与聚合构建多模块项目",
+          "status": "covers-old"
+        },
+        {
+          "order": 5,
+          "slug": "maven/toolchains-and-wrapper",
+          "path": "src/content/posts/maven/toolchains-and-wrapper.md",
+          "title": "Maven：固定构建工具与 Java 编译版本",
+          "status": "covers-old"
+        },
+        {
+          "order": 6,
+          "slug": "maven/maven-4-preview",
+          "path": "src/content/posts/maven/maven-4-preview.md",
+          "title": "Maven 4 新特性：用候选版检查项目兼容性",
+          "status": "new"
+        }
+      ]
+    }
+  ],
+  "oldPages": [
+    {
+      "oldOrder": 1,
+      "route": "Java/Maven/简介",
+      "url": "https://jellyrain.github.io/learn/Java/Maven/%E7%AE%80%E4%BB%8B",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/Maven/简介/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/maven/getting-started.md",
+          "slug": "maven/getting-started",
+          "title": "Maven：安装并构建第一个 Java 项目"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 2,
+      "route": "Java/Maven/配置",
+      "url": "https://jellyrain.github.io/learn/Java/Maven/%E9%85%8D%E7%BD%AE",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/Maven/配置/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/maven/getting-started.md",
+          "slug": "maven/getting-started",
+          "title": "Maven：安装并构建第一个 Java 项目"
+        },
+        {
+          "path": "src/content/posts/maven/dependencies-and-repositories.md",
+          "slug": "maven/dependencies-and-repositories",
+          "title": "Maven：管理依赖、版本与仓库"
+        },
+        {
+          "path": "src/content/posts/maven/toolchains-and-wrapper.md",
+          "slug": "maven/toolchains-and-wrapper",
+          "title": "Maven：固定构建工具与 Java 编译版本"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 3,
+      "route": "Java/Maven/核心概念",
+      "url": "https://jellyrain.github.io/learn/Java/Maven/%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/Maven/核心概念/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/maven/dependencies-and-repositories.md",
+          "slug": "maven/dependencies-and-repositories",
+          "title": "Maven：管理依赖、版本与仓库"
+        },
+        {
+          "path": "src/content/posts/maven/lifecycle-and-plugins.md",
+          "slug": "maven/lifecycle-and-plugins",
+          "title": "Maven：用生命周期编译、测试与打包"
+        },
+        {
+          "path": "src/content/posts/maven/multi-module.md",
+          "slug": "maven/multi-module",
+          "title": "Maven：用继承与聚合构建多模块项目"
+        },
+        {
+          "path": "src/content/posts/maven/toolchains-and-wrapper.md",
+          "slug": "maven/toolchains-and-wrapper",
+          "title": "Maven：固定构建工具与 Java 编译版本"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 4,
+      "route": "Java/Maven/继承",
+      "url": "https://jellyrain.github.io/learn/Java/Maven/%E7%BB%A7%E6%89%BF",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/Maven/继承/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/maven/multi-module.md",
+          "slug": "maven/multi-module",
+          "title": "Maven：用继承与聚合构建多模块项目"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 5,
+      "route": "Java/Maven/聚合",
+      "url": "https://jellyrain.github.io/learn/Java/Maven/%E8%81%9A%E5%90%88",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/Maven/聚合/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/maven/multi-module.md",
+          "slug": "maven/multi-module",
+          "title": "Maven：用继承与聚合构建多模块项目"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 6,
+      "route": "Java/基础/简介",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E7%AE%80%E4%BB%8B",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/简介/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/getting-started.md",
+          "slug": "java/getting-started",
+          "title": "Java：编译并运行第一份程序"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 7,
+      "route": "Java/基础",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/variables-and-types.md",
+          "slug": "java/variables-and-types",
+          "title": "Java：为一张订单选择数据类型"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 8,
+      "route": "Java/基础/运算符",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E8%BF%90%E7%AE%97%E7%AC%A6",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/运算符/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/operators-and-control-flow.md",
+          "slug": "java/operators-and-control-flow",
+          "title": "Java：用判断和循环计算订单"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 9,
+      "route": "Java/基础/流程控制",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E6%B5%81%E7%A8%8B%E6%8E%A7%E5%88%B6",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/流程控制/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/operators-and-control-flow.md",
+          "slug": "java/operators-and-control-flow",
+          "title": "Java：用判断和循环计算订单"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 10,
+      "route": "Java/基础/数组",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E6%95%B0%E7%BB%84",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/数组/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/arrays.md",
+          "slug": "java/arrays",
+          "title": "Java：用数组整理一周的记录"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 11,
+      "route": "Java/基础/常用类",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%B8%B8%E7%94%A8%E7%B1%BB",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/常用类/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/arrays.md",
+          "slug": "java/arrays",
+          "title": "Java：用数组整理一周的记录"
+        },
+        {
+          "path": "src/content/posts/java-basics/numbers-and-random.md",
+          "slug": "java/numbers-and-random",
+          "title": "Java：精确计算金额并生成随机值"
+        },
+        {
+          "path": "src/content/posts/java-basics/date-time.md",
+          "slug": "java/date-time",
+          "title": "Java：安排带时区的日期和时间"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 12,
+      "route": "Java/基础/String类",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/String%E7%B1%BB",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/String类/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/strings.md",
+          "slug": "java/strings",
+          "title": "Java：清理、比较并拼接文本"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 13,
+      "route": "Java/基础/多线程",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%A4%9A%E7%BA%BF%E7%A8%8B",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/多线程/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-library/threads-and-tasks.md",
+          "slug": "java/threads-and-tasks",
+          "title": "Java：启动任务并等待线程完成"
+        },
+        {
+          "path": "src/content/posts/java-library/synchronization-and-coordination.md",
+          "slug": "java/synchronization-and-coordination",
+          "title": "Java：保护共享数据并协调交接"
+        },
+        {
+          "path": "src/content/posts/java-library/executors-and-futures.md",
+          "slug": "java/executors-and-futures",
+          "title": "Java：提交并发任务并收集结果"
+        }
+      ],
+      "sourceImageCount": 2,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 14,
+      "route": "Java/基础/泛型",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E6%B3%9B%E5%9E%8B",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/泛型/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/generics.md",
+          "slug": "java/generics",
+          "title": "Java：用类型参数连接输入与输出"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 15,
+      "route": "Java/基础/集合",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9B%86%E5%90%88",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/集合/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-library/collections.md",
+          "slug": "java/collections",
+          "title": "Java：按数据关系选择容器"
+        },
+        {
+          "path": "src/content/posts/java-library/lists-and-iteration.md",
+          "slug": "java/lists-and-iteration",
+          "title": "Java：整理清单并安全遍历"
+        },
+        {
+          "path": "src/content/posts/java-library/sets-and-ordering.md",
+          "slug": "java/sets-and-ordering",
+          "title": "Java：去除重复并排好顺序"
+        },
+        {
+          "path": "src/content/posts/java-library/maps-and-equality.md",
+          "slug": "java/maps-and-equality",
+          "title": "Java：按键查找并统计数据"
+        }
+      ],
+      "sourceImageCount": 6,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 16,
+      "route": "Java/基础/文件与IO",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E6%96%87%E4%BB%B6%E4%B8%8EIO",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/文件与IO/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-library/files-and-paths.md",
+          "slug": "java/files-and-paths",
+          "title": "Java：定位文件并整理目录"
+        },
+        {
+          "path": "src/content/posts/java-library/byte-and-character-streams.md",
+          "slug": "java/byte-and-character-streams",
+          "title": "Java：复制文件并读写文本"
+        },
+        {
+          "path": "src/content/posts/java-library/encoding-and-resources.md",
+          "slug": "java/encoding-and-resources",
+          "title": "Java：正确转换编码并关闭资源"
+        },
+        {
+          "path": "src/content/posts/java-library/serialization.md",
+          "slug": "java/serialization",
+          "title": "Java：保存并恢复对象状态"
+        }
+      ],
+      "sourceImageCount": 1,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 17,
+      "route": "Java/基础/网络编程",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/网络编程/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-library/tcp.md",
+          "slug": "java/tcp",
+          "title": "Java：建立连接并交换完整消息"
+        },
+        {
+          "path": "src/content/posts/java-library/udp.md",
+          "slug": "java/udp",
+          "title": "Java：收发数据报并处理超时"
+        }
+      ],
+      "sourceImageCount": 1,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 18,
+      "route": "Java/基础/反射",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%8F%8D%E5%B0%84",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/反射/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-library/class-loading.md",
+          "slug": "java/class-loading",
+          "title": "Java：观察类的加载与初始化"
+        },
+        {
+          "path": "src/content/posts/java-library/reflection.md",
+          "slug": "java/reflection",
+          "title": "Java：检查类型并动态调用成员"
+        }
+      ],
+      "sourceImageCount": 1,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 19,
+      "route": "Java/基础/Java8新特性/Lambda表达式",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/Java8%E6%96%B0%E7%89%B9%E6%80%A7/Lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/Java8新特性/Lambda表达式/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-features/java-8.md",
+          "slug": "java/java-8",
+          "title": "Java 8 新特性"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 20,
+      "route": "Java/基础/Java8新特性/StreamAPI",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/Java8%E6%96%B0%E7%89%B9%E6%80%A7/StreamAPI",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/Java8新特性/StreamAPI/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-features/java-8.md",
+          "slug": "java/java-8",
+          "title": "Java 8 新特性"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 21,
+      "route": "Java/基础/异常/异常概述",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%BC%82%E5%B8%B8/%E5%BC%82%E5%B8%B8%E6%A6%82%E8%BF%B0",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/异常/异常概述/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/exceptions.md",
+          "slug": "java/exceptions",
+          "title": "Java：在失败处恢复并保留诊断信息"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 22,
+      "route": "Java/基础/异常/抛出异常（throw）",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%BC%82%E5%B8%B8/%E6%8A%9B%E5%87%BA%E5%BC%82%E5%B8%B8%EF%BC%88throw%EF%BC%89",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/异常/抛出异常（throw）/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/exception-design.md",
+          "slug": "java/exception-design",
+          "title": "Java：为失败设计清楚的方法契约"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 23,
+      "route": "Java/基础/异常/声明异常（throws）",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%BC%82%E5%B8%B8/%E5%A3%B0%E6%98%8E%E5%BC%82%E5%B8%B8%EF%BC%88throws%EF%BC%89",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/异常/声明异常（throws）/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/exception-design.md",
+          "slug": "java/exception-design",
+          "title": "Java：为失败设计清楚的方法契约"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 24,
+      "route": "Java/基础/异常/捕获异常（try…catch）",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%BC%82%E5%B8%B8/%E6%8D%95%E8%8E%B7%E5%BC%82%E5%B8%B8%EF%BC%88try%E2%80%A6catch%EF%BC%89",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/异常/捕获异常（try…catch）/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/exceptions.md",
+          "slug": "java/exceptions",
+          "title": "Java：在失败处恢复并保留诊断信息"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 25,
+      "route": "Java/基础/异常/自定义异常",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E5%BC%82%E5%B8%B8/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%BC%82%E5%B8%B8",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/异常/自定义异常/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/exception-design.md",
+          "slug": "java/exception-design",
+          "title": "Java：为失败设计清楚的方法契约"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 26,
+      "route": "Java/基础/面向对象编程/面向对象描述",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%8F%8F%E8%BF%B0",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/面向对象描述/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/classes-and-methods.md",
+          "slug": "java/classes-and-methods",
+          "title": "Java：把数据和操作放进类"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 27,
+      "route": "Java/基础/面向对象编程/类和对象",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E7%B1%BB%E5%92%8C%E5%AF%B9%E8%B1%A1",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/类和对象/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/classes-and-methods.md",
+          "slug": "java/classes-and-methods",
+          "title": "Java：把数据和操作放进类"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 28,
+      "route": "Java/基础/面向对象编程/封装",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E5%B0%81%E8%A3%85",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/封装/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/constructors-and-encapsulation.md",
+          "slug": "java/constructors-and-encapsulation",
+          "title": "Java：让对象从创建起就保持有效"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 29,
+      "route": "Java/基础/面向对象编程/静态变量和静态方法（static）",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E9%9D%99%E6%80%81%E5%8F%98%E9%87%8F%E5%92%8C%E9%9D%99%E6%80%81%E6%96%B9%E6%B3%95%EF%BC%88static%EF%BC%89",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/静态变量和静态方法（static）/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/static-and-initialization.md",
+          "slug": "java/static-and-initialization",
+          "title": "Java：分清共享状态和初始化顺序"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 30,
+      "route": "Java/基础/面向对象编程/继承",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E7%BB%A7%E6%89%BF",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/继承/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/inheritance-and-polymorphism.md",
+          "slug": "java/inheritance-and-polymorphism",
+          "title": "Java：让不同对象响应同一种操作"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 31,
+      "route": "Java/基础/面向对象编程/初始化块",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E5%88%9D%E5%A7%8B%E5%8C%96%E5%9D%97",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/初始化块/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/static-and-initialization.md",
+          "slug": "java/static-and-initialization",
+          "title": "Java：分清共享状态和初始化顺序"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 32,
+      "route": "Java/基础/面向对象编程/抽象类",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E6%8A%BD%E8%B1%A1%E7%B1%BB",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/抽象类/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/abstract-classes-and-interfaces.md",
+          "slug": "java/abstract-classes-and-interfaces",
+          "title": "Java：用抽象类和接口约定行为"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 33,
+      "route": "Java/基础/面向对象编程/多态",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E5%A4%9A%E6%80%81",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/多态/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/inheritance-and-polymorphism.md",
+          "slug": "java/inheritance-and-polymorphism",
+          "title": "Java：让不同对象响应同一种操作"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 34,
+      "route": "Java/基础/面向对象编程/接口",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E6%8E%A5%E5%8F%A3",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/接口/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/abstract-classes-and-interfaces.md",
+          "slug": "java/abstract-classes-and-interfaces",
+          "title": "Java：用抽象类和接口约定行为"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 35,
+      "route": "Java/基础/面向对象编程/内部类",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E5%86%85%E9%83%A8%E7%B1%BB",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/内部类/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/nested-classes.md",
+          "slug": "java/nested-classes",
+          "title": "Java：为局部任务组织嵌套类"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 36,
+      "route": "Java/基础/面向对象编程/枚举与注解",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E6%9E%9A%E4%B8%BE%E4%B8%8E%E6%B3%A8%E8%A7%A3",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/枚举与注解/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/enums-and-annotations.md",
+          "slug": "java/enums-and-annotations",
+          "title": "Java：用枚举表达状态并标注代码"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    },
+    {
+      "oldOrder": 37,
+      "route": "Java/基础/面向对象编程/包装类",
+      "url": "https://jellyrain.github.io/learn/Java/%E5%9F%BA%E7%A1%80/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B/%E5%8C%85%E8%A3%85%E7%B1%BB",
+      "snapshotHtml": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/Java/基础/面向对象编程/包装类/index.html",
+      "mappedArticles": [
+        {
+          "path": "src/content/posts/java-basics/wrappers.md",
+          "slug": "java/wrappers",
+          "title": "Java：处理装箱、解析与空值"
+        }
+      ],
+      "sourceImageCount": 0,
+      "imageAttachments": 0,
+      "otherAttachments": 0
+    }
+  ],
+  "articles": [
+    {
+      "path": "src/content/posts/java-basics/getting-started.md",
+      "title": "Java：编译并运行第一份程序",
+      "slug": "java/getting-started",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 1,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/简介"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/getting-started/HelloGarden.java",
+          "release": 8,
+          "run": "HelloGarden",
+          "expected": [
+            "Hello, garden!",
+            "visitors=2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/variables-and-types.md",
+      "title": "Java：为一张订单选择数据类型",
+      "slug": "java/variables-and-types",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 2,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/variables-and-types/OrderValues.java",
+          "release": 8,
+          "run": "OrderValues",
+          "expected": [
+            "totalCents=3975",
+            "narrowed=-126"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/operators-and-control-flow.md",
+      "title": "Java：用判断和循环计算订单",
+      "slug": "java/operators-and-control-flow",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 3,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/运算符",
+        "Java/基础/流程控制"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/operators-and-control-flow/TicketCounter.java",
+          "release": 14,
+          "run": "TicketCounter",
+          "expected": [
+            "total=80",
+            "eligible=true"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/arrays.md",
+      "title": "Java：用数组整理一周的记录",
+      "slug": "java/arrays",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 4,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/数组",
+        "Java/基础/常用类"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/arrays/WeeklyRain.java",
+          "release": 8,
+          "run": "WeeklyRain",
+          "expected": [
+            "total=27",
+            "sorted=[0, 0, 2, 3, 5, 8, 9]"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/classes-and-methods.md",
+      "title": "Java：把数据和操作放进类",
+      "slug": "java/classes-and-methods",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 5,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/面向对象描述",
+        "Java/基础/面向对象编程/类和对象"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/classes-and-methods/FlowerShop.java",
+          "release": 8,
+          "run": "FlowerShop",
+          "expected": [
+            "Lily:3",
+            "outside=9"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/constructors-and-encapsulation.md",
+      "title": "Java：让对象从创建起就保持有效",
+      "slug": "java/constructors-and-encapsulation",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 6,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/封装"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/constructors-and-encapsulation/LibraryCardDemo.java",
+          "release": 8,
+          "run": "LibraryCardDemo",
+          "expected": [
+            "Mio:2",
+            "rejected=negative balance"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/inheritance-and-polymorphism.md",
+      "title": "Java：让不同对象响应同一种操作",
+      "slug": "java/inheritance-and-polymorphism",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 7,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/继承",
+        "Java/基础/面向对象编程/多态"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/inheritance-and-polymorphism/DeliveryDemo.java",
+          "release": 16,
+          "run": "DeliveryDemo",
+          "expected": [
+            "bike:5",
+            "walk:2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/abstract-classes-and-interfaces.md",
+      "title": "Java：用抽象类和接口约定行为",
+      "slug": "java/abstract-classes-and-interfaces",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 8,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/抽象类",
+        "Java/基础/面向对象编程/接口"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/abstract-classes-and-interfaces/ReminderDemo.java",
+          "release": 8,
+          "run": "ReminderDemo",
+          "expected": [
+            "email:tea",
+            "[done] tea"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/static-and-initialization.md",
+      "title": "Java：分清共享状态和初始化顺序",
+      "slug": "java/static-and-initialization",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 9,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/静态变量和静态方法（static）",
+        "Java/基础/面向对象编程/初始化块"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/static-and-initialization/InitializationDemo.java",
+          "release": 8,
+          "run": "InitializationDemo",
+          "expected": [
+            "parent static",
+            "count=2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/nested-classes.md",
+      "title": "Java：为局部任务组织嵌套类",
+      "slug": "java/nested-classes",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 10,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/内部类"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/nested-classes/NestedDemo.java",
+          "release": 16,
+          "run": "NestedDemo",
+          "expected": [
+            "Rain Hall:A3",
+            "ticket=7"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/enums-and-annotations.md",
+      "title": "Java：用枚举表达状态并标注代码",
+      "slug": "java/enums-and-annotations",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 11,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/枚举与注解"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/enums-and-annotations/OrderStateDemo.java",
+          "release": 8,
+          "run": "OrderStateDemo",
+          "expected": [
+            "NEW -> PAID",
+            "label=dispatch"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/wrappers.md",
+      "title": "Java：处理装箱、解析与空值",
+      "slug": "java/wrappers",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 12,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/面向对象编程/包装类"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/wrappers/WrapperDemo.java",
+          "release": 8,
+          "run": "WrapperDemo",
+          "expected": [
+            "quantity=12",
+            "missing=0"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/strings.md",
+      "title": "Java：清理、比较并拼接文本",
+      "slug": "java/strings",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 13,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/String类"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/strings/TextReceipt.java",
+          "release": 11,
+          "run": "TextReceipt",
+          "expected": [
+            "same=true",
+            "items=tea|cake",
+            "codePoints=2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/numbers-and-random.md",
+      "title": "Java：精确计算金额并生成随机值",
+      "slug": "java/numbers-and-random",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 14,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/常用类"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/numbers-and-random/MoneyAndRandom.java",
+          "release": 17,
+          "run": "MoneyAndRandom",
+          "expected": [
+            "total=59.70",
+            "equalValue=true"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/date-time.md",
+      "title": "Java：安排带时区的日期和时间",
+      "slug": "java/date-time",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 15,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/常用类"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/date-time/MeetingTimes.java",
+          "release": 8,
+          "run": "MeetingTimes",
+          "expected": [
+            "days=3",
+            "utc=2026-12-02T01:00:00Z"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/exceptions.md",
+      "title": "Java：在失败处恢复并保留诊断信息",
+      "slug": "java/exceptions",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 16,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/异常/异常概述",
+        "Java/基础/异常/捕获异常（try…catch）"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/exceptions/ParseReadings.java",
+          "release": 8,
+          "run": "ParseReadings",
+          "expected": [
+            "sum=18",
+            "invalid=rain"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/exception-design.md",
+      "title": "Java：为失败设计清楚的方法契约",
+      "slug": "java/exception-design",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 17,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/异常/抛出异常（throw）",
+        "Java/基础/异常/声明异常（throws）",
+        "Java/基础/异常/自定义异常"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/exception-design/BookingDemo.java",
+          "release": 8,
+          "run": "BookingDemo",
+          "expected": [
+            "booked=2",
+            "failed=not enough seats"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-basics/generics.md",
+      "title": "Java：用类型参数连接输入与输出",
+      "slug": "java/generics",
+      "category": "Java",
+      "series": "Java 语言基础",
+      "seriesOrder": 18,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/泛型"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/basics/generics/GenericBoxes.java",
+          "release": 8,
+          "run": "GenericBoxes",
+          "expected": [
+            "first=rain",
+            "total=6.0",
+            "copied=[1, 2, 3]"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/collections.md",
+      "title": "Java：按数据关系选择容器",
+      "slug": "java/collections",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 1,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/集合"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/collections/Containers.java",
+          "release": 11,
+          "run": "Containers",
+          "expected": "count=2\nbag=[rice, milk, rice]\ncontains=true\narray=[rice, milk, rice]\nqueue=order-1\nstack=urgent\nleft=[order-2]\nsnapshot=[rice, milk, rice]\nempty=true"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/lists-and-iteration.md",
+      "title": "Java：整理清单并安全遍历",
+      "slug": "java/lists-and-iteration",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 2,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/集合"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/lists-and-iteration/Lists.java",
+          "release": 9,
+          "run": "Lists",
+          "expected": "[plan, review, write]\n[plan, review, test, write]\nwrite test review plan \ncopy=[plan, review]\nnumbers=[2, 1]"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/sets-and-ordering.md",
+      "title": "Java：去除重复并排好顺序",
+      "slug": "java/sets-and-ordering",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 3,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/集合"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/sets-and-ordering/Ordering.java",
+          "release": 16,
+          "run": "Ordering",
+          "expected": "unique=3\narrival=[pear, apple, tea]\nsorted=[apple, pear, tea]\nparcels=[Parcel[name=rice, weight=200], Parcel[name=tea, weight=200]]\nmax=3\nscores=[2, 3, 9, 9]\ncopy=[2, 3, 9, 9]"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/maps-and-equality.md",
+      "title": "Java：按键查找并统计数据",
+      "slug": "java/maps-and-equality",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 4,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/集合"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/maps-and-equality/Maps.java",
+          "release": 16,
+          "run": "Maps",
+          "expected": "tea=2\nprevious=1\ntea=2\nrice=8\nkeys=1\nindex={drink=[tea]}\ntheme=rain"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/files-and-paths.md",
+      "title": "Java：定位文件并整理目录",
+      "slug": "java/files-and-paths",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 5,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/文件与IO"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/files-and-paths/Paths.java",
+          "release": 11,
+          "run": "Paths",
+          "expected": "name=archive.txt\nsize=5\nfile=true\narchive.txt\nrain.txt\ntext=rain\nclean=true"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/byte-and-character-streams.md",
+      "title": "Java：复制文件并读写文本",
+      "slug": "java/byte-and-character-streams",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 6,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/文件与IO"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/byte-and-character-streams/Streams.java",
+          "release": 11,
+          "run": "Streams",
+          "expected": "same=true\nline=雨\nline=sun"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/encoding-and-resources.md",
+      "title": "Java：正确转换编码并关闭资源",
+      "slug": "java/encoding-and-resources",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 7,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/文件与IO"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/encoding-and-resources/Encoding.java",
+          "release": 11,
+          "run": "Encoding",
+          "expected": "text=你好\nbytes=4->6\ninvalid=rejected\nlog=saved"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/serialization.md",
+      "title": "Java：保存并恢复对象状态",
+      "slug": "java/serialization",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 8,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/文件与IO"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/serialization/Serialization.java",
+          "release": 9,
+          "run": "Serialization",
+          "expected": "Lin:3:null\nLin:3:true"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/threads-and-tasks.md",
+      "title": "Java：启动任务并等待线程完成",
+      "slug": "java/threads-and-tasks",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 9,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/多线程"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/threads-and-tasks/Tasks.java",
+          "release": 21,
+          "run": "Tasks",
+          "expected": "NEW\nplatform:done\nTERMINATED\nvirtual:done\ncancelled\nalive=false"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/synchronization-and-coordination.md",
+      "title": "Java：保护共享数据并协调交接",
+      "slug": "java/synchronization-and-coordination",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 10,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/多线程"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/synchronization-and-coordination/Coordination.java",
+          "release": 8,
+          "run": "Coordination",
+          "expected": "sum=6\ndone"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/executors-and-futures.md",
+      "title": "Java：提交并发任务并收集结果",
+      "slug": "java/executors-and-futures",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 11,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/多线程"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/executors-and-futures/Futures.java",
+          "release": 21,
+          "run": "Futures",
+          "expected": "total=30\nfailure=bad data\ncancel=true\nvirtual-result"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/tcp.md",
+      "title": "Java：建立连接并交换完整消息",
+      "slug": "java/tcp",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 12,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/网络编程"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/tcp/Tcp.java",
+          "release": 8,
+          "run": "Tcp",
+          "expected": "ack:雨\nclosed",
+          "requires": "允许本机回环套接字通信；仅绑定loopback，端口由系统分配，自动停止"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/udp.md",
+      "title": "Java：收发数据报并处理超时",
+      "slug": "java/udp",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 13,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/网络编程"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/udp/Udp.java",
+          "release": 8,
+          "run": "Udp",
+          "expected": "ack:雨\ntimeout\nclosed",
+          "requires": "允许本机回环套接字通信；仅绑定loopback，端口由系统分配，自动停止"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/class-loading.md",
+      "title": "Java：观察类的加载与初始化",
+      "slug": "java/class-loading",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 14,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/反射"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/class-loading/Loading.java",
+          "release": 9,
+          "run": "Loading",
+          "expected": "constant=7\narray=2\nsame=true\nparent:init\ninherited=10\nchild:init\nbootstrap=true\napplication=true\nplatform=true"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-library/reflection.md",
+      "title": "Java：检查类型并动态调用成员",
+      "slug": "java/reflection",
+      "category": "Java",
+      "series": "Java 标准库与并发",
+      "seriesOrder": 15,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/反射"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/library/reflection/Reflection.java",
+          "release": 9,
+          "run": "Reflection",
+          "expected": "same=true\nparent=Object\nmodifiers=public static\nfields=[color]\nlamp:gold\ncause=bulb broken\nprimitive=true"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-8.md",
+      "title": "Java 8 新特性",
+      "slug": "java/java-8",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 1,
+      "status": "covers-old",
+      "sources": [
+        "Java/基础/Java8新特性/Lambda表达式",
+        "Java/基础/Java8新特性/StreamAPI"
+      ],
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-8/OrderReport.java",
+          "release": 8,
+          "run": "OrderReport",
+          "expected": "[LIN, MEI]\n[4, 3]\n6\n10\nHello, guest\n2026-12-05\n42"
+        },
+        {
+          "file": "public/examples/java/features/java-8/LambdaPatterns.java",
+          "release": 8,
+          "run": "LambdaPatterns",
+          "expected": "16\nready"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-9.md",
+      "title": "Java 9 新特性",
+      "slug": "java/java-9",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 2,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 9 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-9/CollectionDemo.java",
+          "release": 9,
+          "run": "CollectionDemo",
+          "expected": "[tea, cake]\n{cake=2, tea=1}\nList.of rejects null\nList.of is unmodifiable"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-10.md",
+      "title": "Java 10 新特性",
+      "slug": "java/java-10",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 3,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 10 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-10/InventorySnapshot.java",
+          "release": 10,
+          "run": "InventorySnapshot",
+          "expected": "[tea, cake]\n[tea, cake, milk]\n[TEA, CAKE]"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-11.md",
+      "title": "Java 11 新特性",
+      "slug": "java/java-11",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 4,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 11 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-11/HttpLocalDemo.java",
+          "release": 11,
+          "run": "HttpLocalDemo",
+          "expected": "200\nhello, HTTP client"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-12.md",
+      "title": "Java 12 新特性",
+      "slug": "java/java-12",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 5,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 12 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-12/CompactNumbers.java",
+          "release": 12,
+          "run": "CompactNumbers",
+          "expected": "1K\n12K\n1M\n1.2K"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-13.md",
+      "title": "Java 13 新特性",
+      "slug": "java/java-13",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 6,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 13 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-13/ZipNotebook.java",
+          "release": 13,
+          "run": "ZipNotebook",
+          "expected": "inside a zip"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-14.md",
+      "title": "Java 14 新特性",
+      "slug": "java/java-14",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 7,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 14 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-14/DeliveryPrice.java",
+          "release": 14,
+          "run": "DeliveryPrice",
+          "expected": "5\n0\nunknown size"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-15.md",
+      "title": "Java 15 新特性",
+      "slug": "java/java-15",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 8,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 15 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-15/MailTemplate.java",
+          "release": 15,
+          "run": "MailTemplate",
+          "expected": "Dear Mei,\n\nYour order: tea\nTotal: 12\n"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-16.md",
+      "title": "Java 16 新特性",
+      "slug": "java/java-16",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 9,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 16 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-16/ReceiptDemo.java",
+          "release": 16,
+          "run": "ReceiptDemo",
+          "expected": "Receipt[item=tea, quantity=2]\ntrue\ntea:2\n[tea, cake]"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-17.md",
+      "title": "Java 17 新特性",
+      "slug": "java/java-17",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 10,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 17 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-17/ShapeDemo.java",
+          "release": 17,
+          "run": "ShapeDemo",
+          "expected": "12.566\n12.000\ntrue"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-18.md",
+      "title": "Java 18 新特性",
+      "slug": "java/java-18",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 11,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 18 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-18/Utf8Notebook.java",
+          "release": 18,
+          "run": "Utf8Notebook",
+          "expected": "UTF-8\n雨后咖啡",
+          "args": [
+            "-Dstdout.encoding=UTF-8"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-19.md",
+      "title": "Java 19 新特性",
+      "slug": "java/java-19",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 12,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 19 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-19/StockCount.java",
+          "release": 19,
+          "run": "StockCount",
+          "expected": "{cake=1, tea=2}\n2"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-20.md",
+      "title": "Java 20 新特性",
+      "slug": "java/java-20",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 13,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 20 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-20/FlagInspector.java",
+          "release": 20,
+          "run": "FlagInspector",
+          "expected": "[FINAL, PUBLIC]\n[PUBLIC, STATIC, VARARGS]\ntrue"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-21.md",
+      "title": "Java 21 新特性",
+      "slug": "java/java-21",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 14,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 21 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-21/VirtualOrders.java",
+          "release": 21,
+          "run": "VirtualOrders",
+          "expected": "true\n[order-1, order-2, order-3]\n[first, last]\ntea x 2"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-22.md",
+      "title": "Java 22 新特性",
+      "slug": "java/java-22",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 15,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 22 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-22/NativeScores.java",
+          "release": 22,
+          "run": "NativeScores",
+          "expected": "60\n20"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-23.md",
+      "title": "Java 23 新特性",
+      "slug": "java/java-23",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 16,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 23 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-23/Greeting.java",
+          "release": 23,
+          "run": "Greeting",
+          "expected": "Hello, Java 23"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/java-features/java-24.md",
+      "title": "Java 24 新特性",
+      "slug": "java/java-24",
+      "category": "Java",
+      "series": "Java 版本新特性",
+      "seriesOrder": 17,
+      "status": "new",
+      "sources": [],
+      "newReason": "Java 24 正式能力与该版预览说明：旧站只有Java8两页，此文独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "file": "public/examples/java/features/java-24/WindowReport.java",
+          "release": 24,
+          "run": "WindowReport",
+          "expected": "[[2, 4, 6], [8, 10]]\n[2, 6, 12, 20, 30]"
+        },
+        {
+          "file": "public/examples/java/features/java-24/ClassFileInspector.java",
+          "release": 24,
+          "run": "ClassFileInspector",
+          "expected": "ClassFileInspector\nmain"
+        },
+        {
+          "file": "public/examples/java/features/java-24/PreviewContext.java",
+          "release": 24,
+          "run": "PreviewContext",
+          "args": [
+            "--enable-preview"
+          ],
+          "expected": "req-7:tea x 2",
+          "preview": true
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/maven/getting-started.md",
+      "title": "Maven：安装并构建第一个 Java 项目",
+      "slug": "maven/getting-started",
+      "category": "Maven",
+      "series": "Maven 项目构建",
+      "seriesOrder": 1,
+      "status": "covers-old",
+      "sources": [
+        "Java/Maven/简介",
+        "Java/Maven/配置"
+      ],
+      "examples": [
+        {
+          "project": "public/examples/maven/garden-app",
+          "commands": [
+            "clean package"
+          ],
+          "run": "example.garden.App",
+          "expected": "Garden opens at 09:00"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/maven/dependencies-and-repositories.md",
+      "title": "Maven：管理依赖、版本与仓库",
+      "slug": "maven/dependencies-and-repositories",
+      "category": "Maven",
+      "series": "Maven 项目构建",
+      "seriesOrder": 2,
+      "status": "covers-old",
+      "sources": [
+        "Java/Maven/核心概念",
+        "Java/Maven/配置"
+      ],
+      "examples": [
+        {
+          "project": "public/examples/maven/garden-dependencies",
+          "commands": [
+            "package",
+            "org.apache.maven.plugins:maven-dependency-plugin:3.8.1:copy-dependencies"
+          ],
+          "run": "example.garden.Visitor",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/maven/lifecycle-and-plugins.md",
+      "title": "Maven：用生命周期编译、测试与打包",
+      "slug": "maven/lifecycle-and-plugins",
+      "category": "Maven",
+      "series": "Maven 项目构建",
+      "seriesOrder": 3,
+      "status": "covers-old",
+      "sources": [
+        "Java/Maven/核心概念"
+      ],
+      "examples": [
+        {
+          "project": "public/examples/maven/garden-tests",
+          "commands": [
+            "clean verify"
+          ],
+          "tests": 2
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/maven/multi-module.md",
+      "title": "Maven：用继承与聚合构建多模块项目",
+      "slug": "maven/multi-module",
+      "category": "Maven",
+      "series": "Maven 项目构建",
+      "seriesOrder": 4,
+      "status": "covers-old",
+      "sources": [
+        "Java/Maven/继承",
+        "Java/Maven/聚合",
+        "Java/Maven/核心概念"
+      ],
+      "examples": [
+        {
+          "project": "public/examples/maven/garden-multi",
+          "commands": [
+            "clean verify",
+            "-pl garden-cli -am verify"
+          ],
+          "run": "example.garden.App",
+          "expected": "60"
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/maven/toolchains-and-wrapper.md",
+      "title": "Maven：固定构建工具与 Java 编译版本",
+      "slug": "maven/toolchains-and-wrapper",
+      "category": "Maven",
+      "series": "Maven 项目构建",
+      "seriesOrder": 5,
+      "status": "covers-old",
+      "sources": [
+        "Java/Maven/配置",
+        "Java/Maven/核心概念"
+      ],
+      "examples": [
+        {
+          "project": "public/examples/maven/garden-app",
+          "commands": [
+            "-Dmaven.compiler.release=17 clean package",
+            "wrapper:wrapper -Dmaven=3.10.2"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/content/posts/maven/maven-4-preview.md",
+      "title": "Maven 4 新特性：用候选版检查项目兼容性",
+      "slug": "maven/maven-4-preview",
+      "category": "Maven",
+      "series": "Maven 项目构建",
+      "seriesOrder": 6,
+      "status": "new",
+      "sources": [],
+      "newReason": "Maven 4 候选版兼容性专题为独立补写，不计入旧页覆盖。",
+      "examples": [
+        {
+          "project": "public/examples/maven/garden-preview",
+          "maven": "4.0.0-rc-7",
+          "commands": [
+            "clean verify"
+          ],
+          "run": "example.garden.App",
+          "expected": "Garden opens at 09:00"
+        }
+      ]
+    }
+  ],
+  "technicalImages": [
+    {
+      "oldRoute": "Java/基础/多线程",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1563282798989-1364c876358b8ca48e7d9338887822d7.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1563282798989-1364c876358b8ca48e7d9338887822d7.png",
+      "sha256": "0cbd8668d463fee1b5ce76822caeb7341ff28d9162e699b94eed0eb0662afd72",
+      "preservedFile": "src/content/posts/java-library/images/thread-lifecycle.png",
+      "displayFile": "src/content/posts/java-library/images/thread-lifecycle.png",
+      "article": "src/content/posts/java-library/threads-and-tasks.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/多线程",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1563381997032-a7b87f9910ea3ccea7faae6ab5c3098b.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1563381997032-a7b87f9910ea3ccea7faae6ab5c3098b.png",
+      "sha256": "2fc67e807e092eb5600688d63a3b642f6451bd5369410c916564149e51cc8b47",
+      "preservedFile": "src/content/posts/java-library/images/thread-states.png",
+      "displayFile": "src/content/posts/java-library/images/thread-states.png",
+      "article": "src/content/posts/java-library/synchronization-and-coordination.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/集合",
+      "sourceKind": "embedded-png",
+      "source": "Java/基础/集合#img-1",
+      "sha256": "875565b3875d92c05079de968c7fb02e5a3c0b69f849763d7477060f69640bdf",
+      "preservedFile": "src/content/posts/java-library/images/array-values.png",
+      "displayFile": "src/content/posts/java-library/images/array-values.png",
+      "article": "src/content/posts/java-library/collections.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/集合",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1563432696340-b6d1bd0dc733e5e2fb42b9d854b31ccd.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1563432696340-b6d1bd0dc733e5e2fb42b9d854b31ccd.png",
+      "sha256": "2e780848c9b59e394ace49ce8f92b2dc70f8c6ffddfd1f4730e3c7c4d4f005b5",
+      "preservedFile": "src/content/posts/java-library/images/array-references.png",
+      "displayFile": "src/content/posts/java-library/images/array-references.png",
+      "article": "src/content/posts/java-library/collections.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/集合",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1563448858180-c5c5eb0225b062d964895968f35ed18c.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1563448858180-c5c5eb0225b062d964895968f35ed18c.png",
+      "sha256": "ced6133867b8d2f2cad12fe58239f234233774068c09e198aa1b1acbb8059fac",
+      "preservedFile": "src/content/posts/java-library/images/linked-nodes.png",
+      "displayFile": "src/content/posts/java-library/images/linked-nodes.png",
+      "article": "src/content/posts/java-library/collections.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/集合",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1563449427345-32747e467d28f9ff3190c226433891db.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1563449427345-32747e467d28f9ff3190c226433891db.png",
+      "sha256": "97d37b835f2e970d47f8c9d395f63c82bad1820fbfcf1ed449c30af972fbf75d",
+      "preservedFile": "src/content/posts/java-library/images/binary-tree.png",
+      "displayFile": "src/content/posts/java-library/images/binary-tree.png",
+      "article": "src/content/posts/java-library/collections.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/集合",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/迭代器原理图-c82bc1b3e981cf71d4c22a339aa1dde5.bmp",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/迭代器原理图-c82bc1b3e981cf71d4c22a339aa1dde5.bmp",
+      "sha256": "8e5153fff69e9dbae30fe1f11425096e9eb6aafe8bff334d493047157067ca90",
+      "preservedFile": "src/content/posts/java-library/images/iterator.bmp",
+      "displayFile": "src/content/posts/java-library/images/iterator.png",
+      "displayConversion": "Windows System.Drawing BMP→PNG 无损显示副本；原BMP完整保留并核对像素",
+      "article": "src/content/posts/java-library/lists-and-iteration.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/集合",
+      "sourceKind": "embedded-png",
+      "source": "Java/基础/集合#img-6",
+      "sha256": "3b731cb7115328dec70c3ff88c5ace6c2a53e848668e2fedb06c3ce4559864a4",
+      "preservedFile": "src/content/posts/java-library/images/double-linked-list.png",
+      "displayFile": "src/content/posts/java-library/images/double-linked-list.png",
+      "article": "src/content/posts/java-library/lists-and-iteration.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/文件与IO",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1_charset-8ee816a3c9956edd324c4a3d96ee0081.jpg",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1_charset-8ee816a3c9956edd324c4a3d96ee0081.jpg",
+      "sha256": "04cbec20f1be8b902906f9d01c8289f54a103726b3ad0d159d75cd551e767477",
+      "preservedFile": "src/content/posts/java-library/images/charset.jpg",
+      "displayFile": "src/content/posts/java-library/images/charset.jpg",
+      "article": "src/content/posts/java-library/encoding-and-resources.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/网络编程",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1564024229499-89954a09cc456dc1eef67bffa47cac77.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1564024229499-89954a09cc456dc1eef67bffa47cac77.png",
+      "sha256": "cac4e4216e3cc4172babb641f7e7ed41aee16fa6cf72507b268e07376f00768b",
+      "preservedFile": "src/content/posts/java-library/images/tcp-model.png",
+      "displayFile": "src/content/posts/java-library/images/tcp-model.png",
+      "article": "src/content/posts/java-library/tcp.md",
+      "originalPreserved": true
+    },
+    {
+      "oldRoute": "Java/基础/反射",
+      "sourceKind": "repository-file",
+      "source": "/learn/assets/images/1560767438339-351d8ac4940f25ec801df040beba2bdb.png",
+      "snapshotFile": "outputs/hadoop-migration/snapshot/learn-254f4d7a7849bcfd8001771e8bb89d899a74f238/assets/images/1560767438339-351d8ac4940f25ec801df040beba2bdb.png",
+      "sha256": "bfe4c87222e5f76ec68883d5489ca7977edfd30348d87b0c054e0a1d5b49c58b",
+      "preservedFile": "src/content/posts/java-library/images/class-lifecycle.png",
+      "displayFile": "src/content/posts/java-library/images/class-lifecycle.png",
+      "article": "src/content/posts/java-library/class-loading.md",
+      "originalPreserved": true
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+  "date": "2026-12-02",
+  "generator": "image_gen.imagegen (built-in)",
+  "width": 1536,
+  "height": 1024,
+  "format": "WebP",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "articles": [
+    {
+      "slug": "java/getting-started",
+      "title": "Java：编译并运行第一份程序",
+      "article": "src/content/posts/java-basics/getting-started.md",
+      "cover": "src/content/posts/java-basics/images/getting-started-cover.webp",
+      "scene": "雨后清晨，少女拉开阁楼窗帘，让光线照进新铺开的画册",
+      "prompt": "Use case: illustration-story. 为《Java：编译并运行第一份程序》绘制一张原创日系galgame日常剧情插画。雨后清晨，少女拉开阁楼窗帘，让光线照进新铺开的画册。让人物目光与手边动作落在这篇独有的关键道具上，表情自然，人物结构准确，只有属于身体的两只手臂，手指与握持自然。第一参考图仅决定细而柔和暖棕线条、通透眼睛、轻染脸颊与细腻发丝；暖色现场光照亮脸与手，背光灰紫冷蓝，衣料和日常物件细腻，背景安静。第二参考图仅决定横向主体大小，重新设计独立场所和人物而非复制咖啡馆。3:2横幅1536x1024，脸、手边动作和关键道具在中间70%清楚，两侧留环境。画面铺满，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "dcfbbe5067c9fd4b4ca757dc334125e64971ba0a905c2e55484d95af70d12671",
+      "bytes": 459458
+    },
+    {
+      "slug": "java/variables-and-types",
+      "title": "Java：为一张订单选择数据类型",
+      "article": "src/content/posts/java-basics/variables-and-types.md",
+      "cover": "src/content/posts/java-basics/images/variables-and-types-cover.webp",
+      "scene": "温室里少女给不同大小的花盆插上手写植物标签",
+      "prompt": "Use case: illustration-story. 为《Java：为一张订单选择数据类型》绘制一张原创日系galgame日常剧情插画。温室里少女给不同大小的花盆插上手写植物标签。让人物目光与手边动作落在这篇独有的关键道具上，表情自然，人物结构准确，只有属于身体的两只手臂，手指与握持自然。第一参考图仅决定细而柔和暖棕线条、通透眼睛、轻染脸颊与细腻发丝；暖色现场光照亮脸与手，背光灰紫冷蓝，衣料和日常物件细腻，背景安静。第二参考图仅决定横向主体大小，重新设计独立场所和人物而非复制咖啡馆。3:2横幅1536x1024，脸、手边动作和关键道具在中间70%清楚，两侧留环境。画面铺满，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "c7ee7a693a84886294cca8cc730df914e5c1b8f1931d450c13917f290873c14e",
+      "bytes": 465472
+    },
+    {
+      "slug": "java/operators-and-control-flow",
+      "title": "Java：用判断和循环计算订单",
+      "article": "src/content/posts/java-basics/operators-and-control-flow.md",
+      "cover": "src/content/posts/java-basics/images/operators-and-control-flow-cover.webp",
+      "scene": "厨房里少女按人数把热汤盛进排成一列的瓷碗",
+      "prompt": "Use case: illustration-story. 为《Java：用判断和循环计算订单》绘制一张原创日系galgame日常剧情插画。厨房里少女按人数把热汤盛进排成一列的瓷碗。让人物目光与手边动作落在这篇独有的关键道具上，表情自然，人物结构准确，只有属于身体的两只手臂，手指与握持自然。第一参考图仅决定细而柔和暖棕线条、通透眼睛、轻染脸颊与细腻发丝；暖色现场光照亮脸与手，背光灰紫冷蓝，衣料和日常物件细腻，背景安静。第二参考图仅决定横向主体大小，重新设计独立场所和人物而非复制咖啡馆。3:2横幅1536x1024，脸、手边动作和关键道具在中间70%清楚，两侧留环境。画面铺满，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "36d9775e9f1ca5703e0d93955aa373b4e2032ff1271f2f0e5e67f9d3db85895a",
+      "bytes": 448354
+    },
+    {
+      "slug": "java/arrays",
+      "title": "Java：用数组整理一周的记录",
+      "article": "src/content/posts/java-basics/arrays.md",
+      "cover": "src/content/posts/java-basics/images/arrays-cover.webp",
+      "scene": "少女在地毯上把七张雨景明信片排成一周的顺序",
+      "prompt": "Use case: illustration-story. 文章《Java：用数组整理一周的记录》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在地毯上把七张雨景明信片排成一周的顺序。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "9d6fe6c9eafa6cb7c8dc6a3ba1c652d33627028cb38cd15a0d5498e1192b514a",
+      "bytes": 431528
+    },
+    {
+      "slug": "java/classes-and-methods",
+      "title": "Java：把数据和操作放进类",
+      "article": "src/content/posts/java-basics/classes-and-methods.md",
+      "cover": "src/content/posts/java-basics/images/classes-and-methods-cover.webp",
+      "scene": "少女在花店轻按柜台银铃，另一位少女拿起包装好的花束",
+      "prompt": "Use case: illustration-story. 文章《Java：把数据和操作放进类》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在花店轻按柜台银铃，另一位少女拿起包装好的花束。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "38e1560339c82a69827dbbe6036b9ed1fd03e41f4f77366a0181dec33203d538",
+      "bytes": 403514
+    },
+    {
+      "slug": "java/constructors-and-encapsulation",
+      "title": "Java：让对象从创建起就保持有效",
+      "article": "src/content/posts/java-basics/constructors-and-encapsulation.md",
+      "cover": "src/content/posts/java-basics/images/constructors-and-encapsulation-cover.webp",
+      "scene": "少女在琴房拧紧小提琴弦轴，老师侧身确认音高",
+      "prompt": "Use case: illustration-story. 文章《Java：让对象从创建起就保持有效》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在琴房拧紧小提琴弦轴，老师侧身确认音高。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "dc178d54a6b1f1b79ba9f1c45941886d7ded26e9eedb97cd5c2462cea87fd6f0",
+      "bytes": 351432
+    },
+    {
+      "slug": "java/inheritance-and-polymorphism",
+      "title": "Java：让不同对象响应同一种操作",
+      "article": "src/content/posts/java-basics/inheritance-and-polymorphism.md",
+      "cover": "src/content/posts/java-basics/images/inheritance-and-polymorphism-cover.webp",
+      "scene": "屋顶晾衣台上两位少女用不同衣夹固定迎风的白衬衫",
+      "prompt": "Use case: illustration-story. 文章《Java：让不同对象响应同一种操作》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：屋顶晾衣台上两位少女用不同衣夹固定迎风的白衬衫。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "48276d2206a31b870a6a66a3fc5e4aaa50aef18f3cb3a1345ccf9ce2488c7d50",
+      "bytes": 374712
+    },
+    {
+      "slug": "java/abstract-classes-and-interfaces",
+      "title": "Java：用抽象类和接口约定行为",
+      "article": "src/content/posts/java-basics/abstract-classes-and-interfaces.md",
+      "cover": "src/content/posts/java-basics/images/abstract-classes-and-interfaces-cover.webp",
+      "scene": "少女在邮局长桌旁把红色与蓝色信封分别放入两个邮袋",
+      "prompt": "Use case: illustration-story. 文章《Java：用抽象类和接口约定行为》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在邮局长桌旁把红色与蓝色信封分别放入两个邮袋。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "c4aab4be85eb912c5d8947e7c5e866d516f60cbaf54d2fc48102a74415f77d59",
+      "bytes": 407170
+    },
+    {
+      "slug": "java/static-and-initialization",
+      "title": "Java：分清共享状态和初始化顺序",
+      "article": "src/content/posts/java-basics/static-and-initialization.md",
+      "cover": "src/content/posts/java-basics/images/static-and-initialization-cover.webp",
+      "scene": "少女在面包房旋转烤箱计时器，第二位少女把面团放上烤盘",
+      "prompt": "Use case: illustration-story. 文章《Java：分清共享状态和初始化顺序》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在面包房旋转烤箱计时器，第二位少女把面团放上烤盘。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "666d268aa1c0b9efc4b12ef72193bb069deb4ca1cc7f443f6f73799ff45a2656",
+      "bytes": 406142
+    },
+    {
+      "slug": "java/nested-classes",
+      "title": "Java：为局部任务组织嵌套类",
+      "article": "src/content/posts/java-basics/nested-classes.md",
+      "cover": "src/content/posts/java-basics/images/nested-classes-cover.webp",
+      "scene": "少女在窗边缝纫机前把布偶的小口袋缝进围裙",
+      "prompt": "Use case: illustration-story. 文章《Java：为局部任务组织嵌套类》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在窗边缝纫机前把布偶的小口袋缝进围裙。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "a6ab93878053e1c59b6f94e82e23f21ae43ae6c4546b0e6c7999dfe81e89113c",
+      "bytes": 409282
+    },
+    {
+      "slug": "java/enums-and-annotations",
+      "title": "Java：用枚举表达状态并标注代码",
+      "article": "src/content/posts/java-basics/enums-and-annotations.md",
+      "cover": "src/content/posts/java-basics/images/enums-and-annotations-cover.webp",
+      "scene": "少女在乡间车站给旅行纪念册盖三枚不同颜色的印章",
+      "prompt": "Use case: illustration-story. 文章《Java：用枚举表达状态并标注代码》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在乡间车站给旅行纪念册盖三枚不同颜色的印章。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "e03fc27dbec44949f9b269e4b825f5ca1ebacde1e91d86c913c07d422560fbaf",
+      "bytes": 444522
+    },
+    {
+      "slug": "java/wrappers",
+      "title": "Java：处理装箱、解析与空值",
+      "article": "src/content/posts/java-basics/wrappers.md",
+      "cover": "src/content/posts/java-basics/images/wrappers-cover.webp",
+      "scene": "少女在茶桌前用软布擦拭一只茶杯，再把它放回杯托",
+      "prompt": "Use case: illustration-story. 文章《Java：处理装箱、解析与空值》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在茶桌前用软布擦拭一只茶杯，再把它放回杯托。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "d06a38e5ba25a6609743513a979a50ce1241b9757c83fa28ebece0b10f25bd35",
+      "bytes": 374426
+    },
+    {
+      "slug": "java/strings",
+      "title": "Java：清理、比较并拼接文本",
+      "article": "src/content/posts/java-basics/strings.md",
+      "cover": "src/content/posts/java-basics/images/strings-cover.webp",
+      "scene": "少女用裁纸刀沿尺子把信纸边缘修整齐，桌上散着手写信",
+      "prompt": "Use case: illustration-story. 文章《Java：清理、比较并拼接文本》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女用裁纸刀沿尺子把信纸边缘修整齐，桌上散着手写信。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "78e70f4fa8104d4186f13f4b6cb3fd330604a34819a63968bcf7b5baaf76cccf",
+      "bytes": 389132
+    },
+    {
+      "slug": "java/numbers-and-random",
+      "title": "Java：精确计算金额并生成随机值",
+      "article": "src/content/posts/java-basics/numbers-and-random.md",
+      "cover": "src/content/posts/java-basics/images/numbers-and-random-cover.webp",
+      "scene": "集市水果摊前少女往老式天平两边放草莓与砝码",
+      "prompt": "Use case: illustration-story. 文章《Java：精确计算金额并生成随机值》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：集市水果摊前少女往老式天平两边放草莓与砝码。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "9b697daacec7bb35631a1ffc59b000d4cfe899358dacde1fc0b3d29097bc14bf",
+      "bytes": 425522
+    },
+    {
+      "slug": "java/date-time",
+      "title": "Java：安排带时区的日期和时间",
+      "article": "src/content/posts/java-basics/date-time.md",
+      "cover": "src/content/posts/java-basics/images/date-time-cover.webp",
+      "scene": "少女在海边站台翻开行程本，远处日出照亮列车车窗",
+      "prompt": "Use case: illustration-story. 文章《Java：安排带时区的日期和时间》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在海边站台翻开行程本，远处日出照亮列车车窗。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "e37ca66d41bd7a5a1b03d3b8d339340e9f11f426ffa1dd54da3030cd8f4d0c29",
+      "bytes": 393620
+    },
+    {
+      "slug": "java/exceptions",
+      "title": "Java：在失败处恢复并保留诊断信息",
+      "article": "src/content/posts/java-basics/exceptions.md",
+      "cover": "src/content/posts/java-basics/images/exceptions-cover.webp",
+      "scene": "少女在陶艺工作室接住倾倒的花瓶，桌面留下少量清水",
+      "prompt": "Use case: illustration-story. 文章《Java：在失败处恢复并保留诊断信息》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在陶艺工作室接住倾倒的花瓶，桌面留下少量清水。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "3a44200562afa2de799845726907308b84d52aaf0f97831c6b24f2a146634788",
+      "bytes": 339848
+    },
+    {
+      "slug": "java/exception-design",
+      "title": "Java：为失败设计清楚的方法契约",
+      "article": "src/content/posts/java-basics/exception-design.md",
+      "cover": "src/content/posts/java-basics/images/exception-design-cover.webp",
+      "scene": "少女在剧院售票窗递出遗失凭证，工作人员从抽屉找回票封",
+      "prompt": "Use case: illustration-story. 文章《Java：为失败设计清楚的方法契约》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在剧院售票窗递出遗失凭证，工作人员从抽屉找回票封。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "48cda8dab7d3a9e792a643bd02f5b73b275379b6a02304217d6f2501ed51071e",
+      "bytes": 341922
+    },
+    {
+      "slug": "java/generics",
+      "title": "Java：用类型参数连接输入与输出",
+      "article": "src/content/posts/java-basics/generics.md",
+      "cover": "src/content/posts/java-basics/images/generics-cover.webp",
+      "scene": "少女在图书馆把不同颜色的丝带书签夹进各自借出的书",
+      "prompt": "Use case: illustration-story. 文章《Java：用类型参数连接输入与输出》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在图书馆把不同颜色的丝带书签夹进各自借出的书。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "039558ea8312b01fe5466178db4cc277078837715d2b85a00f29abd80cbe13b5",
+      "bytes": 400038
+    },
+    {
+      "slug": "java/collections",
+      "title": "Java：按数据关系选择容器",
+      "article": "src/content/posts/java-library/collections.md",
+      "cover": "src/content/posts/java-library/images/collections-cover.webp",
+      "scene": "少女在雨后花店按花种把散花分到篮子，货架和手推车形成不同容器关系",
+      "prompt": "Use case: illustration-story. 文章《Java：按数据关系选择容器》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在雨后花店按花种把散花分到篮子，货架和手推车形成不同容器关系。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "5c02ab6f61c5dd7c26620eff34daf84a97d574da6dd2cf9c59c524eb16e48c30",
+      "bytes": 512912
+    },
+    {
+      "slug": "java/lists-and-iteration",
+      "title": "Java：整理清单并安全遍历",
+      "article": "src/content/posts/java-library/lists-and-iteration.md",
+      "cover": "src/content/posts/java-library/images/lists-and-iteration-cover.webp",
+      "scene": "少年在厨房逐项核对采购清单，把用完的食材标签取下",
+      "prompt": "Use case: illustration-story. 文章《Java：整理清单并安全遍历》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少年在厨房逐项核对采购清单，把用完的食材标签取下。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "bdd2f4e6f7babd0842554109f2362cb517a9e412893056a0013fc138d61adf83",
+      "bytes": 377738
+    },
+    {
+      "slug": "java/sets-and-ordering",
+      "title": "Java：去除重复并排好顺序",
+      "article": "src/content/posts/java-library/sets-and-ordering.md",
+      "cover": "src/content/posts/java-library/images/sets-and-ordering-cover.webp",
+      "scene": "少女给玻璃罐中的彩色纽扣去重，并按尺寸放进阶梯托盘",
+      "prompt": "Use case: illustration-story. 文章《Java：去除重复并排好顺序》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女给玻璃罐中的彩色纽扣去重，并按尺寸放进阶梯托盘。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "a95727a8686ef351c3b8b4a142eb44ee155801fccb4e1321424c31eb63178a72",
+      "bytes": 439716
+    },
+    {
+      "slug": "java/maps-and-equality",
+      "title": "Java：按键查找并统计数据",
+      "article": "src/content/posts/java-library/maps-and-equality.md",
+      "cover": "src/content/posts/java-library/images/maps-and-equality-cover.webp",
+      "scene": "少女在街角寄存处用木牌编号寻找对应雨伞",
+      "prompt": "Use case: illustration-story. 文章《Java：按键查找并统计数据》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在街角寄存处用木牌编号寻找对应雨伞。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "679efdd97ad35c8c1084c0f35efb9e45978aabe14a3dbeefef7add4a36867007",
+      "bytes": 391880
+    },
+    {
+      "slug": "java/files-and-paths",
+      "title": "Java：定位文件并整理目录",
+      "article": "src/content/posts/java-library/files-and-paths.md",
+      "cover": "src/content/posts/java-library/images/files-and-paths-cover.webp",
+      "scene": "少年沿着图书馆目录标识把书送回分层书架",
+      "prompt": "Use case: illustration-story. 文章《Java：定位文件并整理目录》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少年沿着图书馆目录标识把书送回分层书架。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "96a76dbce5616d495032ebfd4e47524674a093217145cd734acc616c5993e416",
+      "bytes": 376450
+    },
+    {
+      "slug": "java/byte-and-character-streams",
+      "title": "Java：复制文件并读写文本",
+      "article": "src/content/posts/java-library/byte-and-character-streams.md",
+      "cover": "src/content/posts/java-library/images/byte-and-character-streams-cover.webp",
+      "scene": "少女在暗房把一条胶片从卷轴缓缓传到另一个卷轴",
+      "prompt": "Use case: illustration-story. 文章《Java：复制文件并读写文本》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在暗房把一条胶片从卷轴缓缓传到另一个卷轴。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "8ec0d4de627a8daef83433a212bac9b15a4a1c5f450b606ed8df9fe726a1f25d",
+      "bytes": 287990
+    },
+    {
+      "slug": "java/encoding-and-resources",
+      "title": "Java：正确转换编码并关闭资源",
+      "article": "src/content/posts/java-library/encoding-and-resources.md",
+      "cover": "src/content/posts/java-library/images/encoding-and-resources-cover.webp",
+      "scene": "少年在翻译工作台把不同文字的信件译到统一纸张上，落笔后盖好墨水瓶",
+      "prompt": "Use case: illustration-story. 文章《Java：正确转换编码并关闭资源》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少年在翻译工作台把不同文字的信件译到统一纸张上，落笔后盖好墨水瓶。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "c6e19260c2e89e2f73f3cdc6c66d76137902144b8e509c64a6215aa294ed2e76",
+      "bytes": 376852
+    },
+    {
+      "slug": "java/serialization",
+      "title": "Java：保存并恢复对象状态",
+      "article": "src/content/posts/java-library/serialization.md",
+      "cover": "src/content/posts/java-library/images/serialization-cover.webp",
+      "scene": "少女把旅行纪念品按清单放进带隔间的木盒，再打开另一只相同木盒核对",
+      "prompt": "Use case: illustration-story. 文章《Java：保存并恢复对象状态》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女把旅行纪念品按清单放进带隔间的木盒，再打开另一只相同木盒核对。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "9dbbeb08ad27bcad2807171a0b5ecc5c31d0e2f26293b952784e469f0ccaea7e",
+      "bytes": 401560
+    },
+    {
+      "slug": "java/threads-and-tasks",
+      "title": "Java：启动任务并等待线程完成",
+      "article": "src/content/posts/java-library/threads-and-tasks.md",
+      "cover": "src/content/posts/java-library/images/threads-and-tasks-cover.webp",
+      "scene": "两位少女在面包房同时揉面与装袋，墙钟和分工清晰",
+      "prompt": "Use case: illustration-story. 文章《Java：启动任务并等待线程完成》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：两位少女在面包房同时揉面与装袋，墙钟和分工清晰。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "0cf8edd7e23096767543f0624e6275d73d5e7fd7717d6857acaffb18af167584",
+      "bytes": 442498
+    },
+    {
+      "slug": "java/synchronization-and-coordination",
+      "title": "Java：保护共享数据并协调交接",
+      "article": "src/content/posts/java-library/synchronization-and-coordination.md",
+      "cover": "src/content/posts/java-library/images/synchronization-and-coordination-cover.webp",
+      "scene": "少女和少年在单窗口取餐台有序交接一盘点心，台面只有一个托盘位",
+      "prompt": "Use case: illustration-story. 文章《Java：保护共享数据并协调交接》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女和少年在单窗口取餐台有序交接一盘点心，台面只有一个托盘位。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "c31088dd44dd1ccecaf31090a7f51063c233656487ad8b0f9f6afb1d41462fb5",
+      "bytes": 322518
+    },
+    {
+      "slug": "java/executors-and-futures",
+      "title": "Java：提交并发任务并收集结果",
+      "article": "src/content/posts/java-library/executors-and-futures.md",
+      "cover": "src/content/posts/java-library/images/executors-and-futures-cover.webp",
+      "scene": "少女在洗衣店把多篮衣物分配到数台洗衣机，收好已完成的一篮",
+      "prompt": "Use case: illustration-story. 文章《Java：提交并发任务并收集结果》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在洗衣店把多篮衣物分配到数台洗衣机，收好已完成的一篮。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "03a6ebc580a7205e5b2b791625a7d1220bf636165c38a3a92a48d751909b9bde",
+      "bytes": 399928
+    },
+    {
+      "slug": "java/tcp",
+      "title": "Java：建立连接并交换完整消息",
+      "article": "src/content/posts/java-library/tcp.md",
+      "cover": "src/content/posts/java-library/images/tcp-cover.webp",
+      "scene": "雨夜两扇相对窗户之间用绷紧的绳索传递纸杯电话消息",
+      "prompt": "Use case: illustration-story. 文章《Java：建立连接并交换完整消息》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：雨夜两扇相对窗户之间用绷紧的绳索传递纸杯电话消息。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "1642d69b47df20e948ccb5141de68a282648690ec60acaa94db4b64f84656644",
+      "bytes": 425944
+    },
+    {
+      "slug": "java/udp",
+      "title": "Java：收发数据报并处理超时",
+      "article": "src/content/posts/java-library/udp.md",
+      "cover": "src/content/posts/java-library/images/udp-cover.webp",
+      "scene": "少年在河边投放装着短笺的小纸船，少女在下游用网接住一只",
+      "prompt": "Use case: illustration-story. 文章《Java：收发数据报并处理超时》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少年在河边投放装着短笺的小纸船，少女在下游用网接住一只。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "ecc66b3ba5336aab82e6fff657bec1062a28d5958018578f1a23c8a129e9ab6d",
+      "bytes": 463610
+    },
+    {
+      "slug": "java/class-loading",
+      "title": "Java：观察类的加载与初始化",
+      "article": "src/content/posts/java-library/class-loading.md",
+      "cover": "src/content/posts/java-library/images/class-loading-cover.webp",
+      "scene": "少女在小剧场开演前打开舞台灯，后台演员依次进入亮起的舞台",
+      "prompt": "Use case: illustration-story. 文章《Java：观察类的加载与初始化》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在小剧场开演前打开舞台灯，后台演员依次进入亮起的舞台。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "9bac3609e52f298cc34ce12cb0d89924d61cf8c3b3519d61fbe9fb6705757f36",
+      "bytes": 290180
+    },
+    {
+      "slug": "java/reflection",
+      "title": "Java：检查类型并动态调用成员",
+      "article": "src/content/posts/java-library/reflection.md",
+      "cover": "src/content/posts/java-library/images/reflection-cover.webp",
+      "scene": "少女在钟表修理铺用放大镜检查打开的怀表，并按零件图转动一枚齿轮",
+      "prompt": "Use case: illustration-story. 文章《Java：检查类型并动态调用成员》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少女在钟表修理铺用放大镜检查打开的怀表，并按零件图转动一枚齿轮。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "ad8ef3abbbcb64f38e5cd3432261fc99aa8a35780c11534ddf9954c807eda429",
+      "bytes": 399774
+    },
+    {
+      "slug": "java/java-8",
+      "title": "Java 8 新特性",
+      "article": "src/content/posts/java-features/java-8.md",
+      "cover": "src/content/posts/java-features/images/java-8-cover.webp",
+      "scene": "雨后厨房里，少女按食材新鲜程度挑选蔬菜，把合格食材切好分装到饭盒",
+      "prompt": "Use case: illustration-story. 文章《Java 8 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：雨后厨房里，少女按食材新鲜程度挑选蔬菜，把合格食材切好分装到饭盒。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "8629a37b22118d773edeb89edb30aaa0e0135ec621903d01326b6602cbe04d81",
+      "bytes": 440610
+    },
+    {
+      "slug": "java/java-9",
+      "title": "Java 9 新特性",
+      "article": "src/content/posts/java-features/java-9.md",
+      "cover": "src/content/posts/java-features/images/java-9-cover.webp",
+      "scene": "图书馆里，少女给书架的独立书格安装小门并把不同类别的书归位",
+      "prompt": "Use case: illustration-story. 文章《Java 9 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：图书馆里，少女给书架的独立书格安装小门并把不同类别的书归位。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "f2c330e251f8f251c4629a494283c32f6161e1a8b5ffd9681425e704e3eb6708",
+      "bytes": 400972
+    },
+    {
+      "slug": "java/java-10",
+      "title": "Java 10 新特性",
+      "article": "src/content/posts/java-features/java-10.md",
+      "cover": "src/content/posts/java-features/images/java-10-cover.webp",
+      "scene": "手工教室里，少女看着样品为一排玻璃罐贴上合适标签",
+      "prompt": "Use case: illustration-story. 文章《Java 10 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：手工教室里，少女看着样品为一排玻璃罐贴上合适标签。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "7f674f5cd1450833ada990cac302d4bf70cd3b223c1ba3750d6425cef90b06d2",
+      "bytes": 418390
+    },
+    {
+      "slug": "java/java-11",
+      "title": "Java 11 新特性",
+      "article": "src/content/posts/java-features/java-11.md",
+      "cover": "src/content/posts/java-features/images/java-11-cover.webp",
+      "scene": "雨中邮局柜台前，少女接过信使送来的回执并拆开信封",
+      "prompt": "Use case: illustration-story. 文章《Java 11 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：雨中邮局柜台前，少女接过信使送来的回执并拆开信封。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "2f0751083593018eb5c34ea12c8881e72d86bc694ec350708c3585f9ec5088e8",
+      "bytes": 384530
+    },
+    {
+      "slug": "java/java-12",
+      "title": "Java 12 新特性",
+      "article": "src/content/posts/java-features/java-12.md",
+      "cover": "src/content/posts/java-features/images/java-12-cover.webp",
+      "scene": "集市果摊前，少女把一大筐橘子按数量装入写着简短标记的纸箱",
+      "prompt": "Use case: illustration-story. 文章《Java 12 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：集市果摊前，少女把一大筐橘子按数量装入写着简短标记的纸箱。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "5f1af4b2170432bb05a5ae68e4882f6061d3ab12e07468187751e18150c87201",
+      "bytes": 368732
+    },
+    {
+      "slug": "java/java-13",
+      "title": "Java 13 新特性",
+      "article": "src/content/posts/java-features/java-13.md",
+      "cover": "src/content/posts/java-features/images/java-13-cover.webp",
+      "scene": "旧书店里，少女把几本书装进拉链书袋再从夹层里抽出一本阅读",
+      "prompt": "Use case: illustration-story. 文章《Java 13 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：旧书店里，少女把几本书装进拉链书袋再从夹层里抽出一本阅读。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "c6261ff4810b5be1754be1237a16e3c0439a1ce8f29990219410fc2812ec73e3",
+      "bytes": 446116
+    },
+    {
+      "slug": "java/java-14",
+      "title": "Java 14 新特性",
+      "article": "src/content/posts/java-features/java-14.md",
+      "cover": "src/content/posts/java-features/images/java-14-cover.webp",
+      "scene": "雨夜车站值班室里，少女转动岔道模型的选择开关，把小火车引向指定站台",
+      "prompt": "Use case: illustration-story. 文章《Java 14 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：雨夜车站值班室里，少女转动岔道模型的选择开关，把小火车引向指定站台。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "1daea5479e4575a5ba7070d14114a3ba6dc2d2210cb3a63692ee33c40168d841",
+      "bytes": 411740
+    },
+    {
+      "slug": "java/java-15",
+      "title": "Java 15 新特性",
+      "article": "src/content/posts/java-features/java-15.md",
+      "cover": "src/content/posts/java-features/images/java-15-cover.webp",
+      "scene": "书桌前，少女将卷起的长信纸展开铺平，逐行誊写一封信",
+      "prompt": "Use case: illustration-story. 文章《Java 15 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：书桌前，少女将卷起的长信纸展开铺平，逐行誊写一封信。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "ab6917e2d29efd19b8da951db4c8f178830d464886d89d3c826ef3b720108df7",
+      "bytes": 392298
+    },
+    {
+      "slug": "java/java-16",
+      "title": "Java 16 新特性",
+      "article": "src/content/posts/java-features/java-16.md",
+      "cover": "src/content/posts/java-features/images/java-16-cover.webp",
+      "scene": "照相馆里，少女把相片、姓名卡和日期夹进一套透明档案袋",
+      "prompt": "Use case: illustration-story. 文章《Java 16 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：照相馆里，少女把相片、姓名卡和日期夹进一套透明档案袋。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "dbd7b88a7ce58aa8db8ab3b7e71d1d44d6da9f4cda94e21c832aef194dfd7cfb",
+      "bytes": 338922
+    },
+    {
+      "slug": "java/java-17",
+      "title": "Java 17 新特性",
+      "article": "src/content/posts/java-features/java-17.md",
+      "cover": "src/content/posts/java-features/images/java-17-cover.webp",
+      "scene": "植物温室里，少女用木栅栏将几种指定花苗围成独立花圃",
+      "prompt": "Use case: illustration-story. 文章《Java 17 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：植物温室里，少女用木栅栏将几种指定花苗围成独立花圃。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "ca9a2d7c7435d20bd56be52217ef47cb95e8e7614597bc8c34b536806cbe24f6",
+      "bytes": 461584
+    },
+    {
+      "slug": "java/java-18",
+      "title": "Java 18 新特性",
+      "article": "src/content/posts/java-features/java-18.md",
+      "cover": "src/content/posts/java-features/images/java-18-cover.webp",
+      "scene": "雨后街角，少女将一张双语菜单重新誊写到咖啡店的小黑板上",
+      "prompt": "Use case: illustration-story. 文章《Java 18 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：雨后街角，少女将一张双语菜单重新誊写到咖啡店的小黑板上。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "a0e3e03848ad31712a6d72334fe26c8a12ae6a6c2c9ad9505285ef6f2beb06e0",
+      "bytes": 451140
+    },
+    {
+      "slug": "java/java-19",
+      "title": "Java 19 新特性",
+      "article": "src/content/posts/java-features/java-19.md",
+      "cover": "src/content/posts/java-features/images/java-19-cover.webp",
+      "scene": "超市收银台边，少女估算购物数量后选择合适大小的购物篮",
+      "prompt": "Use case: illustration-story. 文章《Java 19 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：超市收银台边，少女估算购物数量后选择合适大小的购物篮。主角是一位金棕色长发、灰绿眼睛的成年女大学生，穿奶油色针织衫和格纹长裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "51b9d9c8f4c437489a86daf830358816cac7c5b962c17d7e7581b703abb445f4",
+      "bytes": 365190
+    },
+    {
+      "slug": "java/java-20",
+      "title": "Java 20 新特性",
+      "article": "src/content/posts/java-features/java-20.md",
+      "cover": "src/content/posts/java-features/images/java-20-cover.webp",
+      "scene": "修衣工作台边，少女用放大镜辨认衣物洗护标记并把衣服分类",
+      "prompt": "Use case: illustration-story. 文章《Java 20 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：修衣工作台边，少女用放大镜辨认衣物洗护标记并把衣服分类。主角是一位栗色短发、琥珀眼睛的成年女大学生，穿浅绿色亚麻衬衫和棕色围裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "6e6bf8ae122437dd7744a949279d1f2e4a173387e73d7b159ec60d530e599241",
+      "bytes": 381348
+    },
+    {
+      "slug": "java/java-21",
+      "title": "Java 21 新特性",
+      "article": "src/content/posts/java-features/java-21.md",
+      "cover": "src/content/posts/java-features/images/java-21-cover.webp",
+      "scene": "咖啡店吧台后，少女协调多位小信使同时送出托盘，自己整理待办订单",
+      "prompt": "Use case: illustration-story. 文章《Java 21 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：咖啡店吧台后，少女协调多位小信使同时送出托盘，自己整理待办订单。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "751a125b9d580f38a4250a63fb21a95a1e57e24ee16b40ad8360fbd672688fc8",
+      "bytes": 420840
+    },
+    {
+      "slug": "java/java-22",
+      "title": "Java 22 新特性",
+      "article": "src/content/posts/java-features/java-22.md",
+      "cover": "src/content/posts/java-features/images/java-22-cover.webp",
+      "scene": "手工陶艺台旁，少女戴手套把颜料按精确刻度倒进浅色分格调色盘",
+      "prompt": "Use case: illustration-story. 文章《Java 22 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：手工陶艺台旁，少女戴手套把颜料按精确刻度倒进浅色分格调色盘。主角是一位红棕色齐肩发、绿眼睛的成年女大学生，穿米色高领毛衣和深红百褶裙。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "887d91f3bbbfe3df140910554a48658871ad0c5e584595f07718162ab130c0d3",
+      "bytes": 386208
+    },
+    {
+      "slug": "java/java-23",
+      "title": "Java 23 新特性",
+      "article": "src/content/posts/java-features/java-23.md",
+      "cover": "src/content/posts/java-features/images/java-23-cover.webp",
+      "scene": "雨天窗边书桌前，少女给说明书添上清晰的小标题与列表再翻页检查",
+      "prompt": "Use case: illustration-story. 文章《Java 23 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：雨天窗边书桌前，少女给说明书添上清晰的小标题与列表再翻页检查。主角是一位银灰色短发、蓝眼睛的成年女大学生，穿淡紫色连衣裙和针织披肩。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "fd5fe4e1e2834459db89fe1475117d4152bb229720e1f6bcd8e3bafe8af4ce8e",
+      "bytes": 358266
+    },
+    {
+      "slug": "java/java-24",
+      "title": "Java 24 新特性",
+      "article": "src/content/posts/java-features/java-24.md",
+      "cover": "src/content/posts/java-features/images/java-24-cover.webp",
+      "scene": "花店操作台前，少女将长队鲜花每三枝束成一把，再沿着桌边排好花束",
+      "prompt": "Use case: illustration-story. 文章《Java 24 新特性》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：花店操作台前，少女将长队鲜花每三枝束成一把，再沿着桌边排好花束。主角是一位深棕色马尾、棕眼睛的成年女大学生，穿靛蓝工装围裙和素色长袖。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "39dad39cd4e6be50ad7a3c4240e8be9922c892f9d0ef8c422fc042281190e758",
+      "bytes": 464560
+    },
+    {
+      "slug": "maven/getting-started",
+      "title": "Maven：安装并构建第一个 Java 项目",
+      "article": "src/content/posts/maven/getting-started.md",
+      "cover": "src/content/posts/maven/images/getting-started-cover.webp",
+      "scene": "清晨的园艺社工作间，一位短发少女按展开的图纸把几块木板装成第一只小花箱",
+      "prompt": "Use case: illustration-story. 为《Maven：安装并构建第一个 Java 项目》绘制独立原创日系galgame日常剧情插画：清晨的园艺社工作间，栗色短发少女穿浅绿衬衫和棕围裙，按展开的图纸把几块木板装成第一只小花箱。动作和道具清楚表达场景，目光看着手边道具，表情自然。人物场地和服装独立设计，不能复制参考人物/发饰/咖啡馆。参考图1只提供细柔暖棕线条、清透眼睛、轻染脸颊、细腻发丝与暖光/冷蓝紫阴影的光色。参考图2只提供人物在横幅中的大小，不复制场景。3:2横幅1536x1024，脸手和关键道具在中间70%，两侧环境安静，布料与木材细腻。人物结构准确，每人仅两臂，肩肘腕手指自然，手与物体握持清楚。全幅，无文字数字标题、标志、水印或界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "5641bf022f19588ff58499f82875e2d527239e9d7e44bc18942b413869b0dafc",
+      "bytes": 402078
+    },
+    {
+      "slug": "maven/dependencies-and-repositories",
+      "title": "Maven：管理依赖、版本与仓库",
+      "article": "src/content/posts/maven/dependencies-and-repositories.md",
+      "cover": "src/content/posts/maven/images/dependencies-and-repositories-cover.webp",
+      "scene": "社区图书室里黑发少女沿着几张借阅卡找到一本书，再把同名不同版的书并排核对",
+      "prompt": "Use case: illustration-story. 为《Maven：管理依赖、版本与仓库》绘制独立原创日系galgame日常剧情插画：社区图书室里黑发长辫少女穿深蓝开衫，沿着借阅卡找到一本书，再把同名不同版的书并排核对。动作和道具清楚表达场景，目光看着手边道具，表情自然。人物场地和服装独立设计，不能复制参考人物/发饰/咖啡馆。参考图1只提供细柔暖棕线条、清透眼睛、轻染脸颊、细腻发丝与暖光/冷蓝紫阴影的光色。参考图2只提供人物在横幅中的大小，不复制场景。3:2横幅1536x1024，脸手和关键道具在中间70%，两侧环境安静，布料与木材细腻。人物结构准确，每人仅两臂，肩肘腕手指自然，手与物体握持清楚。全幅，无文字数字标题、标志、水印或界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "034fb54dfc577abb445a54323c8fde476607ba29fb55e6d1299cd3bc859f066b",
+      "bytes": 417608
+    },
+    {
+      "slug": "maven/lifecycle-and-plugins",
+      "title": "Maven：用生命周期编译、测试与打包",
+      "article": "src/content/posts/maven/lifecycle-and-plugins.md",
+      "cover": "src/content/posts/maven/images/lifecycle-and-plugins-cover.webp",
+      "scene": "陶艺教室里红棕发少女检查一排素坯，合格的放到待上釉木板上，裂纹杯留在旁边",
+      "prompt": "Use case: illustration-story. 为《Maven：用生命周期编译、测试与打包》绘制独立原创日系galgame日常剧情插画：陶艺教室里红棕齐肩发少女穿米色高领衫和围裙，检查一排素坯，合格的放到待上釉木板上，裂纹杯留在旁边。动作和道具清楚表达场景，目光看着手边道具，表情自然。人物场地和服装独立设计，不能复制参考人物/发饰/咖啡馆。参考图1只提供细柔暖棕线条、清透眼睛、轻染脸颊、细腻发丝与暖光/冷蓝紫阴影的光色。参考图2只提供人物在横幅中的大小，不复制场景。3:2横幅1536x1024，脸手和关键道具在中间70%，两侧环境安静，布料与木材细腻。人物结构准确，每人仅两臂，肩肘腕手指自然，手与物体握持清楚。全幅，无文字数字标题、标志、水印或界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "015c1d866912efcec294bc9d9b7162fbeee4fc6a0d28f70fe8df0b66ac4887f8",
+      "bytes": 383126
+    },
+    {
+      "slug": "maven/multi-module",
+      "title": "Maven：用继承与聚合构建多模块项目",
+      "article": "src/content/posts/maven/multi-module.md",
+      "cover": "src/content/posts/maven/images/multi-module-cover.webp",
+      "scene": "手工社展台前银灰发少女把两块分别制作的花园模型底座拼在一起，连接处的木榫清晰可见",
+      "prompt": "Use case: illustration-story. 为《Maven：用继承与聚合构建多模块项目》绘制独立原创日系galgame日常剧情插画：手工社展台前银灰短发少女穿淡紫连衣裙，把两块分别制作的花园模型底座拼在一起，连接处木榫清晰可见。动作和道具清楚表达场景，目光看着手边道具，表情自然。人物场地和服装独立设计，不能复制参考人物/发饰/咖啡馆。参考图1只提供细柔暖棕线条、清透眼睛、轻染脸颊、细腻发丝与暖光/冷蓝紫阴影的光色。参考图2只提供人物在横幅中的大小，不复制场景。3:2横幅1536x1024，脸手和关键道具在中间70%，两侧环境安静，布料与木材细腻。人物结构准确，每人仅两臂，肩肘腕手指自然，手与物体握持清楚。全幅，无文字数字标题、标志、水印或界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "c06595a23c35b36f8999e725fa69fde5119e1518ba1107828f486b71e4e26130",
+      "bytes": 406102
+    },
+    {
+      "slug": "maven/toolchains-and-wrapper",
+      "title": "Maven：固定构建工具与 Java 编译版本",
+      "article": "src/content/posts/maven/toolchains-and-wrapper.md",
+      "cover": "src/content/posts/maven/images/toolchains-and-wrapper-cover.webp",
+      "scene": "缝纫室里棕发少女把同一套纸样和量尺装进布袋递给社员，桌上成品尺寸一致",
+      "prompt": "Use case: illustration-story. 为《Maven：固定构建工具与 Java 编译版本》绘制独立原创日系galgame日常剧情插画：缝纫室里棕发马尾少女穿靛蓝围裙，把同一套纸样和量尺装进布袋递给另一位社员，桌上两件成品尺寸一致。动作和道具清楚表达场景，目光看着手边道具，表情自然。人物场地和服装独立设计，不能复制参考人物/发饰/咖啡馆。参考图1只提供细柔暖棕线条、清透眼睛、轻染脸颊、细腻发丝与暖光/冷蓝紫阴影的光色。参考图2只提供人物在横幅中的大小，不复制场景。3:2横幅1536x1024，脸手和关键道具在中间70%，两侧环境安静，布料与木材细腻。人物结构准确，每人仅两臂，肩肘腕手指自然，手与物体握持清楚。全幅，无文字数字标题、标志、水印或界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "8099f4a57d1be7a40cbc276af1d6d4e9fd7a0391fae9b8aa819bd8b37475d420",
+      "bytes": 432078
+    },
+    {
+      "slug": "maven/maven-4-preview",
+      "title": "Maven 4 新特性：用候选版检查项目兼容性",
+      "article": "src/content/posts/maven/maven-4-preview.md",
+      "cover": "src/content/posts/maven/images/maven-4-preview-cover.webp",
+      "scene": "模型工作室里金棕发少女把新式透明接头装到一段备用轨道上，原来的完整铁路模型仍在身旁",
+      "prompt": "Use case: illustration-story. 为《Maven 4 新特性：用候选版检查项目兼容性》绘制独立原创日系galgame日常剧情插画：模型工作室里金棕长发少女穿奶油色针织衫，把新式透明接头装到一段备用轨道上，原来的完整铁路模型仍在身旁。动作和道具清楚表达场景，目光看着手边道具，表情自然。人物场地和服装独立设计，不能复制参考人物/发饰/咖啡馆。参考图1只提供细柔暖棕线条、清透眼睛、轻染脸颊、细腻发丝与暖光/冷蓝紫阴影的光色。参考图2只提供人物在横幅中的大小，不复制场景。3:2横幅1536x1024，脸手和关键道具在中间70%，两侧环境安静，布料与木材细腻。人物结构准确，每人仅两臂，肩肘腕手指自然，手与物体握持清楚。全幅，无文字数字标题、标志、水印或界面。",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "sha256": "e6ce39863541b2bf131bf201b869b855e81fe7ade1861caf495bd2b21eaf1bf0",
+      "bytes": 423826
+    }
+  ]
+}
