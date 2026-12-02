@@ -68,7 +68,7 @@ Maven 主线固定 **3.10.2 稳定版**，Maven 4 专篇固定 **4.0.0-rc-7 候�
 
 每篇生成请求的 prompt、参考图、原始输出与文章身份记录在 `outputs/java-migration/covers/*.json`，例如[集合篇生成记录](../outputs/java-migration/covers/collections.json)。[安装清单](../outputs/java-migration/covers-installed.json)记录源图和 WebP 摘要、尺寸、目标路径、缺图和重复检查；[逐张审核记录](../outputs/java-migration/cover-review.json)记录具体场景与人物肢体等检查结论。
 
-**56/56 张封面验收完成。** 全部为 1536×1024 WebP，逐张原尺寸检查脸、腕臂肩归属、手指与握持，源图和成品 SHA-256 均各有 56 个唯一值，无缺图或重画项。随后以每格 300px 缩略图与横版参考并排比较，表情、动作和道具均可读。生成方式为内置 imagegen；两张参考图、各篇场景与完整 prompt 见[封面生成记录](java-migration/cover-prompts.json)，逐张结论见[封面审核](java-migration/cover-review.json)。缩略图总览：[第一张](../outputs/java-migration/cover-contact-sheet.jpg)、[第二张](../outputs/java-migration/cover-contact-sheet-2.jpg)。
+当前 56 张封面全部为 1536×1024 WebP，SHA-256 各不相同。初次“全部通过”的人物结构审核漏掉了五张手部问题，对应结论已撤回；递票图与 Java 9 的第一轮修复也被用户指出仍有问题，已再次改变姿势。五张最终成品的完整 prompt、哈希、原尺寸与局部复核结果见[修复记录](java-migration/cover-repair-20261202.json)，其余逐张结论见[封面审核](java-migration/cover-review.json)。生成方式为内置 imagegen，每次编辑均提供指南中的两张参考图。[当前五张缩略图](../outputs/java-cover-repair-20261202/thumbnail-review.jpg)已与横版参考并排比较；早期 56 张总览保留为历史产物，修复后的图片以各文章当前文件为准。
 
 ## 示例、内容与站点验证
 
@@ -180,3 +180,11 @@ TCP 与 UDP 示例在一个进程中建立本机回环两端，系统分配临�
 截图：[Java 24 桌面](../outputs/java-migration/screenshots/desktop-java-java-24-cover.png)、[手机代码](../outputs/java-migration/screenshots/mobile-java-java-24-code.png)、[手机原图](../outputs/java-migration/screenshots/mobile-java-lists-and-iteration-technical-image.png)、[Maven 桌面](../outputs/java-migration/screenshots/desktop-maven-getting-started-cover.png)、[Maven 4 手机表格](../outputs/java-migration/screenshots/mobile-maven-maven-4-preview-table.png)。完整状态见[交付摘要](../outputs/java-migration/delivery-summary.json)。
 
 初次本地交付时已完成工作区内容、示例与验收；后续发布状态以仓库提交与 Pages 部署记录为准。下载、工具与构建缓存均在本批 outputs 隔离目录，Maven 4 产生的根目录临时 .mvn 已核对并清理。
+
+## 五张封面手部修复（2026-12-02）
+
+按用户反馈替换定位文件、Java 9、带时区日期时间、方法契约、Maven 4 五张封面。抱书、翻页与轨道接触重新绘制；递票图空闲手改扶既有挎包肩带，Java 9 改为单手拧螺丝、空闲手臂贴身体下垂，手被前景书本遮挡。旧通过结论与被否决的修复稿均在[记录](java-migration/cover-repair-20261202.json)中保留为撤回状态。
+
+`pnpm check`、`pnpm type-check`、完整 `pnpm build` 均通过，严格内容及构建 HTML 审计通过。首轮受限构建在 Pagefind 写入索引时遇到权限错误，允许本项目构建写入后完整重跑成功。五张封面的 LQIP 已重新生成；清单键数不变，只变更这五个值，其他 51 张 Java/Maven 封面未变。
+
+生产预览的桌面 1440px、手机 390px 共 10/10 页面通过，封面资源内容与构建文件相同，无页面错误、HTTP 错误或整页横向溢出。保留[页面封面截图总览](../outputs/java-cover-repair-20261202/site-cover-review.jpg)、[修复前后局部对比](../outputs/java-cover-repair-20261202/hands-comparison.jpg)和[浏览器记录](../outputs/java-cover-repair-20261202/preview-audit.json)。本轮只修改五张封面、对应占位图及内部记录。

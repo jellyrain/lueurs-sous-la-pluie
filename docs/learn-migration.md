@@ -57,6 +57,6 @@ Git 系列于 2026-12-01 按现行写作规范改写，以 `notes`、`README.md`
 
 Maven 使用核对日最新稳定版 3.10.2，并另写 4.0.0-rc-7 候选版。Java 以 JDK 24 为边界，正式、预览、孵化与实验状态分清；53 份独立 Java 主例在 JDK 24.0.2 按相应 release 编译并运行，Maven 的构建、测试、多模块、依赖、Wrapper、Toolchains 与 Java 17 profile，以及候选版两种 POM 均实际验证。此结果不等于实测 Java 8–23 的每一个原生运行时。
 
-11 张原技术图全部保留并引用，包括两张内嵌 PNG；原 iterator.bmp 保留并另转无损 PNG 展示。56 篇各有独立 3:2 封面，均用指南两张参考图生成，原尺寸人物结构和 300px 缩略图比较全通过。[封面 prompt](java-migration/cover-prompts.json)与[逐张审核](java-migration/cover-review.json)已保存。
+11 张原技术图全部保留并引用，包括两张内嵌 PNG；原 iterator.bmp 保留并另转无损 PNG 展示。56 篇各有独立 3:2 封面，均用指南两张参考图生成。初次人物结构审核漏掉的五张手部问题已按用户反馈重画，旧通过结论撤回，最终成品完成原尺寸、局部与 300px 缩略图复核，详见[五张修复记录](java-migration/cover-repair-20261202.json)。[封面 prompt](java-migration/cover-prompts.json)与[逐张审核](java-migration/cover-review.json)已同步。
 
 元数据、37 旧路由、11 原图、56 独立封面、系列顺序、49 下载链接、全站 slug、三项站点命令和构建后导航全通过。浏览器从分类和分页进入文章，桌面及手机共 10/10 场景通过，保留 58 张截图；记录与本地阅读入口见[最终交付](java-migration.md#最终交付与预览)。后续发布状态以仓库提交与 Pages 部署记录为准。

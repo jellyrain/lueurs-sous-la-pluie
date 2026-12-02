@@ -66,10 +66,29 @@
     },
     {
       "slug": "java/exception-design",
-      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-dedc09c3-7fcf-404c-9ad9-6dfc5fc7450e.png",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-15cfb5b0-8491-40c7-b2f7-aef2b656de6b.png",
       "verdict": "pass",
-      "notes": "原尺寸检查：顾客两手分别递凭证与搭台面，店员两手分别取信封与扶抽屉；四手归属清楚，握持合理，找回票封的互动明确。",
-      "thumbnailReadability": "pass"
+      "notes": "用户再次指出柜台平放手不自然，上一轮通过结论撤回。新稿将空闲手改为胸前握既有挎包肩带，拇指与四指分处肩带两侧，袖口连接向身体收拢的前臂；递票臂向前伸出，两条手臂分开。原柜台手和横向袖段移除，柜台石纹恢复；柜员双手与票盒接触边界清楚。",
+      "thumbnailReadability": "pass",
+      "repairedOn": "2026-12-02",
+      "handCropReviewed": true,
+      "previousReview": {
+        "slug": "java/exception-design",
+        "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-dedc09c3-7fcf-404c-9ad9-6dfc5fc7450e.png",
+        "verdict": "pass",
+        "notes": "原尺寸检查：顾客两手分别递凭证与搭台面，店员两手分别取信封与扶抽屉；四手归属清楚，握持合理，找回票封的互动明确。",
+        "thumbnailReadability": "pass",
+        "superseded": true,
+        "reason": "用户指出手部错误，原通过结论撤回；本轮定向重画并重新检查。"
+      },
+      "rejectedRepairAttempts": [
+        {
+          "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-5410a79e-6020-44e7-86c5-c904632b9121.png",
+          "notes": "前景女孩的递票手改成在票角轻捏，另一手放松贴在柜台；柜员一手取票、一手扶盒沿，四只手的腕部都能对应各自前臂。纸票、木盒、玻璃与金属拱架没有与皮肤融合，人物和取票故事保留。",
+          "reason": "用户指出柜台平放手及腕臂连接不自然；空闲手改为在胸前轻握既有挎包肩带，原柜台手与袖口移除。",
+          "previousPassWithdrawn": true
+        }
+      ]
     },
     {
       "slug": "java/exceptions",
@@ -150,17 +169,39 @@
     },
     {
       "slug": "java/date-time",
-      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-df746b36-a9de-4f3b-a95a-56f751136637.png",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-76a07a52-827e-4b7e-890b-70e915c85c16.png",
       "verdict": "pass",
-      "notes": "原尺寸检查：一手翻行程页、一手托日程本，手指与腕部自然，两臂归属清楚；海边站台、列车与日出完整，动作明确。",
-      "thumbnailReadability": "pass"
+      "notes": "翻页动作改为在纸边轻捏，另外三指放松弯曲；承托手收在本子下部，手腕和两段袖口归属清楚。纸页、书皮和手指之间的前后遮挡正常，保留人物与海边车站。",
+      "thumbnailReadability": "pass",
+      "repairedOn": "2026-12-02",
+      "handCropReviewed": true,
+      "previousReview": {
+        "slug": "java/date-time",
+        "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-df746b36-a9de-4f3b-a95a-56f751136637.png",
+        "verdict": "pass",
+        "notes": "原尺寸检查：一手翻行程页、一手托日程本，手指与腕部自然，两臂归属清楚；海边站台、列车与日出完整，动作明确。",
+        "thumbnailReadability": "pass",
+        "superseded": true,
+        "reason": "用户指出手部错误，原通过结论撤回；本轮定向重画并重新检查。"
+      }
     },
     {
       "slug": "java/files-and-paths",
-      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-f7d8ee03-398c-4662-9090-f9fe3d479baf.png",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-3331c19a-4eaa-4a79-a590-6eaf65581f37.png",
       "verdict": "pass",
-      "notes": "原尺寸检查：主角一手从书架取书、一手抱书，双腕与肩臂连续；背景人物持书手归属明确，无多余肢体，取放书的动作可读。",
-      "thumbnailReadability": "pass"
+      "notes": "抱书手的拇指位于近侧封面，其余手指沿书侧自然收拢；腕部顺接袖口和前臂，书与皮肤边界分开。上方取书手及背景人物未增加肢体，人物、书架与光色保留。",
+      "thumbnailReadability": "pass",
+      "repairedOn": "2026-12-02",
+      "handCropReviewed": true,
+      "previousReview": {
+        "slug": "java/files-and-paths",
+        "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-f7d8ee03-398c-4662-9090-f9fe3d479baf.png",
+        "verdict": "pass",
+        "notes": "原尺寸检查：主角一手从书架取书、一手抱书，双腕与肩臂连续；背景人物持书手归属明确，无多余肢体，取放书的动作可读。",
+        "thumbnailReadability": "pass",
+        "superseded": true,
+        "reason": "用户指出手部错误，原通过结论撤回；本轮定向重画并重新检查。"
+      }
     },
     {
       "slug": "java/lists-and-iteration",
@@ -409,17 +450,78 @@
     },
     {
       "slug": "java/java-9",
-      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-87a66f1f-0283-458f-af81-29e558af91fb.png",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-2e4b8bad-a5f1-473a-87ff-239ca2394bdb.png",
       "verdict": "pass",
-      "notes": "原尺寸检查：一手持螺丝刀拧柜门铰链、一手扶门框，手指、指节、双腕臂归属自然；背景抱书人物肢体清楚，独立书格门动作明确。",
-      "thumbnailReadability": "pass"
+      "notes": "用户再次指出托门手不自然，上一轮通过结论撤回。新稿改为单手拧螺丝：工作手的腕、前臂、弯肘与近侧肩连接可追溯；空闲臂贴身体下垂，手被前景书本遮挡，原横向前臂、袖口和托门手已去除。柜门下方恢复连续书柜，未见肘部分叉或新增手。",
+      "thumbnailReadability": "pass",
+      "repairedOn": "2026-12-02",
+      "handCropReviewed": true,
+      "previousReview": {
+        "slug": "java/java-9",
+        "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-87a66f1f-0283-458f-af81-29e558af91fb.png",
+        "verdict": "pass",
+        "notes": "原尺寸检查：一手持螺丝刀拧柜门铰链、一手扶门框，手指、指节、双腕臂归属自然；背景抱书人物肢体清楚，独立书格门动作明确。",
+        "thumbnailReadability": "pass",
+        "superseded": true,
+        "reason": "用户指出手部错误，原通过结论撤回；本轮定向重画并重新检查。"
+      },
+      "rejectedRepairAttempts": [
+        {
+          "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-8a5ec78b-6f01-41d7-8c90-1aabffeb7605.png",
+          "notes": "扶柜门动作改为掌心向上托住下横框，拇指在木框近侧、其余四指自然托在框底，掌腕与袖口连续；木框与皮肤轮廓分开。另一手握螺丝刀及背景人物正常，原人物、书柜和光色保留。",
+          "reason": "用户再次指出托门手不自然；改为单手拧螺丝，空闲手臂沿身体自然下垂，手被前景书本遮挡。",
+          "previousPassWithdrawn": true
+        }
+      ]
     },
     {
       "slug": "maven/maven-4-preview",
-      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-bf02eeb7-57cd-4d73-afe8-58508fde7f51.png",
+      "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-495e0779-2fe7-43ab-92f0-bbc5fe0121a3.png",
       "verdict": "pass",
-      "notes": "原尺寸检查：一手握透明连接件、一手扶模型轨道，拇指与其他指节合理，腕肘肩连续；测试新旧接头与模型铁路道具清楚。",
-      "thumbnailReadability": "pass"
+      "notes": "轨道已平放桌垫，一手从透明接头外侧接触，另一手压稳轨枕；皮肤轮廓与接头、金属轨道分开，未见原先手指穿入轨道的问题，双手腕臂连续。",
+      "thumbnailReadability": "pass",
+      "repairedOn": "2026-12-02",
+      "handCropReviewed": true,
+      "previousReview": {
+        "slug": "maven/maven-4-preview",
+        "source": "C:\\Users\\rain\\.codex\\generated_images\\01a23554-6a92-71c1-9ed1-8fe128b052de\\exec-bf02eeb7-57cd-4d73-afe8-58508fde7f51.png",
+        "verdict": "pass",
+        "notes": "原尺寸检查：一手握透明连接件、一手扶模型轨道，拇指与其他指节合理，腕肘肩连续；测试新旧接头与模型铁路道具清楚。",
+        "thumbnailReadability": "pass",
+        "superseded": true,
+        "reason": "用户指出手部错误，原通过结论撤回；本轮定向重画并重新检查。"
+      }
     }
-  ]
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "reason": "用户指出五张手部问题，撤回对应旧审核结论。",
+      "record": "docs/java-migration/cover-repair-20261202.json",
+      "slugs": [
+        "java/files-and-paths",
+        "java/java-9",
+        "java/date-time",
+        "java/exception-design",
+        "maven/maven-4-preview"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "用户再次圈出递票图柜台手及 Java 9 托门手，两张首轮修复的通过结论已撤回。",
+      "slugs": [
+        "java/java-9",
+        "java/exception-design"
+      ],
+      "record": "docs/java-migration/cover-repair-20261202.json"
+    }
+  ],
+  "latestRepair": {
+    "date": "2026-12-02",
+    "record": "docs/java-migration/cover-repair-20261202.json",
+    "repaired": 5,
+    "userRejectedIntermediateRepairs": 2,
+    "finalFullSizeHandCropAndThumbnailReviewed": true,
+    "previewCasesPassed": 10
+  }
 }
