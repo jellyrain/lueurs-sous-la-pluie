@@ -188,3 +188,9 @@ TCP 与 UDP 示例在一个进程中建立本机回环两端，系统分配临�
 `pnpm check`、`pnpm type-check`、完整 `pnpm build` 均通过，严格内容及构建 HTML 审计通过。首轮受限构建在 Pagefind 写入索引时遇到权限错误，允许本项目构建写入后完整重跑成功。五张封面的 LQIP 已重新生成；清单键数不变，只变更这五个值，其他 51 张 Java/Maven 封面未变。
 
 生产预览的桌面 1440px、手机 390px 共 10/10 页面通过，封面资源内容与构建文件相同，无页面错误、HTTP 错误或整页横向溢出。保留[页面封面截图总览](../outputs/java-cover-repair-20261202/site-cover-review.jpg)、[修复前后局部对比](../outputs/java-cover-repair-20261202/hands-comparison.jpg)和[浏览器记录](../outputs/java-cover-repair-20261202/preview-audit.json)。本轮只修改五张封面、对应占位图及内部记录。
+
+## 定位文件封面的手臂后续返修（2026-12-02）
+
+用户后续再次指出《Java：定位文件并整理目录》的整条取书手臂问题。该张旧通过结论及三张中间稿已撤回，最终改为左手掌侧朝镜头、食指沿书脊查找；完整 prompt、左右手复核、成品摘要与已完成的站点验证见[手臂返修记录](java-migration/cover-arm-repair-20261202.json)。前述五张修复记录作为历史保留，其余四张未改。
+
+2026-12-03 完成后续验收：`pnpm check`、`pnpm type-check`、完整 `pnpm build`、严格内容审计及 6/6 内容排序回归均通过；构建为 201 个 HTML 页面、Pagefind 索引 164 页。桌面 1440px 与手机 390px 共 8/8 场景通过，确认 Java 分类 50 篇依次为语言基础、标准库与并发、Java 8–24 新特性，导航头像在亮暗主题均为彩色，最终封面资源与构建一致。截图已复核，运行时和 HTTP 错误均为零；LQIP 保持 289 个键，仅本张值变化。初次两次预览脚本因未考虑导航收起和菜单关闭方式而失败，按实际交互调整后通过，未为此新增产品修改。完整证据见[后续浏览器记录](../outputs/java-followup-20261202/preview-audit.json)，发布状态仍以 Git 历史与 Pages 部署为准。

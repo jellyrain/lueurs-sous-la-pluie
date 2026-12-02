@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-02",
+  "slug": "java/files-and-paths",
+  "title": "Java：定位文件并整理目录",
+  "file": "src/content/posts/java-library/images/files-and-paths-cover.webp",
+  "status": "complete",
+  "method": "image_gen.imagegen (built-in)",
+  "reason": "用户再次指出原封面整条取书手臂需要修复，并连续指出中间稿的左右手型及抓书姿势问题。",
+  "previousRepairRecord": "docs/java-migration/cover-repair-20261202.json",
+  "beforeSha256": "1a07659dd0a61a9095ce13d5f4328c20beb78b1e548d605bd1eca85c699d144b",
+  "afterSha256": "9097f4d8d03736474dbc8fcb0c244c981a8bab737a7dac7c6b29b9ef85dd7eb9",
+  "source": "C:/Users/rain/.codex/generated_images/01a23734-4331-7e71-b7fe-3e0573d084f8/exec-8b51ad26-b46b-49b1-a642-455afd27613e.png",
+  "sourceSha256": "8acdb33307eaf0b650df5a873b5dee5f44feed201c224b88ff375763b7cc5639",
+  "prompt": "Use case: precise-object-edit.\nInput images: 图1为画风参考，图2为横幅比例参考，图3是唯一编辑目标。\nPrimary request: 图3右侧指着书脊的手被错误画成右手手背，必须纠正成女孩真正的左手。这不是左右文字标签的问题，而是手的解剖镜像必须正确。请把目标手从手腕到指尖重新画一遍，采用明确可辨认的“左手掌侧朝向镜头”的自然指书动作：左前臂从画面左下往右上伸，手腕自然旋后，画面能看见左手掌心、生命线与拇指球，而不是手背的指伸肌腱。左手食指指向右上方书脊，中指、无名指、小指自然弯向掌心；左拇指根部在画面偏左上、靠近食指根的掌侧，以短而自然的弯曲横过收拢的手指，拇指球与掌根清楚相连。掌纹、拇指根部和四指排列共同清楚说明这是一只左手的掌侧。不要保留原图右手手背，不要只在错误右手上加几条纹理。必要时调整手掌、左腕、袖口以及指向的书脊高度来保证手腕扭转自然，手与前臂中立衔接。动作轻松日常，食指指腹轻触书脊，其余指放松，不做张爪抓书动作。\nPreserve: 女孩的这条胳膊来自远侧左肩，是左臂；另一条近侧右臂在腹前抱住三本书，保持抱书臂和右手。女孩脸、发型、辫子、紫色针织外套、白衬衫、三本怀中书、男孩、图书馆、窗雪、吊灯、暖金光与冷紫阴影均保留。图中总共只有两条手臂两只手，不分叉、不多指、不穿书。\nStyle/output: 原创日系galgame插画，柔暖棕线条与精细针织质感，1536×1024横向3:2，全幅无标题、标志、水印、掌心文字或红圈。",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "referenceFiles": [
+    {
+      "file": "docs/cover-art/style-reference.png",
+      "sha256": "530fc914fbaf9d6a043e4d8dc540dfc6ccfda5813c4faea7d748b2d7f0c2a826"
+    },
+    {
+      "file": "docs/cover-art/git-history-sample.png",
+      "sha256": "9b8ad480fad6e3c2502d4e8b85ddee92693032009f03f653a49383e8db9a7c82"
+    }
+  ],
+  "bytes": 366498,
+  "width": 1536,
+  "height": 1024,
+  "conversion": {
+    "format": "WebP",
+    "quality": 88,
+    "effort": 6
+  },
+  "artifacts": {
+    "before": "outputs/java-followup-20261202/before.webp",
+    "source": "outputs/java-followup-20261202/files-and-paths-final.png",
+    "installedCandidate": "outputs/java-followup-20261202/candidate.webp",
+    "armCrop": "outputs/java-followup-20261202/arm-crop.png",
+    "thumbnails": "outputs/java-followup-20261202/thumbnail-review.jpg",
+    "previewReport": "outputs/java-followup-20261202/preview-audit.json",
+    "screenshots": "outputs/java-followup-20261202/screenshots/"
+  },
+  "rejectedRepairAttempts": [
+    {
+      "version": 1,
+      "source": "C:/Users/rain/.codex/generated_images/01a23734-4331-7e71-b7fe-3e0573d084f8/exec-eeb9943e-cb23-4067-b1c1-e7ed1e3b3983.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: 修复《Java：定位文件并整理目录》的现有3:2文章封面。\nInput images: 第1张是画风参考，只参考细柔暖棕线条、暖金光和冷紫阴影；第2张是横向构图和主体大小参考；第3张是唯一编辑目标。\nPrimary request: 用户再次指出第3张女孩取书的整条手臂不合理。重画她取书这一侧从肩膀、上臂、肘部、前臂、手腕到手的完整结构，改为更自然且轮廓清楚的低位取书动作。不要再保持原来的高举弯折姿势：女孩从自己胸口高度的右侧书架抽出一本深红棕色书，取书手低于肩膀，肩膀自然放松，上臂从其正确肩部斜向下延伸到腰侧清晰的肘部，前臂从该肘部朝书架向前略向上伸出，手腕中立、普通五指轻握书脊，袖口自然包住手腕。两段手臂长度与人体比例正常，肘部不分叉，袖子不在胸口凭空长出，不可穿过身体或书本。允许调整这一侧针织袖子、邻近书架书本位置和被替换手臂留下的背景，使完整的新动作成立。\nInvariants: 保留目标图女孩的脸、发型、辫子、紫色针织开衫和白衬衫；另一条手臂仍在腹前抱着已有三本书，它与取书臂从不同的正常肩膀连接，总共恰好两条手臂两只手，两个动作在空间上清楚分开。保留原图图书馆、窗户雪光、吊灯、背景男孩、花瓶、光色、镜头和主要构图。人物应仍像同一张图的同一位女孩，不套用参考人物。重点修正整条胳膊的比例和连接，别只修手指。\nStyle: 原创日系galgame剧情插画，细柔暖棕线条，针织和书封材质细腻，温暖金色高光与冷紫阴影。\nOutput: 1536×1024横向3:2，铺满，无新文字、标志、水印、红圈或界面。",
+      "status": "rejected",
+      "reason": "用户指出取书手与左臂的左右手型不匹配，左臂末端被画成右手。",
+      "sourceSha256": "5fe9ff9b0c3e9cd423128683c17d398d42601018d3547fba21a8a8e6bd870127",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "previousPassWithdrawn": true
+    },
+    {
+      "version": 2,
+      "source": "C:/Users/rain/.codex/generated_images/01a23734-4331-7e71-b7fe-3e0573d084f8/exec-b7170a03-f9e8-409c-84bc-c9de854bb31e.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: 文章封面返修，纠正左右手解剖。\nInput images: 图1是线条光色参考，图2是横幅构图参考，图3是唯一编辑目标。目标图未有红圈，输出也不要红圈。\nPrimary request: 只重画图3画面右上方取书的手及手腕。这个胳膊来自女孩的左肩，是她的左臂，末端必须是解剖正确的左手，当前图把左臂接成了右手形状。不要沿用当前错误的拇指位置。请按真实人体左右手结构重新安排：左前臂从画面左下延伸向右上，左手手背朝向镜头，四根长指从手背远端朝右上方自然弯曲搭住书脊，而左拇指必须从手掌桡侧、即画面右侧的掌根长出，位于画面右边较低的位置，短而有清晰掌指关节；拇指和四指分处书脊两侧。左手的小指位于手背画面左侧，五指长度递变合理。不要在手的左边画出右手拇指，不能把五根长指堆成同一种长度，也不能增加第六指。如果书脊遮挡拇指，可微调这一本书的角度，让左拇指的根部和接触关系清楚，别用遮挡掩盖错误。\nPreserve: 取书左臂低位弯肘的整体姿势保留，左腕中立自然接入紫色袖口；画面下方抱书的是女孩另一条右臂及右手，保持原样。保持女孩的脸、发型、辫子、服装、雪光、图书馆、男孩、花瓶、书本、构图与暖光冷影基本不变。只允许对目标左手、左腕、袖口和接触的红棕色书脊做必要小幅调整。总共两手两臂，无分叉臂、无融合指、无反手。\nOutput: 1536×1024横向3:2，原创日系galgame画风，细柔暖棕线条，无文字、水印、标志或红圈。",
+      "status": "rejected",
+      "reason": "用户指出抓书姿势不符合日常动作，抓握动作不自然。",
+      "sourceSha256": "1959f4c0a6f27ff3675379f677d3f168e667516438935669a3eb9d3334b53e33",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "previousPassWithdrawn": true
+    },
+    {
+      "version": 3,
+      "source": "C:/Users/rain/.codex/generated_images/01a23734-4331-7e71-b7fe-3e0573d084f8/exec-b294f842-cd62-4f11-98cb-b361dbc2704a.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: 《Java：定位文件并整理目录》封面动作重画。\nInput images: 第1张是画风参考，第2张是横向构图参考，第3张为唯一编辑目标。\nPrimary request: 彻底取消图3右上方那只手张开像爪子一样抓书的动作。改成真实日常的“查找书目”：女孩仍用画面下方的一条右臂抱住怀里的三本书；另一条左臂放松抬到胸口高度，左手食指自然伸出，指腹轻点书架中一本书的书脊，用手指找书。她并不拿起、抽出或握住该书，书完整竖立留在书架上。左手拇指与中指、无名指、小指自然松弛地弯向掌心，不需要把五指全部展示。食指长度、指节、手掌和手腕符合解剖，指向的是与它相同高度的书脊，避免反折腕或尖长爪状指。左手必须属于从左肩延伸的左臂，重画整条左臂，肩放松，上臂自然下垂到清楚的肘部，前臂向前上方伸到书脊，衣袖走势能追溯到肩；左手和左腕左右朝向正确。可以改动该侧袖子、手臂和接触的局部书架来得到自然的找书动作。\nPreserve: 原女孩的脸、深棕头发、辫子、紫色针织开衫、白衬衫、抱书右手、三本怀中书、背景男孩、图书馆、花瓶、窗户、吊灯和全图暖光冷影。场景仍为在图书馆按书脊查找一本书的自然瞬间。总共恰好两条手臂、两只手，不多肢体、不分叉、不穿书。\nStyle: 原创日系galgame日常剧情插画，细柔暖棕线条与细腻针织质感，主体比例和横幅构图沿用目标。\nOutput: 1536×1024横向3:2，画面铺满，无文字、标志、水印或红圈。",
+      "status": "rejected",
+      "reason": "用户指出改为指书动作后仍画成右手手背，左右手解剖问题未修正。",
+      "sourceSha256": "de4f375c917293498cf915f71be949f7fec3afe3fde3bfa29049da15bebccfae",
+      "references": [
+        "docs/cover-art/style-reference.png",
+        "docs/cover-art/git-history-sample.png"
+      ],
+      "previousPassWithdrawn": true
+    }
+  ],
+  "visualReview": {
+    "result": "pass",
+    "reviewer": "主代理",
+    "fullSizeReviewed": true,
+    "handCropReviewed": true,
+    "thumbnailWidth": 300,
+    "thumbnailReadability": "pass",
+    "wholeArmChecked": true,
+    "leftRightHandChecked": true,
+    "notes": "整条取书左臂从远侧左肩经上臂、肘部和前臂连到左腕；改为掌侧朝镜头、食指轻指书脊，左拇指球与掌纹可见，另外三指自然收拢。近侧右臂独立抱住三本书，双腕与袖口对应，无新增手臂、分叉或穿书。主代理已检查原尺寸整图、局部和300px缩略图；站点构建与页面验证另行记录。"
+  },
+  "validation": {
+    "check": {
+      "result": "pass",
+      "command": "pnpm check",
+      "files": 265,
+      "errors": 0,
+      "warnings": 0,
+      "hints": 0,
+      "log": "outputs/java-followup-20261202/check.log",
+      "startupNotices": [
+        "既有 src/content/projects 空集合提示",
+        "既有 src/content/dynamic 空集合提示"
+      ]
+    },
+    "typeCheck": {
+      "result": "pass",
+      "command": "pnpm type-check",
+      "log": "outputs/java-followup-20261202/type-check.log"
+    },
+    "build": {
+      "result": "pass",
+      "command": "pnpm build",
+      "exitCode": 0,
+      "pages": 201,
+      "indexedPages": 164,
+      "log": "outputs/java-followup-20261202/build.log"
+    },
+    "content": {
+      "result": "pass",
+      "command": "node outputs/java-migration/audit-content.mjs --strict",
+      "exitCode": 0,
+      "log": "outputs/java-followup-20261202/content.log"
+    },
+    "contentTests": {
+      "result": "pass",
+      "command": "pnpm test:content",
+      "passed": 6,
+      "total": 6,
+      "includes": "Java分类50篇的正序和反序输入均验证完整教学顺序",
+      "reportedBy": "主代理"
+    },
+    "preview": {
+      "result": "pass",
+      "cases": 8,
+      "desktopWidth": 1440,
+      "mobileWidth": 390,
+      "javaCategoryArticlesMatched": 50,
+      "javaCategoryExpectedArticles": 50,
+      "javaCategoryFirst": "java/getting-started",
+      "javaCategoryLast": "java/java-24",
+      "avatarThemes": [
+        "light",
+        "dark"
+      ],
+      "avatarColorPreserved": true,
+      "servedCoverMatchesBuild": true,
+      "runtimeErrors": 0,
+      "httpErrors": 0,
+      "report": "outputs/java-followup-20261202/preview-audit.json",
+      "screenshots": "outputs/java-followup-20261202/screenshots/",
+      "screenshotsVisuallyReviewed": true,
+      "reviewedScreenshots": [
+        "desktop-java-order.png",
+        "desktop-navbar-dark.png",
+        "mobile-final-cover.png"
+      ],
+      "harnessCorrections": [
+        "初次脚本未考虑导航栏自动收起，调整为滚回顶部后操作导航。",
+        "第二次脚本未考虑菜单不会自动关闭，按实际交互显式关闭菜单后继续验证。"
+      ],
+      "intermediateHarnessLogs": [
+        "outputs/java-followup-20261202/preview-first.log",
+        "outputs/java-followup-20261202/preview-menu-state.log"
+      ],
+      "productFixesDuringValidation": false
+    },
+    "lqip": {
+      "result": "pass",
+      "keys": 289,
+      "changedKeys": 1,
+      "key": "src:content/posts/java-library/images/files-and-paths-cover.webp",
+      "before": "ac8c8f9a736f886866",
+      "after": "ae88869f706093675f",
+      "otherEntriesUnchanged": true
+    }
+  },
+  "publication": "提交与Pages部署结果以Git历史和workflow run为准。",
+  "validationCompletedOn": "2026-12-03"
+}

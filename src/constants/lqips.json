@@ -284,8 +284,8 @@
   "src:content/posts/java-basics/images/arrays-cover.webp": "a889819b756ca78681",
   "src:content/posts/java-basics/images/abstract-classes-and-interfaces-cover.webp": "a287888f6967805f66",
   "src:content/posts/maven/images/maven-4-preview-cover.webp": "ab83819c76719a6e67",
-  "src:content/posts/java-library/images/files-and-paths-cover.webp": "ac8c8f9a736f886866",
   "src:content/posts/java-basics/images/date-time-cover.webp": "bf9592a68082a87c7b",
   "src:content/posts/java-basics/images/exception-design-cover.webp": "967172986b66b38679",
-  "src:content/posts/java-features/images/java-9-cover.webp": "a78281986b628e645e"
+  "src:content/posts/java-features/images/java-9-cover.webp": "a78281986b628e645e",
+  "src:content/posts/java-library/images/files-and-paths-cover.webp": "ae88869f706093675f"
 }

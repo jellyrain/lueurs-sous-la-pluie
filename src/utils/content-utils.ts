@@ -2,6 +2,11 @@ import { type CollectionEntry, getCollection } from "astro:content";
 import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import { getCategoryUrl } from "@utils/url-utils";
+import { seriesConfig } from "@/config";
+
+const seriesRanks = new Map(
+	seriesConfig.readingOrder.map((series, index) => [series, index]),
+);
 
 // 同一发布时间的系列文章按章节顺序显示，避免批量迁移后落回文件名顺序。
 async function getRawSortedPosts() {
@@ -23,7 +28,13 @@ async function getRawSortedPosts() {
 		const seriesB = b.data.series.trim();
 		const groupA = seriesA ? `series:${seriesA}` : `post:${a.id}`;
 		const groupB = seriesB ? `series:${seriesB}` : `post:${b.id}`;
+		const readingOrderDifference =
+			seriesA && seriesB
+				? (seriesRanks.get(seriesA) ?? Number.MAX_SAFE_INTEGER) -
+					(seriesRanks.get(seriesB) ?? Number.MAX_SAFE_INTEGER)
+				: 0;
 		return (
+			readingOrderDifference ||
 			groupA.localeCompare(groupB) ||
 			sortBySeriesOrder(a, b) ||
 			a.id.localeCompare(b.id)

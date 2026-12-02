@@ -361,14 +361,14 @@
       "title": "Java：定位文件并整理目录",
       "article": "src/content/posts/java-library/files-and-paths.md",
       "cover": "src/content/posts/java-library/images/files-and-paths-cover.webp",
-      "scene": "少年沿着图书馆目录标识把书送回分层书架",
-      "prompt": "Use case: precise-object-edit. Asset type: 已有文章封面手部定向修复。Input images: 图1是画风参考，仅参考细柔暖棕线条与暖光冷影；图2是横向构图参考，仅参考主体比例；图3是唯一编辑目标，必须保留该目标的原创人物、脸、发型、衣服、场所、光色、背景与日常故事，不能改成图1/图2的咖啡馆或人物。Primary request: 修复《Java：定位文件并整理目录》封面中用户指出的错误手部。重点修复画面下方、抱着三本书的那只手：原图把拇指和几个手指挤成不自然的一块，手掌与书的受力关系不清。重画该手、手腕及相连前臂，把三本书的重量落在前臂和托住下沿的掌面上；拇指和四指方向符合真实人体，拇指在书正面、四指自然沿侧面或底部收拢，不能左右手反装，不能像手套或多根粘连长指。可以微调书的倾斜角和前臂以得到自然的承托姿势。另一只伸向书架取书的手仍保持原动作，并确保腕肘肩连续。 Constraints: 只重画有问题的手、手腕、必要的相连前臂和接触物体局部；手是解剖正确的普通人手，每只最多五指，拇指掌侧正确，指节数与长度合理，不能多手、反手、分叉臂或融合皮肤。尽可能保持原图其余部分不变，保留温柔日系galgame绘画笔触和细腻材质，不增加人物。保持1536×1024横向3:2，原场景全幅，无新文字标题、标志、水印、界面。",
+      "scene": "少女在图书馆一手抱住三本书，另一只左手以掌侧朝镜头的自然姿势用食指沿书脊查找书目",
+      "prompt": "Use case: precise-object-edit.\nInput images: 图1为画风参考，图2为横幅比例参考，图3是唯一编辑目标。\nPrimary request: 图3右侧指着书脊的手被错误画成右手手背，必须纠正成女孩真正的左手。这不是左右文字标签的问题，而是手的解剖镜像必须正确。请把目标手从手腕到指尖重新画一遍，采用明确可辨认的“左手掌侧朝向镜头”的自然指书动作：左前臂从画面左下往右上伸，手腕自然旋后，画面能看见左手掌心、生命线与拇指球，而不是手背的指伸肌腱。左手食指指向右上方书脊，中指、无名指、小指自然弯向掌心；左拇指根部在画面偏左上、靠近食指根的掌侧，以短而自然的弯曲横过收拢的手指，拇指球与掌根清楚相连。掌纹、拇指根部和四指排列共同清楚说明这是一只左手的掌侧。不要保留原图右手手背，不要只在错误右手上加几条纹理。必要时调整手掌、左腕、袖口以及指向的书脊高度来保证手腕扭转自然，手与前臂中立衔接。动作轻松日常，食指指腹轻触书脊，其余指放松，不做张爪抓书动作。\nPreserve: 女孩的这条胳膊来自远侧左肩，是左臂；另一条近侧右臂在腹前抱住三本书，保持抱书臂和右手。女孩脸、发型、辫子、紫色针织外套、白衬衫、三本怀中书、男孩、图书馆、窗雪、吊灯、暖金光与冷紫阴影均保留。图中总共只有两条手臂两只手，不分叉、不多指、不穿书。\nStyle/output: 原创日系galgame插画，柔暖棕线条与精细针织质感，1536×1024横向3:2，全幅无标题、标志、水印、掌心文字或红圈。",
       "references": [
         "docs/cover-art/style-reference.png",
         "docs/cover-art/git-history-sample.png"
       ],
-      "sha256": "1a07659dd0a61a9095ce13d5f4328c20beb78b1e548d605bd1eca85c699d144b",
-      "bytes": 333038,
+      "sha256": "9097f4d8d03736474dbc8fcb0c244c981a8bab737a7dac7c6b29b9ef85dd7eb9",
+      "bytes": 366498,
       "previousVersions": [
         {
           "sha256": "96a76dbce5616d495032ebfd4e47524674a093217145cd734acc616c5993e416",
@@ -376,15 +376,41 @@
           "prompt": "Use case: illustration-story. 文章《Java：定位文件并整理目录》的独立原创日系galgame日常剧情插画。必须围绕以下场景全新构图：少年沿着图书馆目录标识把书送回分层书架。主角是一位黑色长辫、紫灰眼睛的成年女大学生，穿深蓝色开衫和白色衬衫。以单人场景为主；如动作必须互动，配角只在旁自然协助，不复制参考图的人物身份、发饰、服装、茶具或咖啡馆。人物视线落在动作与关键道具上。只借鉴第一参考图的细柔暖棕线条、清透眼睛、轻染脸颊、发丝细碎暖光，现场自然暖光照亮脸手，阴影灰紫或冷蓝，衣物物件有细腻日常质感。只借鉴第二参考图的横向主体大小，3:2横幅1536x1024，脸手与关键道具在中央70%，两侧环境较安静。动作具体且缩小到300px仍清楚；肢体解剖准确，清楚的肩肘腕，每个人只两条手臂，手指自然。铺满画面，无标题、文字、数字、标志、水印、代码或游戏界面。",
           "commit": "c560acaac73cef2e92156be3264febb6a189dce2",
           "supersededReason": "重点修复画面下方、抱着三本书的那只手：原图把拇指和几个手指挤成不自然的一块，手掌与书的受力关系不清。重画该手、手腕及相连前臂，把三本书的重量落在前臂和托住下沿的掌面上；拇指和四指方向符合真实人体，拇指在书正面、四指自然沿侧面或底部收拢，不能左右手反装，不能像手套或多根粘连长指。可以微调书的倾斜角和前臂以得到自然的承托姿势。另一只伸向书架取书的手仍保持原动作，并确保腕肘肩连续。"
+        },
+        {
+          "slug": "java/files-and-paths",
+          "title": "Java：定位文件并整理目录",
+          "article": "src/content/posts/java-library/files-and-paths.md",
+          "cover": "src/content/posts/java-library/images/files-and-paths-cover.webp",
+          "scene": "少年沿着图书馆目录标识把书送回分层书架",
+          "prompt": "Use case: precise-object-edit. Asset type: 已有文章封面手部定向修复。Input images: 图1是画风参考，仅参考细柔暖棕线条与暖光冷影；图2是横向构图参考，仅参考主体比例；图3是唯一编辑目标，必须保留该目标的原创人物、脸、发型、衣服、场所、光色、背景与日常故事，不能改成图1/图2的咖啡馆或人物。Primary request: 修复《Java：定位文件并整理目录》封面中用户指出的错误手部。重点修复画面下方、抱着三本书的那只手：原图把拇指和几个手指挤成不自然的一块，手掌与书的受力关系不清。重画该手、手腕及相连前臂，把三本书的重量落在前臂和托住下沿的掌面上；拇指和四指方向符合真实人体，拇指在书正面、四指自然沿侧面或底部收拢，不能左右手反装，不能像手套或多根粘连长指。可以微调书的倾斜角和前臂以得到自然的承托姿势。另一只伸向书架取书的手仍保持原动作，并确保腕肘肩连续。 Constraints: 只重画有问题的手、手腕、必要的相连前臂和接触物体局部；手是解剖正确的普通人手，每只最多五指，拇指掌侧正确，指节数与长度合理，不能多手、反手、分叉臂或融合皮肤。尽可能保持原图其余部分不变，保留温柔日系galgame绘画笔触和细腻材质，不增加人物。保持1536×1024横向3:2，原场景全幅，无新文字标题、标志、水印、界面。",
+          "references": [
+            "docs/cover-art/style-reference.png",
+            "docs/cover-art/git-history-sample.png"
+          ],
+          "sha256": "1a07659dd0a61a9095ce13d5f4328c20beb78b1e548d605bd1eca85c699d144b",
+          "bytes": 333038,
+          "repairedOn": "2026-12-02",
+          "editSource": {
+            "commit": "c560acaac73cef2e92156be3264febb6a189dce2",
+            "file": "src/content/posts/java-library/images/files-and-paths-cover.webp",
+            "sha256": "96a76dbce5616d495032ebfd4e47524674a093217145cd734acc616c5993e416"
+          },
+          "repairRecord": "docs/java-migration/cover-repair-20261202.json",
+          "status": "superseded",
+          "supersededBy": "docs/java-migration/cover-arm-repair-20261202.json",
+          "supersededReason": "用户再次指出整条取书手臂不自然，撤回这张封面的旧通过结论并重画；其余四张五封面修复记录保持历史事实。"
         }
       ],
       "repairedOn": "2026-12-02",
       "editSource": {
-        "commit": "c560acaac73cef2e92156be3264febb6a189dce2",
         "file": "src/content/posts/java-library/images/files-and-paths-cover.webp",
-        "sha256": "96a76dbce5616d495032ebfd4e47524674a093217145cd734acc616c5993e416"
+        "sha256": "1a07659dd0a61a9095ce13d5f4328c20beb78b1e548d605bd1eca85c699d144b",
+        "archivedFile": "outputs/java-followup-20261202/before.webp"
       },
-      "repairRecord": "docs/java-migration/cover-repair-20261202.json"
+      "repairRecord": "docs/java-migration/cover-arm-repair-20261202.json",
+      "source": "C:/Users/rain/.codex/generated_images/01a23734-4331-7e71-b7fe-3e0573d084f8/exec-8b51ad26-b46b-49b1-a642-455afd27613e.png",
+      "sourceSha256": "8acdb33307eaf0b650df5a873b5dee5f44feed201c224b88ff375763b7cc5639"
     },
     {
       "slug": "java/byte-and-character-streams",

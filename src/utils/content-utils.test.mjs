@@ -4,6 +4,16 @@ import { stripTypeScriptTypes } from "node:module";
 import { test } from "node:test";
 import { SourceTextModule, SyntheticModule } from "node:vm";
 
+const configSource = await readFile(
+	new URL("../config/seriesConfig.ts", import.meta.url),
+	"utf8",
+);
+const configModule = new SourceTextModule(stripTypeScriptTypes(configSource));
+await configModule.link(() =>
+	assert.fail("Series config should only import types"),
+);
+await configModule.evaluate();
+
 const gitDirectory = new URL("../content/posts/git/", import.meta.url);
 const gitPosts = await Promise.all(
 	(await readdir(gitDirectory))
@@ -27,6 +37,70 @@ const expectedGitIds = [...gitPosts]
 	.sort((a, b) => a.data.seriesOrder - b.data.seriesOrder)
 	.map((post) => post.id);
 
+const javaSeries = ["Java 语言基础", "Java 标准库与并发", "Java 版本新特性"];
+const javaPosts = (
+	await Promise.all(
+		["java-basics", "java-library", "java-features"].map(async (directory) => {
+			const root = new URL(`../content/posts/${directory}/`, import.meta.url);
+			return Promise.all(
+				(await readdir(root))
+					.filter((name) => name.endsWith(".md"))
+					.map(async (name) => {
+						const source = await readFile(new URL(name, root), "utf8");
+						const field = (key) =>
+							source.match(new RegExp(`^${key}: (.+)$`, "m"))?.[1];
+						return {
+							id: field("slug"),
+							data: {
+								title: field("title"),
+								published: new Date(field("published")),
+								category: field("category"),
+								series: field("series"),
+								seriesOrder: Number(field("seriesOrder")),
+							},
+						};
+					}),
+			);
+		}),
+	)
+).flat();
+
+test("same-day series keep their teaching sequence across series boundaries", async () => {
+	const fixture = javaSeries.map((series) =>
+		javaPosts.find(
+			(post) => post.data.series === series && post.data.seriesOrder === 1,
+		),
+	);
+	const utils = await loadContentUtils(fixture);
+	assert.deepEqual(
+		(await utils.getSortedPostsList()).map((post) => post.id),
+		["java/getting-started", "java/collections", "java/java-8"],
+	);
+});
+
+test("same-day Java articles start with foundations before libraries and release features", async () => {
+	const expectedIds = javaSeries.flatMap((series) =>
+		javaPosts
+			.filter((post) => post.data.series === series)
+			.sort((a, b) => a.data.seriesOrder - b.data.seriesOrder)
+			.map((post) => post.id),
+	);
+	assert.equal(expectedIds.length, 50);
+	assert.equal(expectedIds[0], "java/getting-started");
+	assert.equal(expectedIds.at(-1), "java/java-24");
+	const utils = await loadContentUtils(javaPosts);
+	const list = await utils.getSortedPostsList();
+	assert.deepEqual(
+		list.map((post) => post.id),
+		expectedIds,
+	);
+	const reversed = await loadContentUtils([...javaPosts].reverse());
+	assert.deepEqual(
+		(await reversed.getSortedPostsList()).map((post) => post.id),
+		expectedIds,
+	);
+});
+
 // Exercise the real content utility; only Astro's build-time collection API and
 // unrelated presentation imports are replaced for the Node test runner.
 async function loadContentUtils(posts) {
@@ -40,6 +114,7 @@ async function loadContentUtils(posts) {
 		},
 	});
 	const dependencies = {
+		"@/config": { seriesConfig: configModule.namespace.seriesConfig },
 		"astro:content": {
 			getCollection: async (_collection, filter) =>
 				structuredClone(posts).filter(filter),
@@ -111,7 +186,8 @@ test("pinned posts and newer publication dates retain priority", async () => {
 	});
 	const fixture = [
 		...gitPosts,
-		ordinary("newer", "2026-12-01"),
+		...javaPosts,
+		ordinary("newer", "2026-12-03"),
 		ordinary("pinned", "2026-01-01", true),
 		ordinary("older", "2025-01-01"),
 	];

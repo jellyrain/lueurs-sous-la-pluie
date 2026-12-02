@@ -36,7 +36,9 @@
       "handCropReviewed": true,
       "thumbnailReadability": "pass",
       "notes": "抱书手的拇指位于近侧封面，其余手指沿书侧自然收拢；腕部顺接袖口和前臂，书与皮肤边界分开。上方取书手及背景人物未增加肢体，人物、书架与光色保留。",
-      "previousReviewSuperseded": true
+      "previousReviewSuperseded": true,
+      "supersededBy": "docs/java-migration/cover-arm-repair-20261202.json",
+      "supersededReason": "用户后续指出整条取书手臂仍不自然，本张旧通过结论撤回；本记录中的其余四张保持历史完成状态。"
     },
     {
       "slug": "java/java-9",
