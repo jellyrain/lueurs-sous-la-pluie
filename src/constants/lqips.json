@@ -210,5 +210,15 @@
   "src:content/posts/linux/images/finding-cover.webp": "977b84946c6792695f",
   "src:content/posts/linux/images/files-cover.webp": "93767f845e589d6d61",
   "src:content/posts/linux/images/configuration-cover.webp": "a07e7f957171a1756d",
-  "src:content/posts/linux/images/archives-cover.webp": "8a6c758e625bac7768"
+  "src:content/posts/linux/images/archives-cover.webp": "8a6c758e625bac7768",
+  "src:content/posts/management/images/value-loop-cover.webp": "9d7574ab858ba27772",
+  "src:content/posts/management/images/risk-register-cover.webp": "8f6a648c6e779c7163",
+  "src:content/posts/management/images/rca-fishbone-cover.webp": "94737a936c6ebe918d",
+  "src:content/posts/management/images/project-lifecycle-cover.webp": "a17c7e9b7574b18a87",
+  "src:content/posts/management/images/project-health-metrics-cover.webp": "987576926f71b1887f",
+  "src:content/posts/management/images/indicator-loops-cover.webp": "94737b997271b88c86",
+  "src:content/posts/management/images/customer-relationship-grid-cover.webp": "957c81a68388bc9593",
+  "src:content/posts/management/images/raci-decisions-cover.webp": "9c7377916c71977372",
+  "src:content/posts/management/images/delivery-tradeoffs-cover.webp": "a18184a27971b38a80",
+  "src:content/posts/management/images/customer-power-map-cover.webp": "8f6d6b937378bd938b"
 }

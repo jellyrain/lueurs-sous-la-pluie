@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="660" viewBox="0 0 1280 660" role="img" aria-labelledby="title desc">
+	<title id="title">Q-07 缺项率差异的候选原因鱼骨图</title>
+	<desc id="desc">人、机、料、法、环五个维度包含八个待核查的候选原因。鱼头为同一批一万条记录中缺项数相差一百二十条。所有分支都需要通过证据验证。</desc>
+	<defs>
+		<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L10 5L0 10Z" fill="#34566c"/></marker>
+		<style>
+			text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203c50} .heading{font-size:26px;font-weight:700} .category{font-size:23px;font-weight:700} .item{font-size:19px} .note{font-size:18px;fill:#587083} .bone{stroke:#668da4;stroke-width:3;fill:none} .card{fill:#f4f8fb;stroke:#bdd0dc;stroke-width:2}
+		</style>
+	</defs>
+	<rect width="1280" height="660" rx="16" fill="#fff"/>
+	<text x="36" y="43" class="heading">先展开可能原因，再用证据逐项核查</text>
+	<path d="M36 340H1080" stroke="#34566c" stroke-width="4" marker-end="url(#arrow)"/>
+	<path d="M140 222L270 340M320 470L470 340M540 222L670 340M720 470L870 340M940 222L1040 340" class="bone"/>
+	<rect x="30" y="85" width="240" height="137" rx="12" class="card"/>
+	<text x="50" y="123" class="category">人</text>
+	<text x="50" y="164" class="item">双方理解的缺项条件不同</text>
+	<text x="50" y="198" class="item">换人后未交接口径版本</text>
+	<rect x="200" y="470" width="260" height="112" rx="12" class="card"/>
+	<text x="220" y="510" class="category">机</text>
+	<text x="220" y="550" class="item">数据关联产生重复记录</text>
+	<rect x="420" y="85" width="260" height="137" rx="12" class="card"/>
+	<text x="440" y="123" class="category">料</text>
+	<text x="440" y="164" class="item">核查快照时点不同</text>
+	<text x="440" y="198" class="item">源数据补录未标记</text>
+	<rect x="590" y="470" width="300" height="137" rx="12" class="card"/>
+	<text x="610" y="508" class="category">法</text>
+	<text x="610" y="549" class="item">只比汇总值，未比记录集合</text>
+	<text x="610" y="583" class="item">核查步骤未要求对齐时点</text>
+	<rect x="820" y="85" width="250" height="137" rx="12" class="card"/>
+	<text x="840" y="123" class="category">环</text>
+	<text x="840" y="166" class="item">系统维护期间</text>
+	<text x="840" y="198" class="item">刷新批次发生变化</text>
+	<rect x="1095" y="276" width="165" height="128" rx="12" fill="#edf5f7" stroke="#34566c" stroke-width="2"/>
+	<text x="1177" y="313" text-anchor="middle" font-size="21" font-weight="700">Q-07 缺项数</text>
+	<text x="1177" y="347" text-anchor="middle" font-size="20">600 与 480</text>
+	<text x="1177" y="381" text-anchor="middle" font-size="20">相差 120 条</text>
+	<text x="36" y="639" class="note">虚构项目示例 · 分支表示候选解释，位置和颜色不表示原因已成立或风险优先级</text>
+</svg>
