@@ -287,5 +287,10 @@
   "src:content/posts/java-basics/images/date-time-cover.webp": "bf9592a68082a87c7b",
   "src:content/posts/java-basics/images/exception-design-cover.webp": "967172986b66b38679",
   "src:content/posts/java-features/images/java-9-cover.webp": "a78281986b628e645e",
-  "src:content/posts/java-library/images/files-and-paths-cover.webp": "ae88869f706093675f"
+  "src:content/posts/java-library/images/files-and-paths-cover.webp": "ae88869f706093675f",
+  "src:content/posts/id-generation/images/uuid-cover.webp": "af9091a07775bb8c84",
+  "src:content/posts/id-generation/images/sortable-cover.webp": "8b737e8a675db48671",
+  "src:content/posts/id-generation/images/snowflake-cover.webp": "946e6e8b7582ab7f77",
+  "src:content/posts/id-generation/images/segments-cover.webp": "a276808b5e5a967170",
+  "src:content/posts/id-generation/images/choosing-cover.webp": "b38f92a47d79b78d84"
 }

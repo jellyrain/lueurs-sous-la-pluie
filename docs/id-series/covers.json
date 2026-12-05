@@ -1,0 +1,72 @@
+{
+  "tool": "built-in image_gen",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "orderInContactSheet": [
+    "reference",
+    "uuid",
+    "snowflake",
+    "segments",
+    "sortable",
+    "choosing"
+  ],
+  "covers": [
+    {
+      "slug": "uuid",
+      "file": "src/content/posts/id-generation/images/uuid-cover.webp",
+      "source": "exec-8fe56cd8-60fa-451f-99d8-0b3750488920.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 339340,
+      "sourceSha256": "af5e73be3e48ea92d685803730f520420554beff0e59c0e501f75269926cb9b0",
+      "sha256": "364aeba2a2ca26a979bab81d81eb8d6cc00e5303323431c48d05099de928e68d",
+      "editPrompt": "Use case: precise-object-edit. 第一张为唯一编辑目标，第二、三张仅作为画风参考。只改画面右下方女孩左手（约 x1030-1240 y600-765）及它紧邻的少量纸面。现在这只手有多余的长手指，必须彻底删除现有这只手的轮廓再重画。换成简单、明确的指向姿势：手腕仍从现有针织袖口伸出，手背向上，只有一根食指伸直，食指指尖轻点明信片上的小城堡；中指、无名指、小指这三根指头自然收拢弯在手掌内，拇指弯曲放在收拢手指侧面，形成一个正常的单手食指指向手势。指根到指尖关系清楚，每只手总共只有五指。不要保留原来五根并排长手指的任何残影，不要张开手掌，不要加手套。重画后以明信片纸面自然补全旧手消失的区域。另一只握明信片的手、所有人物面容表情、服装、纸盒、文具、背景、构图光色全部保持原样。无红圈，无新增文字，保持1536×1024横图。"
+    },
+    {
+      "slug": "snowflake",
+      "file": "src/content/posts/id-generation/images/snowflake-cover.webp",
+      "source": "exec-5e4e7bf1-37d3-4185-af3a-188f1d272bd7.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 359114,
+      "sourceSha256": "bb6b98e4ece2e5ad2302dd9aeb173faf04ed975f44f01ab9aa2cd607f1db5698",
+      "sha256": "300650e97b8b7dc243e31ebe1fee78e705215b92b3e925da6af586c8deee1450",
+      "editPrompt": "只定向修复第一张图左侧女孩的肢体连接问题：删除画面约 x=330至500、y=565至710 处握杯子的那只手，连同杯子一起移除，补全合理的桌面、针织衣料及原本被杯子挡住的背景。左侧女孩保持原有托腮姿势，托腮手臂沿袖子连回唯一肩部；她另一只手在桌下自然不可见，不增加任何新手或新前臂。右侧女孩放纪念牌和按记事本的两只手、两个人物的脸和表情、所有金属牌、钟、背景、构图与画风全部保持。不要出现第三只手、分叉手臂。"
+    },
+    {
+      "slug": "segments",
+      "file": "src/content/posts/id-generation/images/segments-cover.webp",
+      "source": "exec-2a966bf1-84e0-4709-b9cb-ea315906c76f.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 261844,
+      "sourceSha256": "6cd3216bf3cee8bc6d9e9015bfc8c8dc0070c39145f29747b28f2307c78d6d97",
+      "sha256": "f83520ba527ca9f00cea72a82b82649671a8ff7ca6c63fb0b1afc88b5500d54f",
+      "editPrompt": "只修复第一张图画面左上方拿住票券首端的手，约x=285至540、y=285至490。完整重画为结构准确的女孩右手：一个手掌、一个拇指、四根手指，手腕自然接入现有酒红袖口；用拇指和食指轻捏第一张票券的左上角，其余中指、无名指、小指自然屈向掌心，保持清楚的指节和合理遮挡。可让拇指在票后、食指在票前，但不能出现多余的平行手指或分叉。票券从这个捏持点继续垂下，保持六张连续票券与号码及另一只扶信封的手不变。女孩脸、身体姿势、衣料、信封、背景、构图、光色全部保持，改动严格局限于这只握票手与相邻小范围票角。"
+    },
+    {
+      "slug": "sortable",
+      "file": "src/content/posts/id-generation/images/sortable-cover.webp",
+      "source": "exec-b224a485-051d-409e-af2f-fcc35c0224dd.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 335984,
+      "sourceSha256": "5133f13a395a27abb82ebdfb9a2cf78db62c3df99e368e4004e95bb9cee339b8",
+      "sha256": "9b3d9b748c17dab2843f238b7747f336fe9ffed6a7ec253648c5d2f201cdcde7",
+      "editPrompt": null
+    },
+    {
+      "slug": "choosing",
+      "file": "src/content/posts/id-generation/images/choosing-cover.webp",
+      "source": "exec-ded419a5-6266-4f15-ba82-3775f502747f.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 380600,
+      "sourceSha256": "1ca8f87f59f1287c3c5f737a96fcd7ca8936d272230be62ac4d85865d624c770",
+      "sha256": "22893f7be082c96645b8a70f1d9fe906ef1c8609c1803d330dd5eaa121eb8bd0",
+      "editPrompt": null
+    }
+  ]
+}
