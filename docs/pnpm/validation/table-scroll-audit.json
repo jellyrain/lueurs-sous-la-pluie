@@ -1,0 +1,22 @@
+[
+  {
+    "device": "desktop",
+    "table": {
+      "class": "horizontal-scroll-container",
+      "clientWidth": 629,
+      "scrollWidth": 661,
+      "before": 0,
+      "after": 32
+    }
+  },
+  {
+    "device": "mobile",
+    "table": {
+      "class": "horizontal-scroll-container",
+      "clientWidth": 334,
+      "scrollWidth": 578,
+      "before": 0,
+      "after": 244
+    }
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "tool": "image_gen.imagegen",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "contactSheet": "docs/pnpm/validation/cover-contact-sheet.png",
+  "reviews": [
+    {
+      "slug": "pnpm/getting-started",
+      "cover": "src/content/posts/pnpm/images/getting-started-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "pnpm/dependencies-and-scripts",
+      "cover": "src/content/posts/pnpm/images/dependencies-and-scripts-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "pnpm/storage-and-resolution",
+      "cover": "src/content/posts/pnpm/images/storage-and-resolution-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "pnpm/versions-and-lockfile",
+      "cover": "src/content/posts/pnpm/images/versions-and-lockfile-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass",
+      "repair": "cover-repair.json",
+      "scene": "右手平放食谱书页，书扣与两份蛋糕对应固定配方和复现"
+    },
+    {
+      "slug": "pnpm/workspaces",
+      "cover": "src/content/posts/pnpm/images/workspaces-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "pnpm/dependency-fixes",
+      "cover": "src/content/posts/pnpm/images/dependency-fixes-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "pnpm/build-permissions",
+      "cover": "src/content/posts/pnpm/images/build-permissions-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "pnpm/continuous-integration",
+      "cover": "src/content/posts/pnpm/images/continuous-integration-cover.webp",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    }
+  ]
+}

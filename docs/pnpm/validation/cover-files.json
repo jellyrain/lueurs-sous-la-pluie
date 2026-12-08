@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "getting-started",
+    "title": "pnpm：安装工具并启动第一个项目",
+    "file": "src/content/posts/pnpm/images/getting-started-cover.webp",
+    "source": "exec-af28bba5-4205-44fe-8cd3-1ad3f20e15e2.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "dependencies-and-scripts",
+    "title": "pnpm：管理依赖与运行命令",
+    "file": "src/content/posts/pnpm/images/dependencies-and-scripts-cover.webp",
+    "source": "exec-0f733980-a428-48a0-8800-4ffa4b6004d2.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "storage-and-resolution",
+    "title": "pnpm：理解依赖存储与目录结构",
+    "file": "src/content/posts/pnpm/images/storage-and-resolution-cover.webp",
+    "source": "exec-76ad717a-089c-4d5a-ae2f-d126099f3e28.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "versions-and-lockfile",
+    "title": "pnpm：控制依赖版本与锁文件",
+    "file": "src/content/posts/pnpm/images/versions-and-lockfile-cover.webp",
+    "source": "exec-d9f68985-c593-4d0d-a49e-056a0d189463.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "workspaces",
+    "title": "pnpm：用 Workspace 管理多个包",
+    "file": "src/content/posts/pnpm/images/workspaces-cover.webp",
+    "source": "exec-3b6f294e-8872-496c-b43c-ffc2783b2e7d.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "dependency-fixes",
+    "title": "pnpm：统一版本并修补第三方依赖",
+    "file": "src/content/posts/pnpm/images/dependency-fixes-cover.webp",
+    "source": "exec-4ae1c524-5d6c-4d00-8027-808b7aa3b97e.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "build-permissions",
+    "title": "pnpm：管理安装脚本与构建权限",
+    "file": "src/content/posts/pnpm/images/build-permissions-cover.webp",
+    "source": "exec-b8998844-50d7-421e-bb83-558913f89e9b.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "slug": "continuous-integration",
+    "title": "pnpm：在 CI 中安装、检查与构建",
+    "file": "src/content/posts/pnpm/images/continuous-integration-cover.webp",
+    "source": "exec-2f0f6baa-8ad9-44c8-8b19-0cbb8544e3bf.png",
+    "width": 1536,
+    "height": 1024
+  }
+]

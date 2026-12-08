@@ -320,5 +320,13 @@
   "src:content/posts/docker/images/compose-cover.webp": "92737b986d6ea97a6c",
   "src:content/posts/docker/images/compose-configuration-cover.webp": "7a6677815c5d896061",
   "src:content/posts/docker/images/build-optimization-cover.webp": "876a78875e5ba07066",
-  "src:content/posts/docker/images/backup-upgrade-cover.webp": "9f787a916a6da87b7c"
+  "src:content/posts/docker/images/backup-upgrade-cover.webp": "9f787a916a6da87b7c",
+  "src:content/posts/pnpm/images/workspaces-cover.webp": "96767a836670a5807d",
+  "src:content/posts/pnpm/images/versions-and-lockfile-cover.webp": "ab84869d6a5ebf8776",
+  "src:content/posts/pnpm/images/storage-and-resolution-cover.webp": "9c7b8889626293686c",
+  "src:content/posts/pnpm/images/getting-started-cover.webp": "8c747f8e6f6eb5816f",
+  "src:content/posts/pnpm/images/dependency-fixes-cover.webp": "a883889e7168ac7f6e",
+  "src:content/posts/pnpm/images/dependencies-and-scripts-cover.webp": "c4a3a19472719f7b71",
+  "src:content/posts/pnpm/images/continuous-integration-cover.webp": "ae8a969d75789e757a",
+  "src:content/posts/pnpm/images/build-permissions-cover.webp": "7f5e59866c7292675e"
 }

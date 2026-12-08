@@ -1,0 +1,87 @@
+{
+  "articles": [
+    {
+      "slug": "pnpm/getting-started",
+      "order": 1,
+      "title": "pnpm：安装工具并启动第一个项目",
+      "lines": 167,
+      "localLinks": [
+        "/lueurs-sous-la-pluie/pnpm/",
+        "/lueurs-sous-la-pluie/posts/pnpm/build-permissions/"
+      ],
+      "image": "./images/getting-started-cover.webp"
+    },
+    {
+      "slug": "pnpm/dependencies-and-scripts",
+      "order": 2,
+      "title": "pnpm：管理依赖与运行命令",
+      "lines": 120,
+      "localLinks": [
+        "/lueurs-sous-la-pluie/posts/pnpm/versions-and-lockfile/"
+      ],
+      "image": "./images/dependencies-and-scripts-cover.webp"
+    },
+    {
+      "slug": "pnpm/storage-and-resolution",
+      "order": 3,
+      "title": "pnpm：理解依赖存储与目录结构",
+      "lines": 122,
+      "localLinks": [
+        "/lueurs-sous-la-pluie/posts/pnpm/dependency-fixes/"
+      ],
+      "image": "./images/storage-and-resolution-cover.webp"
+    },
+    {
+      "slug": "pnpm/versions-and-lockfile",
+      "order": 4,
+      "title": "pnpm：控制依赖版本与锁文件",
+      "lines": 126,
+      "localLinks": [],
+      "image": "./images/versions-and-lockfile-cover.webp"
+    },
+    {
+      "slug": "pnpm/workspaces",
+      "order": 5,
+      "title": "pnpm：用 Workspace 管理多个包",
+      "lines": 192,
+      "localLinks": [],
+      "image": "./images/workspaces-cover.webp"
+    },
+    {
+      "slug": "pnpm/dependency-fixes",
+      "order": 6,
+      "title": "pnpm：统一版本并修补第三方依赖",
+      "lines": 159,
+      "localLinks": [],
+      "image": "./images/dependency-fixes-cover.webp"
+    },
+    {
+      "slug": "pnpm/build-permissions",
+      "order": 7,
+      "title": "pnpm：管理安装脚本与构建权限",
+      "lines": 134,
+      "localLinks": [],
+      "image": "./images/build-permissions-cover.webp"
+    },
+    {
+      "slug": "pnpm/continuous-integration",
+      "order": 8,
+      "title": "pnpm：在 CI 中安装、检查与构建",
+      "lines": 172,
+      "localLinks": [
+        "/lueurs-sous-la-pluie/posts/pnpm/build-permissions/",
+        "/lueurs-sous-la-pluie/posts/pnpm/workspaces/"
+      ],
+      "image": "./images/continuous-integration-cover.webp"
+    }
+  ],
+  "publishedSiteArticles": 204,
+  "checks": [
+    "eight articles",
+    "series order",
+    "unique 3:2 covers",
+    "balanced code",
+    "base-aware links",
+    "CI YAML structure"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "origin": "http://127.0.0.1:4358",
+  "base": "/lueurs-sous-la-pluie/",
+  "cases": [
+    {
+      "device": "desktop",
+      "slug": "pnpm/getting-started",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/dependencies-and-scripts",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/storage-and-resolution",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/versions-and-lockfile",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/workspaces",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/dependency-fixes",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/build-permissions",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "desktop",
+      "slug": "pnpm/continuous-integration",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/getting-started",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/dependencies-and-scripts",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/storage-and-resolution",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/versions-and-lockfile",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/workspaces",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/dependency-fixes",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/build-permissions",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    },
+    {
+      "device": "mobile",
+      "slug": "pnpm/continuous-integration",
+      "status": 200,
+      "coverLoaded": true,
+      "seriesItems": 8,
+      "localLinks": "pass",
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "screenshots": "docs/pnpm/validation/screenshots"
+}

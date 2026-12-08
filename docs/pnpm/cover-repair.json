@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "slug": "pnpm/versions-and-lockfile",
+  "reason": "用户指出握书扣的手指结构与接触不自然，原图撤回。",
+  "original": "exec-ff862fc3-664d-4d4e-95b3-b01404b182ca.png",
+  "final": "src/content/posts/pnpm/images/versions-and-lockfile-cover.webp",
+  "source": "exec-d9f68985-c593-4d0d-a49e-056a0d189463.png",
+  "prompt": "Use case: precise-object-edit. 修复第一张输入图中画面左下方、女孩伸向书扣的右手。只改变这一只手及必要的手腕衔接：取消捏书扣动作，改为右手掌心朝下自然轻放在食谱左下角的书页上，拇指位于正确一侧，其余四指长短、关节和指甲清楚且合理，自然稍微分开，指尖都落在书页上，不穿过金属扣。手腕连续连接现有前臂，右臂和肩膀位置保持，只有两只手，不加肢体。金色书扣保持在书的下边缘，手与扣分离，让两者轮廓清楚。保留女孩脸、另一只手、身体、头发、食谱、蛋糕、环境、光线、原有日系galgame画风和1536x1024构图。第二三张为风格参考，维持细暖棕线条与冷暖光色。不要任何红圈标记、文字、水印或界面。请在output_hint提供本地成品路径。",
+  "change": "右手改为掌心朝下自然放在书页，五指与手腕连接明确，与书扣分离。",
+  "review": {
+    "fullResolution": true,
+    "twoArmsTraced": true,
+    "handContact": true,
+    "thumbnail": true
+  }
+}
