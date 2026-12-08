@@ -1,0 +1,112 @@
+---
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import type { ModuleGuide } from "@/types/module-guide";
+import { getPostUrlBySlug, url } from "@/utils/url-utils";
+
+interface Props {
+	guide: ModuleGuide;
+}
+
+const { guide } = Astro.props;
+const { definition, groups, posts } = guide;
+const title = `${definition.name}：问题导航与阅读目录`;
+const displayTitle = (postTitle: string) =>
+	postTitle.startsWith(`${definition.name}：`)
+		? postTitle.slice(definition.name.length + 1)
+		: postTitle;
+---
+
+<MainGridLayout title={title} description={`按问题、关键词查阅 ${definition.name} 的 ${posts.length} 篇文章，也可以按系列顺序阅读。`}>
+	<section class="card-base guide-intro p-6 md:p-8 mb-4">
+		<a href={url("/guides/")} class="guide-back text-sm">← 全部模块导航</a>
+		<p class="text-(--primary) text-sm font-bold mt-5 mb-3">{definition.name} · 查阅与学习</p>
+		<h1 class="text-3xl md:text-4xl font-bold text-90 mb-4">{definition.name}：问题导航</h1>
+		<p class="text-75 leading-relaxed max-w-2xl">{definition.introduction}</p>
+		<nav aria-label={`${definition.name} 导航入口`} class="flex flex-wrap gap-3 mt-6">
+			<a class="guide-button" href="#quick-reference">按问题查阅 ↓</a>
+			<a class="guide-button guide-secondary" href="#reading-order">按顺序阅读 · {posts.length} 篇</a>
+		</nav>
+		{definition.note && <p class="text-50 text-sm mt-5">{definition.note}</p>}
+	</section>
+
+	<section aria-labelledby="quick-reference" class="card-base p-5 md:p-8 mb-4">
+		<h2 id="quick-reference" class="text-2xl font-bold text-90 mb-2">按问题查阅</h2>
+		<p class="text-50 text-sm mb-5">先找问题，再看关键词。点击文章名即可阅读完整示例。</p>
+		{groups.length > 1 && (
+			<nav aria-label="按系列定位问题" class="guide-group-links flex flex-wrap gap-2 mb-5">
+				{groups.map((group, index) => <a href={`#topics-${index + 1}`}>{group.name} · {group.entries.length}</a>)}
+			</nav>
+		)}
+		<div class="guide-table-wrap">
+			<table class="guide-table">
+				<caption class="sr-only">{definition.name} 问题、关键词与对应文章</caption>
+				<thead><tr><th scope="col">想查的问题</th><th scope="col">关键词</th><th scope="col">对应文章</th></tr></thead>
+				{groups.map((group, index) => (
+					<tbody>
+						{groups.length > 1 && <tr class="guide-group-row"><th id={`topics-${index + 1}`} colspan={3} scope="rowgroup">{group.name}</th></tr>}
+						{group.entries.map(({ question, keywords, post }) => (
+							<tr data-guide-entry>
+								<td class="guide-question text-90">{question}</td>
+								<td><div class="flex flex-wrap gap-1.5">{keywords.map((keyword) => <span class="guide-keyword">{keyword}</span>)}</div></td>
+								<td><a class="guide-article" href={getPostUrlBySlug(post.id)}>{displayTitle(post.data.title)}<span aria-hidden="true"> ↗</span></a></td>
+							</tr>
+						))}
+					</tbody>
+				))}
+			</table>
+		</div>
+	</section>
+
+	<section aria-labelledby="reading-order" class="card-base p-5 md:p-8 mb-4">
+		<h2 id="reading-order" class="text-2xl font-bold text-90 mb-2">按顺序阅读</h2>
+		<p class="text-50 text-sm mb-5">从每个系列的第一篇开始，也可以直接进入需要的主题。</p>
+		{groups.map((group) => (
+			<div class="guide-reading-group">
+				{groups.length > 1 && <h3 class="text-lg font-bold text-(--primary) mb-2">{group.name}</h3>}
+				<ol class="guide-reading-list">{group.entries.map(({ post }, index) => (
+					<li><a href={getPostUrlBySlug(post.id)} class="guide-reading-link">
+						<span class="guide-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+						<span><span class="block font-bold text-90 mb-1">{displayTitle(post.data.title)}</span><span class="block text-sm text-50 leading-relaxed">{post.data.description}</span></span>
+					</a></li>
+				))}</ol>
+			</div>
+		))}
+	</section>
+</MainGridLayout>
+
+<style>
+	h2, .guide-group-row th { scroll-margin-top: 6rem; }
+	.guide-intro { border-top: 3px solid var(--primary); }
+	.guide-back { color: var(--primary); text-underline-offset: .25em; }
+	.guide-back:hover { text-decoration: underline; }
+	.guide-button { display: inline-flex; align-items: center; padding: .65rem 1rem; border-radius: .75rem; background: var(--btn-regular-bg); color: var(--btn-content); font-weight: 700; font-size: .875rem; transition: background .2s; }
+	.guide-button:hover { background: var(--btn-regular-bg-hover); }
+	.guide-secondary { background: var(--btn-plain-bg-hover); color: var(--primary); }
+	.guide-button:focus-visible, .guide-back:focus-visible, .guide-article:focus-visible, .guide-reading-link:focus-visible, .guide-group-links a:focus-visible { outline: 2px solid var(--primary); outline-offset: 4px; }
+	.guide-group-links a { color: var(--primary); background: var(--btn-plain-bg-hover); border-radius: .5rem; padding: .45rem .65rem; font-size: .8rem; }
+	.guide-group-links a:hover { background: var(--btn-regular-bg-hover); }
+	.guide-table-wrap { overflow-x: auto; }
+	.guide-table { width: 100%; border-collapse: collapse; font-size: .875rem; line-height: 1.7; }
+	.guide-table th { text-align: left; color: var(--primary); padding: .75rem .8rem; background: var(--btn-plain-bg-hover); }
+	.guide-table td { vertical-align: top; padding: 1rem .8rem; border-bottom: 1px solid var(--line-divider); }
+	.guide-table tbody:last-child tr:last-child td { border-bottom: 0; }
+	.guide-group-row th { padding-top: 1.25rem; border-top: 1px solid var(--line-divider); font-size: .95rem; }
+	.guide-question { width: 36%; font-weight: 600; }
+	.guide-table td:nth-child(2) { width: 32%; }
+	.guide-keyword { display: inline-block; padding: .1rem .4rem; border-radius: .3rem; background: var(--btn-plain-bg-hover); color: var(--primary); font-size: .75rem; overflow-wrap: anywhere; }
+	.guide-article { color: var(--primary); text-underline-offset: .25em; }
+	.guide-article:hover { text-decoration: underline; }
+	.guide-reading-group + .guide-reading-group { margin-top: 2rem; }
+	.guide-reading-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.5rem; }
+	.guide-reading-link { display: flex; gap: 1rem; height: 100%; padding: 1rem .5rem; border-bottom: 1px dashed var(--line-divider); border-radius: .5rem; }
+	.guide-reading-link:hover { background: var(--btn-plain-bg-hover); }
+	.guide-number { flex-shrink: 0; color: var(--primary); font-size: 1.25rem; font-weight: 700; }
+	@media (max-width: 640px) {
+		.guide-reading-list { grid-template-columns: 1fr; }
+		.guide-table { min-width: 0; font-size: .8rem; }
+		.guide-table th, .guide-table td { padding: .75rem .35rem; }
+		.guide-question { width: 43%; }
+		.guide-table td:nth-child(2) { width: 27%; }
+		.guide-keyword { font-size: .65rem; padding: .1rem .25rem; }
+	}
+</style>

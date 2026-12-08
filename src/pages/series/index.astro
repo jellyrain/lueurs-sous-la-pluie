@@ -1,10 +1,14 @@
 ---
 import { Icon } from "astro-icon/components";
+import {
+	getModuleGuideForCategory,
+	getModuleGuidePath,
+} from "@/data/module-guides";
 import I18nKey from "@/i18n/i18nKey";
 import { i18n } from "@/i18n/translation";
 import MainGridLayout from "@/layouts/MainGridLayout.astro";
 import { getSeriesList } from "@/utils/content-utils";
-import { getPostUrlBySlug } from "@/utils/url-utils";
+import { getPostUrlBySlug, url } from "@/utils/url-utils";
 
 const seriesList = await getSeriesList();
 const totalPosts = seriesList.reduce((sum, series) => sum + series.count, 0);
@@ -19,6 +23,7 @@ const totalPosts = seriesList.reduce((sum, series) => sum + series.count, 0);
         <p class="text-30 text-sm">
             {i18n(I18nKey.allSeries)} · {totalPosts} {i18n(I18nKey.postsCount)}
         </p>
+        <a href={url("/guides/")} class="inline-block mt-3 text-sm font-bold text-(--primary) hover:underline">按问题查阅所有模块 ↗</a>
     </div>
 
     <!-- 系列列表：手风琴卡片（默认收起） -->
@@ -50,6 +55,15 @@ const totalPosts = seriesList.reduce((sum, series) => sum + series.count, 0);
                                     class="acc-arrow shrink-0 text-[1.25rem] text-30 group-hover:text-(--primary) transition-transform duration-300"
                                 />
                             </button>
+
+                            {(() => {
+                                const guide = getModuleGuideForCategory(series.posts[0]?.data.category);
+                                return guide && (
+                                    <a href={url(getModuleGuidePath(guide))} class="block mx-5 md:mx-6 mb-4 text-sm font-bold text-(--primary) hover:underline">
+                                        按问题查阅 · {guide.name} 导航 ↗
+                                    </a>
+                                );
+                            })()}
 
                             <div class="series-acc-content overflow-hidden max-h-0 transition-[max-height,opacity] duration-300 ease-in-out">
                                 <ol class="flex flex-col px-5 md:px-6 pb-4">

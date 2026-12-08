@@ -1,0 +1,127 @@
+{
+  "ok": true,
+  "modules": 17,
+  "articles": 180,
+  "hubCards": 17,
+  "moduleReports": [
+    {
+      "slug": "git",
+      "articles": 13,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "markdown",
+      "articles": 1,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "regex",
+      "articles": 3,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "xpath",
+      "articles": 3,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "linux",
+      "articles": 17,
+      "series": 3,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "shell",
+      "articles": 13,
+      "series": 2,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "java",
+      "articles": 50,
+      "series": 3,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "maven",
+      "articles": 6,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "nginx",
+      "articles": 12,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "hadoop",
+      "articles": 4,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "hdfs",
+      "articles": 10,
+      "series": 2,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "mapreduce",
+      "articles": 9,
+      "series": 2,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "yarn",
+      "articles": 5,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "hive",
+      "articles": 17,
+      "series": 4,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "zookeeper",
+      "articles": 2,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "system-design",
+      "articles": 5,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    },
+    {
+      "slug": "management",
+      "articles": 10,
+      "series": 1,
+      "questionLinksAndReadingOrderMatch": true,
+      "allArticlesReturnToGuide": true
+    }
+  ]
+}

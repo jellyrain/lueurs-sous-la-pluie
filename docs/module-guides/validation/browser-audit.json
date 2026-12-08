@@ -1,0 +1,346 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "device": "desktop",
+      "module": "git",
+      "questionCount": 13,
+      "readingCount": 13,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "markdown",
+      "questionCount": 1,
+      "readingCount": 1,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "regex",
+      "questionCount": 3,
+      "readingCount": 3,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "xpath",
+      "questionCount": 3,
+      "readingCount": 3,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "linux",
+      "questionCount": 17,
+      "readingCount": 17,
+      "seriesGroups": 3,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "shell",
+      "questionCount": 13,
+      "readingCount": 13,
+      "seriesGroups": 2,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "java",
+      "questionCount": 50,
+      "readingCount": 50,
+      "seriesGroups": 3,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "maven",
+      "questionCount": 6,
+      "readingCount": 6,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "nginx",
+      "questionCount": 12,
+      "readingCount": 12,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "hadoop",
+      "questionCount": 4,
+      "readingCount": 4,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "hdfs",
+      "questionCount": 10,
+      "readingCount": 10,
+      "seriesGroups": 2,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "mapreduce",
+      "questionCount": 9,
+      "readingCount": 9,
+      "seriesGroups": 2,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "yarn",
+      "questionCount": 5,
+      "readingCount": 5,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "hive",
+      "questionCount": 17,
+      "readingCount": 17,
+      "seriesGroups": 4,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "zookeeper",
+      "questionCount": 2,
+      "readingCount": 2,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "system-design",
+      "questionCount": 5,
+      "readingCount": 5,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "desktop",
+      "module": "management",
+      "questionCount": 10,
+      "readingCount": 10,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "git",
+      "questionCount": 13,
+      "readingCount": 13,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "markdown",
+      "questionCount": 1,
+      "readingCount": 1,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "regex",
+      "questionCount": 3,
+      "readingCount": 3,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "xpath",
+      "questionCount": 3,
+      "readingCount": 3,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "linux",
+      "questionCount": 17,
+      "readingCount": 17,
+      "seriesGroups": 3,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "shell",
+      "questionCount": 13,
+      "readingCount": 13,
+      "seriesGroups": 2,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "java",
+      "questionCount": 50,
+      "readingCount": 50,
+      "seriesGroups": 3,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "maven",
+      "questionCount": 6,
+      "readingCount": 6,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "nginx",
+      "questionCount": 12,
+      "readingCount": 12,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "hadoop",
+      "questionCount": 4,
+      "readingCount": 4,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "hdfs",
+      "questionCount": 10,
+      "readingCount": 10,
+      "seriesGroups": 2,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "mapreduce",
+      "questionCount": 9,
+      "readingCount": 9,
+      "seriesGroups": 2,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "yarn",
+      "questionCount": 5,
+      "readingCount": 5,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "hive",
+      "questionCount": 17,
+      "readingCount": 17,
+      "seriesGroups": 4,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "zookeeper",
+      "questionCount": 2,
+      "readingCount": 2,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "system-design",
+      "questionCount": 5,
+      "readingCount": 5,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    },
+    {
+      "device": "mobile",
+      "module": "management",
+      "questionCount": 10,
+      "readingCount": 10,
+      "seriesGroups": 1,
+      "articleRoundTrip": true,
+      "hubRoundTrip": true,
+      "noPageOverflow": true
+    }
+  ],
+  "errors": []
+}

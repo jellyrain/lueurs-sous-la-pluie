@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "name": "load-balancing-backend",
+      "ok": true
+    },
+    {
+      "name": "rate-limit-backend",
+      "ok": true
+    },
+    {
+      "name": "websocket-handshake",
+      "ok": true
+    },
+    {
+      "name": "sse",
+      "ok": true
+    },
+    {
+      "name": "slow-backend",
+      "ok": true
+    }
+  ]
+}

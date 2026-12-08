@@ -1,9 +1,13 @@
 ---
 import { Icon } from "astro-icon/components";
+import {
+	getModuleGuideForCategory,
+	getModuleGuidePath,
+} from "@/data/module-guides";
 import I18nKey from "@/i18n/i18nKey";
 import { i18n } from "@/i18n/translation";
 import type { PostForList } from "@/utils/content-utils";
-import { getPostUrlBySlug } from "@/utils/url-utils";
+import { getPostUrlBySlug, url } from "@/utils/url-utils";
 
 interface Props {
 	seriesName: string;
@@ -12,6 +16,7 @@ interface Props {
 }
 
 const { seriesName, posts, currentPostId } = Astro.props;
+const guide = getModuleGuideForCategory(posts[0]?.data.category);
 ---
 
 {
@@ -35,6 +40,12 @@ const { seriesName, posts, currentPostId } = Astro.props;
           class="details-arrow shrink-0 text-[1.25rem] text-(--primary) transition-transform duration-300"
         />
       </button>
+
+      {guide && (
+        <a href={url(getModuleGuidePath(guide))} class="block px-3 py-2 text-sm font-bold text-(--primary) hover:underline">
+          按问题查阅 · {guide.name} 导航 ↗
+        </a>
+      )}
 
       <div class="series-nav-content overflow-hidden max-h-0 transition-[max-height,opacity] duration-300 ease-in-out">
         <ol class="flex flex-col mt-1">

@@ -33,6 +33,8 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 
 			// 系列
 			LinkPresets.Series,
+
+			LinkPresets.Guides,
 		],
 	});
 
@@ -163,6 +165,11 @@ export const LinkPresets: Record<string, NavBarLink> = {
 		name: "系列",
 		url: "/series/",
 		icon: "material-symbols:layers",
+	},
+	Guides: {
+		name: "问题导航",
+		url: "/guides/",
+		icon: "material-symbols:format-list-bulleted",
 	},
 	Friends: {
 		name: "友链",

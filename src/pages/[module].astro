@@ -1,0 +1,24 @@
+---
+import { getCollection } from "astro:content";
+import type { GetStaticPaths } from "astro";
+import ModuleGuidePage from "@/components/pages/ModuleGuidePage.astro";
+import { moduleGuides } from "@/data/module-guides";
+import type { ModuleGuide } from "@/types/module-guide";
+import { buildModuleGuide } from "@/utils/module-guide-utils";
+
+export const getStaticPaths = (async () => {
+	const posts = await getCollection("posts", ({ data }) => !data.draft);
+	return moduleGuides.map((definition) => ({
+		params: { module: definition.slug },
+		props: { guide: buildModuleGuide(definition, posts) },
+	}));
+}) satisfies GetStaticPaths;
+
+interface Props {
+	guide: ModuleGuide;
+}
+
+const { guide } = Astro.props;
+---
+
+<ModuleGuidePage guide={guide} />

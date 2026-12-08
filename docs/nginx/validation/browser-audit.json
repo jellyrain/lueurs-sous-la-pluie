@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "device": "desktop",
+      "guideRows": 12,
+      "readingOrder": 12,
+      "articleRoutes": 12,
+      "seriesNavigation": 12,
+      "guideRoundTrip": true,
+      "seriesEntry": true,
+      "noExperimentDownload": true,
+      "noPageOverflow": true,
+      "repairedCoverMatchesBuild": true,
+      "repairedCover": "http://127.0.0.1:4348/lueurs-sous-la-pluie/_astro/getting-started-cover.CN4gWRKJ_Z1jpmcR.webp"
+    },
+    {
+      "device": "mobile",
+      "guideRows": 12,
+      "readingOrder": 12,
+      "articleRoutes": 12,
+      "seriesNavigation": 12,
+      "guideRoundTrip": true,
+      "seriesEntry": true,
+      "noExperimentDownload": true,
+      "noPageOverflow": true,
+      "repairedCoverMatchesBuild": true,
+      "repairedCover": "http://127.0.0.1:4348/lueurs-sous-la-pluie/_astro/getting-started-cover.CN4gWRKJ_Z1jpmcR.webp"
+    }
+  ],
+  "errors": []
+}

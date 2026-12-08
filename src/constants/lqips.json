@@ -292,5 +292,17 @@
   "src:content/posts/id-generation/images/sortable-cover.webp": "8b737e8a675db48671",
   "src:content/posts/id-generation/images/snowflake-cover.webp": "946e6e8b7582ab7f77",
   "src:content/posts/id-generation/images/segments-cover.webp": "a276808b5e5a967170",
-  "src:content/posts/id-generation/images/choosing-cover.webp": "b38f92a47d79b78d84"
+  "src:content/posts/id-generation/images/choosing-cover.webp": "b38f92a47d79b78d84",
+  "src:content/posts/nginx/images/troubleshooting-cover.webp": "7e5f59856f7f98756d",
+  "src:content/posts/nginx/images/static-sites-cover.webp": "9c7b779b868ea88076",
+  "src:content/posts/nginx/images/rewrites-cover.webp": "96747aa88482947374",
+  "src:content/posts/nginx/images/reverse-proxy-cover.webp": "a17876a37a6cb38171",
+  "src:content/posts/nginx/images/request-routing-cover.webp": "b98f9088646aa07372",
+  "src:content/posts/nginx/images/realtime-cover.webp": "ad867dc0acadc4a09c",
+  "src:content/posts/nginx/images/proxy-cache-cover.webp": "b08080976767b98680",
+  "src:content/posts/nginx/images/load-balancing-cover.webp": "bb9aa09e7876b38581",
+  "src:content/posts/nginx/images/https-cover.webp": "886d748a686b9e7166",
+  "src:content/posts/nginx/images/compression-cache-cover.webp": "ab88948c6867b48781",
+  "src:content/posts/nginx/images/access-control-cover.webp": "88717e8d6a689f746e",
+  "src:content/posts/nginx/images/getting-started-cover.webp": "a7858692655bb67d67"
 }

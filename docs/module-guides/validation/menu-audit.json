@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "device": "desktop",
+      "menuEntryVisible": true,
+      "opensHub": true
+    },
+    {
+      "device": "mobile",
+      "menuEntryVisible": true,
+      "opensHub": true
+    }
+  ]
+}

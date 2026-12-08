@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "posts": [
+    "nginx/access-control",
+    "nginx/compression-cache",
+    "nginx/getting-started",
+    "nginx/https",
+    "nginx/load-balancing",
+    "nginx/proxy-cache",
+    "nginx/realtime",
+    "nginx/request-routing",
+    "nginx/reverse-proxy",
+    "nginx/rewrites",
+    "nginx/static-sites",
+    "nginx/troubleshooting"
+  ],
+  "cases": [
+    {
+      "device": "desktop",
+      "licenseCardCount": 0,
+      "bodyVisible": true
+    },
+    {
+      "device": "mobile",
+      "licenseCardCount": 0,
+      "bodyVisible": true
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "mode": "built-in image_gen",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "records": [
+    {
+      "slug": "getting-started",
+      "image": "src/content/posts/nginx/images/getting-started-cover.webp",
+      "selected": "C:/Users/rain/.codex/generated_images/01a25051-bfba-7170-92a1-ac7b691058a2/exec-308c5f11-ba5c-4a54-b0c8-6659ae6b25d7.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "da2fbe19b572c271cdf95c6c3c25b79cac598ec2950c3518d7474a2f2bd05f87",
+      "originalRetired": true,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      },
+      "reviewStatus": "passed after full-image, arms and hands crop, and 300px reference comparison",
+      "repairRecord": "docs/nginx/getting-started-cover-repair.json"
+    },
+    {
+      "slug": "request-routing",
+      "image": "src/content/posts/nginx/images/request-routing-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-778d71dd-ca64-43d9-8e07-cc9f23b9f424.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "1a47d42305ba7b9fda4e1847522867c48ca30a04b5675ce999f1cad9e1f54d22",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "static-sites",
+      "image": "src/content/posts/nginx/images/static-sites-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-60e45fe1-e9eb-4cab-bd15-da8836fb9b20.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "96ec615588a0d496ef8a3692311261405e5f607d543b1ea5e4c5cd5adf5fdfbf",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "rewrites",
+      "image": "src/content/posts/nginx/images/rewrites-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-71fdefc4-8743-4fb9-80e8-6f6543f33101.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "cf49e090477280fc48a9ec0ce7912a684e4caa7a557e98b0c5459ae0975aa110",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "reverse-proxy",
+      "image": "src/content/posts/nginx/images/reverse-proxy-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-fe099244-a27d-48b1-ac26-06e15e886b53.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "554b9091f6708331664bd01fa9bf00e8f46b10d52ec1d6133dbd7fa673f7ac7f",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "load-balancing",
+      "image": "src/content/posts/nginx/images/load-balancing-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-a0ec5228-3b64-42c8-92cb-eb9a482ce8f2.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "c27c151ba2b3b850c0ba32058d311e934859ed8023f713bb9c7b12abeb182b61",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "https",
+      "image": "src/content/posts/nginx/images/https-cover.webp",
+      "selected": "C:/Users/rain/.codex/generated_images/01a25051-bfba-7170-92a1-ac7b691058a2/exec-bb3ac9d9-b18e-43a8-976e-70548424bc1a.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d2b76e0a0edf17be19b188f91c7ca0951e551a53e436794d799cb0f5a92de0a2",
+      "originalRetired": true,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "realtime",
+      "image": "src/content/posts/nginx/images/realtime-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-c1d3d050-f1a7-4318-9633-c45162ce655e.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "2d886ddba62fa20e7961e506af3fcc24bcd6622a6bab755f779fae10f2216fc6",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "compression-cache",
+      "image": "src/content/posts/nginx/images/compression-cache-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-7685f141-0ba0-4d7f-bf40-fa88ce5f97c6.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "70bbe246f67275bf64a63c15f02c2dcb5ac27a83a27d3c35b987af16cdd1b4f4",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "proxy-cache",
+      "image": "src/content/posts/nginx/images/proxy-cache-cover.webp",
+      "selected": "C:/Users/rain/.codex/generated_images/01a25051-bfba-7170-92a1-ac7b691058a2/exec-56a3b9bc-e084-41d8-a721-ad92c5b816c3.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "aa52552a628446c2d12cd08d6f703991fdd0894fb0c9d7c1d546fa826cd129ff",
+      "originalRetired": true,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "access-control",
+      "image": "src/content/posts/nginx/images/access-control-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-7c0db9c6-e0ea-4275-a1af-49ffb24a5337.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d8f9e4df47864fa61f3f105660a4b88f04a6f02e824a07d0d39fc2c1194a94c2",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    },
+    {
+      "slug": "troubleshooting",
+      "image": "src/content/posts/nginx/images/troubleshooting-cover.webp",
+      "selected": "C:\\Users\\rain\\.codex\\generated_images\\01a25051-bfba-7170-92a1-ac7b691058a2\\exec-3d18c36d-9d8b-42a7-9eab-dd3ddd64f29c.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "11541d62e9003dcba41883fbc353a6c6bbba5a1fd94899b651631556829c9b1f",
+      "originalRetired": false,
+      "reviewed": {
+        "fullSize": true,
+        "armsConnectedToShoulders": true,
+        "visibleFingersAndGrip": true,
+        "thumbnail": true
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "slug": "https",
+      "change": "Redrew both arms and hands: one holds the glass knob, the other rests flat on the table; removed old fingers on glass."
+    },
+    {
+      "slug": "proxy-cache",
+      "change": "Removed the malformed hand touching the rabbit ear; redrew the hand flat on the table, with the other hand supporting the mold."
+    },
+    {
+      "slug": "getting-started",
+      "change": "Redrew two independently connected arms; both hands rest naturally on the table. Original and first repair retired after user feedback.",
+      "record": "docs/nginx/getting-started-cover-repair.json"
+    }
+  ]
+}

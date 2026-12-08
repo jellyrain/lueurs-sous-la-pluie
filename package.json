@@ -23,7 +23,7 @@
     "lqips": "npx tsx scripts/generate-lqips.ts",
     "github-cards": "npx tsx scripts/generate-github-card-data.ts",
     "test:code-groups": "playwright test",
-    "test:content": "node --experimental-vm-modules --test src/utils/content-utils.test.mjs"
+    "test:content": "node --experimental-vm-modules --test src/utils/content-utils.test.mjs src/utils/module-guide-utils.test.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

@@ -1,0 +1,108 @@
+{
+  "nginx": "1.30.8 Windows official build",
+  "scope": "Configuration syntax and local HTTP behavior; Linux service management, public ACME, OS permissions and production load are not integration-tested.",
+  "cases": [
+    {
+      "name": "01 static response and reload",
+      "ok": true
+    },
+    {
+      "name": "02 virtual hosts",
+      "ok": true
+    },
+    {
+      "name": "02 location precedence",
+      "ok": true
+    },
+    {
+      "name": "02 root and alias",
+      "ok": true
+    },
+    {
+      "name": "03 real pages and custom 404",
+      "ok": true
+    },
+    {
+      "name": "03 SPA fallback without false assets",
+      "ok": true
+    },
+    {
+      "name": "04 redirects, query parameters and internal rewrite",
+      "ok": true
+    },
+    {
+      "name": "04 map redirects",
+      "ok": true
+    },
+    {
+      "name": "05 three proxy_pass paths and client headers",
+      "ok": true
+    },
+    {
+      "name": "06 both backends and failover",
+      "ok": true,
+      "detail": [
+        9001,
+        9002,
+        9001,
+        9002,
+        9001,
+        9002,
+        9001,
+        9002
+      ]
+    },
+    {
+      "name": "07 trusted local TLS and hostname verification",
+      "ok": true
+    },
+    {
+      "name": "08 WebSocket handshake and incremental SSE",
+      "ok": true,
+      "detail": [
+        {
+          "at": 1009,
+          "body": "data: 1\n\n"
+        },
+        {
+          "at": 2011,
+          "body": "data: 2\n\n"
+        },
+        {
+          "at": 3012,
+          "body": "data: 3\n\n"
+        }
+      ]
+    },
+    {
+      "name": "09 gzip, Vary, immutable assets, HTML validation and 304",
+      "ok": true
+    },
+    {
+      "name": "10 cache MISS/HIT and private request BYPASS",
+      "ok": true
+    },
+    {
+      "name": "11 IP allow/deny and Basic authentication",
+      "ok": true
+    },
+    {
+      "name": "11 request limiting",
+      "ok": true,
+      "detail": [
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
+        429,
+        429
+      ]
+    },
+    {
+      "name": "12 reproducible 502/504 and valid JSON logs",
+      "ok": true
+    }
+  ]
+}

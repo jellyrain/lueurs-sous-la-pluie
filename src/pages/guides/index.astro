@@ -1,0 +1,41 @@
+---
+import { getCollection } from "astro:content";
+import { getModuleGuidePath, moduleGuides } from "@/data/module-guides";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import { buildModuleGuide } from "@/utils/module-guide-utils";
+import { url } from "@/utils/url-utils";
+
+const posts = await getCollection("posts", ({ data }) => !data.draft);
+const guides = moduleGuides.map((definition) =>
+	buildModuleGuide(definition, posts),
+);
+const totalPosts = guides.reduce((sum, guide) => sum + guide.posts.length, 0);
+---
+
+<MainGridLayout title="问题导航：按模块查阅文章" description="选择模块，按问题和关键词查阅文章，或从各系列的第一篇开始阅读。">
+	<section class="card-base p-6 md:p-8 mb-4 guides-intro">
+		<p class="text-(--primary) text-sm font-bold mb-3">问题导航</p>
+		<h1 class="text-3xl md:text-4xl font-bold text-90 mb-4">先选模块，再找问题。</h1>
+		<p class="text-75 leading-relaxed">{guides.length} 个模块，{totalPosts} 篇文章。每个模块都有问题索引、关键词和按系列排列的阅读目录。</p>
+	</section>
+	<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+		{guides.map(({ definition, posts: modulePosts, groups }) => (
+			<a href={url(getModuleGuidePath(definition))} class="module-guide-card card-base p-6" aria-label={`${definition.name} 问题导航`}>
+				<div class="flex items-center justify-between gap-3 mb-3">
+					<h2 class="text-xl font-bold text-90">{definition.name}</h2>
+					<span class="text-sm text-(--primary) shrink-0">{modulePosts.length} 篇 ↗</span>
+				</div>
+				<p class="text-sm text-50 leading-relaxed mb-4">{definition.introduction}</p>
+				<div class="flex flex-wrap gap-2">{groups.map((group) => <span class="guide-series-tag">{group.name}</span>)}</div>
+			</a>
+		))}
+	</div>
+</MainGridLayout>
+
+<style>
+	.guides-intro { border-top: 3px solid var(--primary); }
+	.module-guide-card { display: block; transition: box-shadow .2s; }
+	.module-guide-card:hover { box-shadow: inset 0 0 0 1px var(--primary); }
+	.module-guide-card:focus-visible { outline: 2px solid var(--primary); outline-offset: 4px; }
+	.guide-series-tag { color: var(--primary); background: var(--btn-plain-bg-hover); font-size: .75rem; padding: .2rem .5rem; border-radius: .4rem; }
+</style>
