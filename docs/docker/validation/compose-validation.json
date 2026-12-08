@@ -1,0 +1,71 @@
+{
+  "version": "2.39.4",
+  "engineRequired": false,
+  "configChecks": [
+    {
+      "article": "compose-configuration.md",
+      "block": 0,
+      "services": [
+        "db",
+        "query"
+      ],
+      "passed": true
+    },
+    {
+      "article": "compose-configuration.md",
+      "mergedDebug": true,
+      "passed": true
+    },
+    {
+      "article": "compose-configuration.md",
+      "block": 1,
+      "services": [
+        "db"
+      ],
+      "passed": true
+    },
+    {
+      "article": "compose.md",
+      "block": 0,
+      "services": [
+        "cache",
+        "client",
+        "web"
+      ],
+      "passed": true
+    },
+    {
+      "article": "java-web.md",
+      "block": 0,
+      "services": [
+        "app",
+        "db"
+      ],
+      "passed": true
+    },
+    {
+      "article": "resources.md",
+      "block": 0,
+      "services": [
+        "app"
+      ],
+      "passed": true
+    },
+    {
+      "article": "resources.md",
+      "block": 1,
+      "services": [
+        "app"
+      ],
+      "passed": true
+    },
+    {
+      "article": "security.md",
+      "block": 0,
+      "services": [
+        "web"
+      ],
+      "passed": true
+    }
+  ]
+}

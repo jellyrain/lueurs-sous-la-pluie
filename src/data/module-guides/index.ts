@@ -9,6 +9,7 @@ import {
 	zooKeeperGuide,
 } from "./data-platforms";
 import { gitGuide, javaGuide, mavenGuide } from "./development";
+import { dockerGuide } from "./docker";
 import { linuxGuide, shellGuide, systemDesignGuide } from "./systems";
 import {
 	managementGuide,
@@ -26,6 +27,7 @@ export const moduleGuides: readonly ModuleGuideDefinition[] = [
 	shellGuide,
 	javaGuide,
 	mavenGuide,
+	dockerGuide,
 	{
 		slug: "nginx",
 		name: "Nginx",

@@ -1,0 +1,38 @@
+{
+  "compiledWith": "OpenJDK 24.0.2 --release 21",
+  "nativeHttp": [
+    {
+      "url": "/",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "url": "/health",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "url": "/missing",
+      "method": "GET",
+      "status": 404
+    },
+    {
+      "url": "/health",
+      "method": "POST",
+      "status": 405
+    },
+    {
+      "url": "/ready",
+      "method": "GET",
+      "status": 503
+    },
+    {
+      "url": "/notes",
+      "method": "GET",
+      "status": 503
+    }
+  ],
+  "databaseIntegration": false,
+  "containerRuntime": false,
+  "log": "notes-web listening on 18345\r\nrequest failed: NoSuchFileException\r\nrequest failed: NoSuchFileException\r\n"
+}

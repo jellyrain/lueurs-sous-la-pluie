@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-08",
+  "results": [
+    {
+      "image": "alpine:3.22",
+      "digest": "sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/386",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "nginx:1.28-alpine",
+      "digest": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/386",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "eclipse-temurin:21-jdk",
+      "digest": "sha256:c861c938f5ca89b5f2c22ac53d1dc270a1b029bace4fbccb6aa7966d569656d0",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64",
+        "linux/ppc64le",
+        "linux/s390x",
+        "windows/amd64",
+        "windows/amd64"
+      ]
+    },
+    {
+      "image": "eclipse-temurin:21-jre",
+      "digest": "sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64",
+        "linux/ppc64le",
+        "linux/s390x",
+        "windows/amd64",
+        "windows/amd64"
+      ]
+    },
+    {
+      "image": "maven:3.9.11-eclipse-temurin-21",
+      "digest": "sha256:6fdc855a6ed81d288ca7ca37ac6ff5e9308b612485c0801d70b25a858c83d237",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "redis:7.4-alpine",
+      "digest": "sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/386",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "postgres:17-alpine",
+      "digest": "sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/386",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "python:3.13-alpine",
+      "digest": "sha256:758d04216452bb905dc25d2c34792b88c111eb4306b754a4cabb655293fca8a5",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/386",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "registry:2",
+      "digest": "sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/ppc64le",
+        "linux/s390x"
+      ]
+    },
+    {
+      "image": "hello-world:latest",
+      "digest": "sha256:1e4c05b897a751332ce85c7e9449da2d93514ea2dea6dbb0e2753c9e949b2bfa",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm",
+        "linux/arm64",
+        "linux/386",
+        "linux/ppc64le",
+        "linux/riscv64",
+        "linux/s390x",
+        "windows/amd64",
+        "windows/amd64"
+      ]
+    },
+    {
+      "image": "docker/dockerfile:1",
+      "digest": "sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183",
+      "platforms": [
+        "linux/mips64",
+        "linux/386",
+        "linux/mips",
+        "linux/riscv64",
+        "linux/arm",
+        "linux/s390x",
+        "linux/ppc64le",
+        "linux/amd64",
+        "linux/mips64le",
+        "linux/mipsle",
+        "linux/arm64"
+      ]
+    }
+  ]
+}

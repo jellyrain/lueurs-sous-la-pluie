@@ -1,0 +1,26 @@
+$ node --experimental-vm-modules --test src/utils/content-utils.test.mjs src/utils/module-guide-utils.test.mjs
+(node:23792) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23792) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+✔ same-day series keep their teaching sequence across series boundaries (8.4788ms)
+✔ same-day Java articles start with foundations before libraries and release features (11.3381ms)
+✔ same-day Git articles follow the series order in blog lists (3.322ms)
+✔ article arrows follow the series, including its first and last chapters (4.4367ms)
+✔ pinned posts and newer publication dates retain priority (3.335ms)
+✔ same-date ordering stays deterministic when collections arrive in a different order (4.3628ms)
+(node:14568) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14568) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+✔ reading order groups series before comparing chapter numbers (6.7186ms)
+✔ guides exclude drafts and unrelated categories without changing their input (0.2078ms)
+✔ a topic cannot point to a missing article or a draft (0.2972ms)
+✔ published articles need an index entry and duplicate topic IDs are rejected (0.1058ms)
+✔ articles without sequence numbers follow numbered chapters deterministically (0.1535ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 175.6205

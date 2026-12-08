@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-08",
+  "tool": "image_gen.imagegen",
+  "references": [
+    "docs/cover-art/style-reference.png",
+    "docs/cover-art/git-history-sample.png"
+  ],
+  "contactSheet": "docs/docker/validation/cover-contact-sheet.png",
+  "reviews": [
+    {
+      "slug": "docker/concepts",
+      "cover": "src/content/posts/docker/images/concepts-cover.webp",
+      "scene": "同款花房模型与蓝图",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/installation",
+      "cover": "src/content/posts/docker/images/installation-cover.webp",
+      "scene": "插上台灯并验证亮起",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/containers",
+      "cover": "src/content/posts/docker/images/containers-cover.webp",
+      "scene": "启动模型火车",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/images",
+      "cover": "src/content/posts/docker/images/images-cover.webp",
+      "scene": "分类并保存相片",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/storage",
+      "cover": "src/content/posts/docker/images/storage-cover.webp",
+      "scene": "把花瓶移到新托架",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/networking",
+      "cover": "src/content/posts/docker/images/networking-cover.webp",
+      "scene": "连接两座模型房屋",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/dockerfile",
+      "cover": "src/content/posts/docker/images/dockerfile-cover.webp",
+      "scene": "将蛋糕装入展示盒",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/build-optimization",
+      "cover": "src/content/posts/docker/images/build-optimization-cover.webp",
+      "scene": "只把模型成品放入旅行盒",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/registry",
+      "cover": "src/content/posts/docker/images/registry-cover.webp",
+      "scene": "把模型放上共享陈列架",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/compose",
+      "cover": "src/content/posts/docker/images/compose-cover.webp",
+      "scene": "组装完整模型街区",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/compose-configuration",
+      "cover": "src/content/posts/docker/images/compose-configuration-cover.webp",
+      "scene": "看沙漏等待茶泡好",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/java-web",
+      "cover": "src/content/posts/docker/images/java-web-cover.webp",
+      "scene": "将完成模型放上展台",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/troubleshooting",
+      "cover": "src/content/posts/docker/images/troubleshooting-cover.webp",
+      "scene": "用放大镜检查座钟",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/backup-upgrade",
+      "cover": "src/content/posts/docker/images/backup-upgrade-cover.webp",
+      "scene": "保存画稿与新旧两版画",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/resources",
+      "cover": "src/content/posts/docker/images/resources-cover.webp",
+      "scene": "整理空盒腾出工作空间",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    },
+    {
+      "slug": "docker/security",
+      "cover": "src/content/posts/docker/images/security-cover.webp",
+      "scene": "为展示柜上锁",
+      "fullResolutionReviewed": true,
+      "visibleArmsTracedToShoulders": true,
+      "handAndObjectContactReviewed": true,
+      "thumbnailComparedWithReference": true,
+      "status": "pass"
+    }
+  ]
+}

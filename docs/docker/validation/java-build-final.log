@@ -1,0 +1,37 @@
+Access is denied.
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ---------------------------< demo:notes-web >---------------------------
+[INFO] Building notes-web 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24807 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ notes-web ---
+[INFO] skip non existing resourceDirectory F:\Lueurs Sous La Pluie\outputs\docker-authoring\native-java\src\main\resources
+[INFO]
+[INFO] --- compiler:3.14.0:compile (default-compile) @ notes-web ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug release 21] to target\classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ notes-web ---
+[INFO] skip non existing resourceDirectory F:\Lueurs Sous La Pluie\outputs\docker-authoring\native-java\src\test\resources
+[INFO]
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ notes-web ---
+[INFO] No sources to compile
+[INFO]
+[INFO] --- surefire:3.6.1:test (default-test) @ notes-web ---
+[INFO] No tests to run.
+[INFO]
+[INFO] --- jar:3.5.1:jar (default-jar) @ notes-web ---
+[INFO] Building jar: F:\Lueurs Sous La Pluie\outputs\docker-authoring\native-java\target\app.jar
+[INFO]
+[INFO] --- dependency:3.8.1:copy-dependencies (runtime-dependencies) @ notes-web ---
+[INFO] org.postgresql:postgresql:jar:42.7.7 already exists in destination.
+[INFO] org.checkerframework:checker-qual:jar:3.49.3 already exists in destination.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.777 s
+[INFO] Finished at: 2026-12-08T21:57:49+08:00
+[INFO] ------------------------------------------------------------------------

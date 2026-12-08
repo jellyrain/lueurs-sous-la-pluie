@@ -304,5 +304,21 @@
   "src:content/posts/nginx/images/https-cover.webp": "886d748a686b9e7166",
   "src:content/posts/nginx/images/compression-cache-cover.webp": "ab88948c6867b48781",
   "src:content/posts/nginx/images/access-control-cover.webp": "88717e8d6a689f746e",
-  "src:content/posts/nginx/images/getting-started-cover.webp": "a7858692655bb67d67"
+  "src:content/posts/nginx/images/getting-started-cover.webp": "a7858692655bb67d67",
+  "src:content/posts/docker/images/troubleshooting-cover.webp": "835e5b957580986d66",
+  "src:content/posts/docker/images/storage-cover.webp": "a080858e6762aa796b",
+  "src:content/posts/docker/images/security-cover.webp": "8d6e7a8a665f8b6563",
+  "src:content/posts/docker/images/resources-cover.webp": "9773768f665f9f746a",
+  "src:content/posts/docker/images/registry-cover.webp": "896c6f8c62578c655f",
+  "src:content/posts/docker/images/networking-cover.webp": "97777c8c6967956c63",
+  "src:content/posts/docker/images/java-web-cover.webp": "83615d7f6d7baa7863",
+  "src:content/posts/docker/images/installation-cover.webp": "a794a28c7073a68283",
+  "src:content/posts/docker/images/images-cover.webp": "8d70786d484e8a6467",
+  "src:content/posts/docker/images/dockerfile-cover.webp": "a18694946d6aae7e73",
+  "src:content/posts/docker/images/containers-cover.webp": "8c6869907686956c62",
+  "src:content/posts/docker/images/concepts-cover.webp": "a37e8a936360a97671",
+  "src:content/posts/docker/images/compose-cover.webp": "92737b986d6ea97a6c",
+  "src:content/posts/docker/images/compose-configuration-cover.webp": "7a6677815c5d896061",
+  "src:content/posts/docker/images/build-optimization-cover.webp": "876a78875e5ba07066",
+  "src:content/posts/docker/images/backup-upgrade-cover.webp": "9f787a916a6da87b7c"
 }

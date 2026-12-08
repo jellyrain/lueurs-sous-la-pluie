@@ -1,0 +1,30 @@
+{
+  "origin": "http://127.0.0.1:4349",
+  "base": "/lueurs-sous-la-pluie/",
+  "cases": [
+    {
+      "device": "desktop",
+      "articleResponses": 16,
+      "guideEntries": 16,
+      "seriesEntries": 16,
+      "questionNavigation": true,
+      "categoryNavigation": true,
+      "seriesIndex": true,
+      "articleLinks": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "device": "mobile",
+      "articleResponses": 16,
+      "guideEntries": 16,
+      "seriesEntries": 16,
+      "questionNavigation": true,
+      "categoryNavigation": true,
+      "seriesIndex": true,
+      "articleLinks": true,
+      "noHorizontalOverflow": true
+    }
+  ],
+  "errors": [],
+  "screenshots": "outputs/docker-authoring/screenshots"
+}
