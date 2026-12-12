@@ -1,0 +1,67 @@
+{
+  "articles": [
+    {
+      "slug": "wecom/application",
+      "title": "企业微信：创建应用并完成服务端接入"
+    },
+    {
+      "slug": "wecom/message-push",
+      "title": "企业微信：推送业务消息与文件附件"
+    }
+  ],
+  "sourceBlocks": 6,
+  "covers": [
+    {
+      "name": "application",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "message-push",
+      "width": 1536,
+      "height": 1024
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/mobile-message-code.jpg",
+      "width": 375,
+      "height": 812
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/mobile-attachment-flow.jpg",
+      "width": 375,
+      "height": 812
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/mobile-application.jpg",
+      "width": 375,
+      "height": 812
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/desktop-wecom-overview.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/desktop-message-push.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/desktop-attachment-flow.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/desktop-application.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "docs/wecom-authoring/validation/screenshots/desktop-application-table.jpg",
+      "width": 1265,
+      "height": 712
+    }
+  ]
+}

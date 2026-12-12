@@ -328,5 +328,8 @@
   "src:content/posts/pnpm/images/dependency-fixes-cover.webp": "a883889e7168ac7f6e",
   "src:content/posts/pnpm/images/dependencies-and-scripts-cover.webp": "c4a3a19472719f7b71",
   "src:content/posts/pnpm/images/continuous-integration-cover.webp": "ae8a969d75789e757a",
-  "src:content/posts/pnpm/images/build-permissions-cover.webp": "7f5e59866c7292675e"
+  "src:content/posts/pnpm/images/build-permissions-cover.webp": "7f5e59866c7292675e",
+  "public:examples/wecom/wecom-demo/samples/chart.png": "e1eaefeff3f7dde8ea",
+  "src:content/posts/wecom/images/message-push-cover.webp": "a0818c8766689e736d",
+  "src:content/posts/wecom/images/application-cover.webp": "946e71755456976b69"
 }

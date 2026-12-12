@@ -1,0 +1,11 @@
+$ astro check
+08:41:20 [content] Syncing content
+08:41:20 [WARN] [glob-loader] No files found matching "**/*.md" in directory "src\content\dynamic"
+08:41:20 [WARN] [glob-loader] No files found matching "**/*.{md,mdx}" in directory "src\content\projects"
+08:41:21 [content] Synced content
+08:41:21 [types] Generated 1.15s
+08:41:21 [check] Getting diagnostics for Astro files in F:\Lueurs Sous La Pluie...
+Result (280 files):
+- 0 errors
+- 0 warnings
+- 0 hints

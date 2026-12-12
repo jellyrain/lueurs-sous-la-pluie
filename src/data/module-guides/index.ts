@@ -12,6 +12,7 @@ import { gitGuide, javaGuide, mavenGuide } from "./development";
 import { dockerGuide } from "./docker";
 import { pnpmGuide } from "./pnpm";
 import { linuxGuide, shellGuide, systemDesignGuide } from "./systems";
+import { wecomGuide } from "./wecom";
 import {
 	managementGuide,
 	markdownGuide,
@@ -30,6 +31,7 @@ export const moduleGuides: readonly ModuleGuideDefinition[] = [
 	mavenGuide,
 	pnpmGuide,
 	dockerGuide,
+	wecomGuide,
 	{
 		slug: "nginx",
 		name: "Nginx",

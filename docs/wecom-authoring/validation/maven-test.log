@@ -1,0 +1,50 @@
+Access is denied.
+[INFO] Scanning for projects...
+[INFO] Loaded 24855 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO]
+[INFO] -------------------------< example:wecom-demo >-------------------------
+[INFO] Building wecom-demo 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.3.1:resources (default-resources) @ wecom-demo ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.14.1:compile (default-compile) @ wecom-demo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\classes
+[INFO]
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ wecom-demo ---
+[INFO] skip non existing resourceDirectory F:\Lueurs Sous La Pluie\public\examples\wecom\wecom-demo\src\test\resources
+[INFO]
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ wecom-demo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ wecom-demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running example.wecom.WeComClientTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.556 s -- in example.wecom.WeComClientTest
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jar:3.4.2:jar (default-jar) @ wecom-demo ---
+[INFO] Building jar: F:\Lueurs Sous La Pluie\public\examples\wecom\wecom-demo\target\wecom-demo-1.0.0.jar
+[INFO]
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ wecom-demo ---
+[INFO] Replacing main artifact F:\Lueurs Sous La Pluie\public\examples\wecom\wecom-demo\target\wecom-demo-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to F:\Lueurs Sous La Pluie\public\examples\wecom\wecom-demo\target\wecom-demo-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.701 s
+[INFO] Finished at: 2026-12-12T08:49:48+08:00
+[INFO] ------------------------------------------------------------------------

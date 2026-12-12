@@ -1,0 +1,16 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+logging:
+  level:
+    root: WARN
+wecom:
+  corp-id: ${WECOM_CORP_ID:}
+  secret: ${WECOM_SECRET:}
+  agent-id: ${WECOM_AGENT_ID:0}
+demo:
+  action: check
+  to-user: ${WECOM_TO_USER:}
+  file: ./samples/report.xlsx
+  image: ./samples/chart.png
