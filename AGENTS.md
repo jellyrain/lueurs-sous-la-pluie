@@ -12,6 +12,8 @@ When migrating old notes or checking which ones are already migrated, follow the
 
 Write self-contained tutorials for readers, using concrete problems, complete examples, and clear results. Use the Markdown, regular expression, and XPath articles as writing references. Reader-facing titles, descriptions, body text, captions, and footnotes must not describe the article's migration, consolidation, rewriting, or origins in old notes. Keep source mappings and migration status in internal documentation and non-displayed metadata only.
 
+Do not add standalone demo projects, downloadable source archives, sample attachments, or demo generation and validation files when writing articles unless the user explicitly requests them. Keep necessary API requests and configuration snippets in the article body.
+
 ## Build, Test, and Development Commands
 
 Use `pnpm`; the `preinstall` script enforces it.

@@ -1,9 +1,0 @@
-# 仅示例名称。由部署环境写入真实值；不要把真实密钥提交到仓库。
-WECOM_CORP_ID=replace-with-corp-id
-WECOM_AGENT_ID=replace-with-agent-id
-WECOM_SECRET=replace-with-app-secret
-WECOM_PUBLIC_ORIGIN=https://reports.example.com
-WECOM_LOGIN_USER=replace-with-test-userid
-WECOM_CALLBACK_TOKEN=replace-with-callback-token
-WECOM_CALLBACK_AES_KEY=replace-with-43-character-key
-WECOM_INBOX_JDBC=jdbc:h2:file:/var/lib/wecom-demo/data/callback-inbox

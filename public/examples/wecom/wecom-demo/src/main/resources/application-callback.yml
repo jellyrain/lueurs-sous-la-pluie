@@ -1,5 +1,0 @@
-demo:
-  callback:
-    token: ${WECOM_CALLBACK_TOKEN:}
-    aes-key: ${WECOM_CALLBACK_AES_KEY:}
-    jdbc-url: ${WECOM_INBOX_JDBC:jdbc:h2:file:./data/callback-inbox}

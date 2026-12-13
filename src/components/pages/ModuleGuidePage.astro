@@ -31,7 +31,7 @@ const displayTitle = (postTitle: string) =>
 
 	<section aria-labelledby="quick-reference" class="card-base p-5 md:p-8 mb-4">
 		<h2 id="quick-reference" class="text-2xl font-bold text-90 mb-2">按问题查阅</h2>
-		<p class="text-50 text-sm mb-5">先找问题，再看关键词。点击文章名即可阅读完整示例。</p>
+		<p class="text-50 text-sm mb-5">先找问题，再看关键词。点击文章名即可阅读全文。</p>
 		{groups.length > 1 && (
 			<nav aria-label="按系列定位问题" class="guide-group-links flex flex-wrap gap-2 mb-5">
 				{groups.map((group, index) => <a href={`#topics-${index + 1}`}>{group.name} · {group.entries.length}</a>)}

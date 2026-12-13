@@ -1,4 +1,0 @@
-demo:
-  action: bot-text
-  bot:
-    key: ${WECOM_BOT_KEY:}

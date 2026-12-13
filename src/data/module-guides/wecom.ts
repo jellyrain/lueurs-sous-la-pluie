@@ -6,8 +6,8 @@ export const wecomGuide: ModuleGuideDefinition = {
 	name: "企业微信",
 	category: "企业微信",
 	introduction:
-		"从创建企业内部应用到发送通知、网页登录、接收回调与部署。沿八篇教程完成服务端接入，也可以直接查找通讯录、JS-SDK 和群消息的完整示例。",
-	note: "Java 17+ · Spring Boot · 完整示例与模拟接口测试 · Excel / PDF 附件",
+		"从创建企业内部应用到发送通知、网页登录、接收回调与部署。沿八篇教程梳理接入流程，也可以按问题查找通讯录、JS-SDK 和群消息的接口与配置。",
+	note: "自建应用 · 网页授权 · 消息与文件 · 通讯录 · JS-SDK · 群推送",
 	topics: [
 		topic(
 			"wecom/application",
