@@ -331,5 +331,11 @@
   "src:content/posts/pnpm/images/build-permissions-cover.webp": "7f5e59866c7292675e",
   "public:examples/wecom/wecom-demo/samples/chart.png": "e1eaefeff3f7dde8ea",
   "src:content/posts/wecom/images/message-push-cover.webp": "a0818c8766689e736d",
-  "src:content/posts/wecom/images/application-cover.webp": "946e71755456976b69"
+  "src:content/posts/wecom/images/application-cover.webp": "946e71755456976b69",
+  "src:content/posts/wecom/images/oauth-login-cover.webp": "8f71768b6056b37e6d",
+  "src:content/posts/wecom/images/js-sdk-cover.webp": "9774699b8085a98072",
+  "src:content/posts/wecom/images/group-bot-cover.webp": "927582bc8d81bf8f82",
+  "src:content/posts/wecom/images/directory-sync-cover.webp": "98797e7e5b5799766f",
+  "src:content/posts/wecom/images/deployment-cover.webp": "8365696d515d8d6669",
+  "src:content/posts/wecom/images/callbacks-cover.webp": "937375816059916863"
 }

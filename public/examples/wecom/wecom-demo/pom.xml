@@ -13,6 +13,7 @@
   <version>1.0.0</version>
   <properties>
     <java.version>17</java.version>
+    <demo.build.directory>target</demo.build.directory>
   </properties>
   <dependencies>
     <dependency>
@@ -24,8 +25,14 @@
       <artifactId>spring-boot-starter-test</artifactId>
       <scope>test</scope>
     </dependency>
+    <dependency>
+      <groupId>com.h2database</groupId>
+      <artifactId>h2</artifactId>
+      <scope>runtime</scope>
+    </dependency>
   </dependencies>
   <build>
+    <directory>${demo.build.directory}</directory>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>

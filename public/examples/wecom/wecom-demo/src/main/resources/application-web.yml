@@ -1,0 +1,18 @@
+spring:
+  main:
+    web-application-type: servlet
+server:
+  address: 127.0.0.1
+  port: 8080
+  forward-headers-strategy: none
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        secure: true
+        same-site: lax
+demo:
+  web:
+    public-origin: ${WECOM_PUBLIC_ORIGIN:}
+    member-id: ${WECOM_LOGIN_USER:}

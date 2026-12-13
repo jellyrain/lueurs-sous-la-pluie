@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "packageUrl": "https://unpkg.com/@wecom/jssdk@2.4.4/package.json",
+  "scriptUrl": "https://unpkg.com/@wecom/jssdk@2.4.4",
+  "version": "2.4.4",
+  "main": "dist/wecom.prod.cjs",
+  "unpkg": "dist/wecom.global.prod.js",
+  "status": 200,
+  "contentType": "text/javascript; charset=utf-8",
+  "bytes": 53503,
+  "globalExport": "ww",
+  "method": "Read package metadata and script prefix over HTTPS; no remote script execution or client authorization."
+}

@@ -1,0 +1,11 @@
+✔ requests identity first and scans only after an explicit click (1.1228ms)
+✔ encodes the exact signing URL and strips its fragment (0.496ms)
+✔ keeps the button disabled and does not register SDK when logged out (0.5245ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 105.307

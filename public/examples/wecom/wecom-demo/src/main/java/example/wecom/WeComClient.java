@@ -90,6 +90,37 @@ public final class WeComClient {
         return body;
     }
 
+    public JsonNode identity(String code) {
+        return get("/cgi-bin/auth/getuserinfo", Map.of("code", code));
+    }
+
+    public JsonNode corpTicket() {
+        return get("/cgi-bin/get_jsapi_ticket", Map.of());
+    }
+
+    public JsonNode departments(long root) {
+        return get("/cgi-bin/department/list", Map.of("id", Long.toString(root)));
+    }
+
+    public JsonNode members(long department) {
+        return get("/cgi-bin/user/simplelist", Map.of("department_id", Long.toString(department)));
+    }
+
+    private JsonNode get(String path, Map<String, String> parameters) {
+        JsonNode body = authenticated(token -> http.get().uri(uri -> {
+            uri.path(path).queryParam("access_token", "{token}");
+            var values = new java.util.ArrayList<Object>();
+            values.add(token);
+            for (var entry : parameters.entrySet()) {
+                uri.queryParam(entry.getKey(), "{" + entry.getKey() + "}");
+                values.add(entry.getValue());
+            }
+            return uri.build(values.toArray());
+        }).retrieve().body(JsonNode.class));
+        requireSuccessCode(body);
+        return body;
+    }
+
     public String upload(Path file, String type) throws IOException {
         boolean image = "image".equals(type);
         if (!image && !"file".equals(type)) {

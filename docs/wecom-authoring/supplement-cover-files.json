@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-13",
+  "references": ["docs/cover-art/style-reference.png", "docs/cover-art/git-history-sample.png"],
+  "covers": [
+    {"slug":"oauth-login","source":"exec-4d8fdbe0-84fd-41c4-bc35-f16b29d81f95.png","crop":{"left":300,"top":500,"width":1000,"height":400}},
+    {"slug":"callbacks","source":"exec-9be47165-987d-4f61-8fd4-f9129f25771a.png","crop":{"left":300,"top":350,"width":950,"height":500}},
+    {"slug":"directory-sync","source":"exec-5b4b0634-ee93-47af-af6e-03d94140d111.png","crop":{"left":200,"top":250,"width":1100,"height":650}},
+    {"slug":"js-sdk","source":"exec-ee30d626-ec66-4712-8f88-bfe167ac773a.png","crop":{"left":480,"top":500,"width":800,"height":450}},
+    {"slug":"group-bot","source":"exec-19b41bc4-282e-463d-9962-83570cfeec00.png","crop":{"left":650,"top":50,"width":850,"height":900}},
+    {"slug":"deployment","source":"exec-72d1fec4-75b2-4d0a-ac97-96476c05948f.png","crop":{"left":150,"top":500,"width":1100,"height":420}}
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "slug": "application",
+      "title": "企业微信：创建应用并完成服务端接入",
+      "order": 1,
+      "snippets": [
+        "pom.xml",
+        "src/main/resources/application.yml",
+        "src/main/java/example/wecom/WeComProperties.java",
+        "src/main/java/example/wecom/WeComClient.java",
+        "src/main/java/example/wecom/WeComDemoApplication.java"
+      ],
+      "cover": "src/content/posts/wecom/images/application-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "message-push",
+      "title": "企业微信：推送业务消息与文件附件",
+      "order": 2,
+      "snippets": [
+        "src/main/java/example/wecom/Notifications.java"
+      ],
+      "cover": "src/content/posts/wecom/images/message-push-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "oauth-login",
+      "title": "企业微信：通过网页授权登录业务系统",
+      "order": 3,
+      "snippets": [
+        "src/main/resources/application-web.yml",
+        "src/main/java/example/wecom/web/WebSettings.java",
+        "src/main/java/example/wecom/web/OAuthLogin.java",
+        "src/main/java/example/wecom/web/LoginController.java"
+      ],
+      "cover": "src/content/posts/wecom/images/oauth-login-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "callbacks",
+      "title": "企业微信：接收消息与事件回调",
+      "order": 4,
+      "snippets": [
+        "src/main/java/example/wecom/callback/CallbackCrypto.java",
+        "src/main/java/example/wecom/callback/SafeXml.java",
+        "src/main/java/example/wecom/callback/CallbackInbox.java",
+        "src/main/java/example/wecom/callback/CallbackController.java"
+      ],
+      "cover": "src/content/posts/wecom/images/callbacks-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "directory-sync",
+      "title": "企业微信：查询并同步部门与成员",
+      "order": 5,
+      "snippets": [
+        "src/main/java/example/wecom/DirectorySnapshot.java"
+      ],
+      "cover": "src/content/posts/wecom/images/directory-sync-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "js-sdk",
+      "title": "企业微信：在业务页面调用 JS-SDK",
+      "order": 6,
+      "snippets": [
+        "src/main/java/example/wecom/web/JsSdkSignatures.java",
+        "src/main/java/example/wecom/web/JsSdkController.java",
+        "src/main/resources/static/sdk-demo.html",
+        "src/main/resources/static/sdk-demo.js"
+      ],
+      "cover": "src/content/posts/wecom/images/js-sdk-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "group-bot",
+      "title": "企业微信：用群机器人推送通知与文件",
+      "order": 7,
+      "snippets": [
+        "src/main/java/example/wecom/bot/WebhookClient.java",
+        "src/main/java/example/wecom/bot/BotConfiguration.java"
+      ],
+      "cover": "src/content/posts/wecom/images/group-bot-cover.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "slug": "deployment",
+      "title": "企业微信：部署上线与排查接口故障",
+      "order": 8,
+      "snippets": [
+        "deploy/environment.example",
+        "deploy/wecom-demo.service",
+        "deploy/nginx.conf"
+      ],
+      "cover": "src/content/posts/wecom/images/deployment-cover.webp",
+      "width": 1536,
+      "height": 1024
+    }
+  ],
+  "snippets": 24,
+  "moduleTopics": 8
+}

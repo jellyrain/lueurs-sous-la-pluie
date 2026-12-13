@@ -36,7 +36,7 @@ function zip(entries) {
 		header.writeUInt16LE(20, 4);
 		header.writeUInt16LE(0x800, 6);
 		header.writeUInt16LE(8, 8);
-		header.writeUInt16LE(0x5d8c, 12); // 2026-12-12
+		header.writeUInt16LE(0x5d8d, 12); // 2026-12-13
 		header.writeUInt32LE(crc32(data), 14);
 		header.writeUInt32LE(compressed.length, 18);
 		header.writeUInt32LE(data.length, 22);
@@ -117,6 +117,13 @@ const covers = [
 	["application", "exec-43f629af-8983-488d-a48c-40e7daf0e08c.png"],
 	["message-push", "exec-ea0b253d-ddba-43a5-b598-08463d03ea2c.png"],
 ];
+const supplement = JSON.parse(
+	await fs.readFile(
+		path.join(root, "docs/wecom-authoring/supplement-cover-files.json"),
+		"utf8",
+	),
+);
+covers.push(...supplement.covers.map((cover) => [cover.slug, cover.source]));
 for (const [name, filename] of covers) {
 	const original = path.join(output, `${name}-original.png`);
 	if (generated) await fs.copyFile(path.join(generated, filename), original);
@@ -142,12 +149,19 @@ for (const [name, filename] of covers) {
 		.png()
 		.toFile(path.join(output, `${name}-thumb.png`));
 	await sharp(original)
-		.extract({ left: 240, top: 230, width: 900, height: 730 })
+		.extract(
+			supplement.covers.find((cover) => cover.slug === name)?.crop ?? {
+				left: 240,
+				top: 230,
+				width: 900,
+				height: 730,
+			},
+		)
 		.png()
 		.toFile(path.join(output, `${name}-hands.png`));
 }
 
-for (const name of ["application", "message-push"]) {
+for (const [name] of covers) {
 	const file = path.join(root, `src/content/posts/wecom/${name}.md`);
 	try {
 		let article = await fs.readFile(file, "utf8");
@@ -158,11 +172,18 @@ for (const name of ["application", "message-push"]) {
 		]) {
 			const filename = match[1];
 			const source = await fs.readFile(path.join(example, filename), "utf8");
-			const language = filename.endsWith(".java")
-				? "java"
-				: filename.endsWith(".xml")
-					? "xml"
-					: "yaml";
+			const extension = path.extname(filename);
+			const language =
+				{
+					".java": "java",
+					".xml": "xml",
+					".html": "html",
+					".js": "javascript",
+					".yml": "yaml",
+					".conf": "nginx",
+					".service": "ini",
+					".example": "ini",
+				}[extension] ?? "text";
 			article = article.replace(
 				match[0],
 				`<!-- example:start ${filename} -->\n\n\`\`\`${language} title="${filename.split("/").at(-1)}"\n${source.trimEnd()}\n\`\`\`\n\n<!-- example:end -->`,
@@ -179,7 +200,11 @@ async function collect(folder, prefix = "wecom-demo") {
 	for (const entry of (await fs.readdir(folder, { withFileTypes: true })).sort(
 		(a, b) => a.name.localeCompare(b.name),
 	)) {
-		if (entry.name === "target") continue;
+		if (
+			["target", "data", ".env"].includes(entry.name) ||
+			entry.name.startsWith(".env.")
+		)
+			continue;
 		const file = path.join(folder, entry.name);
 		const name = `${prefix}/${entry.name}`;
 		if (entry.isDirectory()) entries.push(...(await collect(file, name)));
@@ -193,5 +218,5 @@ await fs.writeFile(
 	zip(sources),
 );
 console.log(
-	`Prepared 2 covers, 3 sample attachments, ${sources.length} project files and downloadable ZIP.`,
+	`Prepared ${covers.length} covers, 3 sample attachments, ${sources.length} project files and downloadable ZIP.`,
 );

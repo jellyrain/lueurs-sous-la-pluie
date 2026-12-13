@@ -15,7 +15,7 @@ showLicense: false
 
 这篇先创建一个“业务通知”自建应用，再用 Java 查询它的详情，确认配置和网络可以配合工作。[下一篇](../message-push/)在同一项目里发送文本、卡片、图片和文件附件。
 
-示例使用 **Java 17 及以上、Maven 3.6.3 及以上、Spring Boot 3.5.16**，版本要求见 [Spring Boot 系统要求](https://docs.spring.io/spring-boot/3.5/system-requirements.html)。这是一个命令行形式的 Spring Boot 程序，执行后退出；其中的客户端可以直接放进常驻的业务服务。
+示例使用 **Java 17 及以上、Maven 3.6.3 及以上、Spring Boot 3.5.16**，版本要求见 [Spring Boot 系统要求](https://docs.spring.io/spring-boot/3.5/system-requirements.html)。项目默认以命令行形式执行后退出；后面的[网页登录](../oauth-login/)与[事件回调](../callbacks/)通过独立配置启用 Web 服务。
 
 ## 先确定应用和接收对象
 
@@ -57,7 +57,7 @@ showLicense: false
 
 ## 下载并构建完整项目
 
-下载[完整示例项目](/lueurs-sous-la-pluie/examples/wecom/wecom-demo.zip)，解压后进入 `wecom-demo`。项目已经包含两篇文章的代码、模拟接口测试，以及可以推送的 Excel、PDF 和 PNG 示例文件。
+下载[完整示例项目](/lueurs-sous-la-pluie/examples/wecom/wecom-demo.zip)，解压后进入 `wecom-demo`。项目包含本系列的完整代码、模拟接口测试，以及可以推送的 Excel、PDF 和 PNG 示例文件。
 
 ```text
 wecom-demo/
@@ -72,9 +72,18 @@ wecom-demo/
     │   │   ├── WeComDemoApplication.java
     │   │   ├── WeComProperties.java
     │   │   ├── WeComClient.java
-    │   │   └── Notifications.java
-    │   └── resources/application.yml
-    └── test/java/example/wecom/WeComClientTest.java
+    │   │   ├── Notifications.java
+    │   │   ├── DirectorySnapshot.java
+    │   │   ├── web/
+    │   │   ├── callback/
+    │   │   └── bot/
+    │   └── resources/
+    │       ├── application.yml
+    │       ├── application-web.yml
+    │       ├── application-callback.yml
+    │       ├── application-bot.yml
+    │       └── static/
+    └── test/
 ```
 
 构建并运行测试：
@@ -105,6 +114,7 @@ POM 固定示例使用的 Spring Boot 版本，避免只写一个无法复现的
   <version>1.0.0</version>
   <properties>
     <java.version>17</java.version>
+    <demo.build.directory>target</demo.build.directory>
   </properties>
   <dependencies>
     <dependency>
@@ -116,8 +126,14 @@ POM 固定示例使用的 Spring Boot 版本，避免只写一个无法复现的
       <artifactId>spring-boot-starter-test</artifactId>
       <scope>test</scope>
     </dependency>
+    <dependency>
+      <groupId>com.h2database</groupId>
+      <artifactId>h2</artifactId>
+      <scope>runtime</scope>
+    </dependency>
   </dependencies>
   <build>
+    <directory>${demo.build.directory}</directory>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>
@@ -326,6 +342,37 @@ public final class WeComClient {
         return body;
     }
 
+    public JsonNode identity(String code) {
+        return get("/cgi-bin/auth/getuserinfo", Map.of("code", code));
+    }
+
+    public JsonNode corpTicket() {
+        return get("/cgi-bin/get_jsapi_ticket", Map.of());
+    }
+
+    public JsonNode departments(long root) {
+        return get("/cgi-bin/department/list", Map.of("id", Long.toString(root)));
+    }
+
+    public JsonNode members(long department) {
+        return get("/cgi-bin/user/simplelist", Map.of("department_id", Long.toString(department)));
+    }
+
+    private JsonNode get(String path, Map<String, String> parameters) {
+        JsonNode body = authenticated(token -> http.get().uri(uri -> {
+            uri.path(path).queryParam("access_token", "{token}");
+            var values = new java.util.ArrayList<Object>();
+            values.add(token);
+            for (var entry : parameters.entrySet()) {
+                uri.queryParam(entry.getKey(), "{" + entry.getKey() + "}");
+                values.add(entry.getValue());
+            }
+            return uri.build(values.toArray());
+        }).retrieve().body(JsonNode.class));
+        requireSuccessCode(body);
+        return body;
+    }
+
     public String upload(Path file, String type) throws IOException {
         boolean image = "image".equals(type);
         if (!image && !"file".equals(type)) {
@@ -431,21 +478,28 @@ import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
+import org.springframework.boot.web.context.WebServerApplicationContext;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Profile;
 import org.springframework.core.env.Environment;
 import org.springframework.http.client.JdkClientHttpRequestFactory;
 import org.springframework.web.client.RestClient;
 
 @SpringBootApplication
-@EnableConfigurationProperties(WeComProperties.class)
 public class WeComDemoApplication {
     public static void main(String[] args) {
-        try (var context = SpringApplication.run(WeComDemoApplication.class, args)) {
-            // 命令执行完即退出，不启动对外的消息推送 HTTP 入口。
-        }
+        var context = SpringApplication.run(WeComDemoApplication.class, args);
+        if (!(context instanceof WebServerApplicationContext)) context.close();
     }
 
+    @Configuration(proxyBeanMethods = false)
+    @Profile("!bot")
+    @EnableConfigurationProperties(WeComProperties.class)
+    static class ApplicationCredentials { }
+
     @Bean
+    @Profile("!bot")
     WeComClient weComClient(WeComProperties properties) {
         var jdk = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5)).build();
         var factory = new JdkClientHttpRequestFactory(jdk);
@@ -456,14 +510,23 @@ public class WeComDemoApplication {
     }
 
     @Bean
+    @Profile("!bot")
     Notifications notifications(WeComClient client, WeComProperties properties) {
         return new Notifications(client, properties.agentId());
     }
 
     @Bean
-    ApplicationRunner demo(WeComClient client, Notifications notifications, Environment env) {
+    @Profile("!web & !bot")
+    ApplicationRunner demo(WeComClient client, Notifications notifications, WeComProperties properties, Environment env) {
         return args -> {
             String action = env.getProperty("demo.action", "check");
+            if ("directory".equals(action)) {
+                long root = Long.parseLong(env.getRequiredProperty("demo.department-id"));
+                var snapshot = new DirectorySnapshot(client, properties.corpId(), Clock.systemUTC())
+                        .save(root, Path.of(env.getProperty("demo.snapshot", "./data/directory.json")));
+                System.out.printf("快照完成：%d 个部门，%d 位成员%n", snapshot.departments().size(), snapshot.members().size());
+                return;
+            }
             if ("check".equals(action)) {
                 JsonNode application = client.application();
                 System.out.printf("应用可调用：%s（agentid=%d）%n",
@@ -477,7 +540,7 @@ public class WeComDemoApplication {
                         URI.create(env.getRequiredProperty("demo.url")));
                 case "file" -> notifications.file(users, Path.of(env.getRequiredProperty("demo.file")));
                 case "image" -> notifications.image(users, Path.of(env.getRequiredProperty("demo.image")));
-                default -> throw new IllegalArgumentException("demo.action 可选 check、text、card、file、image");
+                default -> throw new IllegalArgumentException("demo.action 可选 check、text、card、file、image、directory");
             };
             System.out.println("接口已接受请求；msgid=" + result.path("msgid").asText("未返回"));
             checkRecipients(result);

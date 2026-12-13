@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "credentials": "fake only; no external API requests or redirects followed",
+  "checks": [
+    {
+      "name": "default-cli",
+      "passed": true,
+      "expectedRejection": "demo.action 可选"
+    },
+    {
+      "name": "bot-cli",
+      "passed": true,
+      "expectedRejection": "bot 模式可选"
+    },
+    {
+      "name": "healthz",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "/api/me",
+      "passed": true,
+      "status": 401
+    },
+    {
+      "name": "/api/jssdk/config",
+      "passed": true,
+      "status": 401
+    },
+    {
+      "name": "/api/jssdk/signature?url=https%3A%2F%2Freports.example.com%2Fsdk-demo.html",
+      "passed": true,
+      "status": 401
+    },
+    {
+      "name": "login redirect and secure cookie",
+      "passed": true,
+      "status": 302
+    },
+    {
+      "name": "packaged static SDK page",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "name": "callback verification",
+      "passed": true,
+      "rejectedStatus": 403,
+      "validStatus": 200,
+      "exactPlainEcho": true
+    },
+    {
+      "name": "signed callback delivery and duplicate",
+      "passed": true,
+      "status": 200,
+      "deliveries": 2
+    }
+  ]
+}
