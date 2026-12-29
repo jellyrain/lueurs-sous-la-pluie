@@ -336,5 +336,20 @@
   "src:content/posts/wecom/images/group-bot-cover.webp": "927582bc8d81bf8f82",
   "src:content/posts/wecom/images/directory-sync-cover.webp": "98797e7e5b5799766f",
   "src:content/posts/wecom/images/deployment-cover.webp": "8365696d515d8d6669",
-  "src:content/posts/wecom/images/callbacks-cover.webp": "937375816059916863"
+  "src:content/posts/wecom/images/callbacks-cover.webp": "937375816059916863",
+  "src:content/posts/wsl/images/vscode-cover.webp": "805d62a77c7fa67971",
+  "src:content/posts/wsl/images/troubleshooting-cover.webp": "8361667a544b8a6058",
+  "src:content/posts/wsl/images/terminal-cover.webp": "987c83977d738c706f",
+  "src:content/posts/wsl/images/systemd-cover.webp": "7b5d6bb4897a795754",
+  "src:content/posts/wsl/images/resources-cover.webp": "a4807f80605dae8378",
+  "src:content/posts/wsl/images/network-cover.webp": "8a6265926768875c56",
+  "src:content/posts/wsl/images/location-cover.webp": "9076837f5e5e916862",
+  "src:content/posts/wsl/images/intro-cover.webp": "937574a18591a87f6d",
+  "src:content/posts/wsl/images/install-cover.webp": "8a6c6fb0969f906960",
+  "src:content/posts/wsl/images/git-ssh-cover.webp": "9a7a82795c5f936964",
+  "src:content/posts/wsl/images/files-cover.webp": "8d727a8a6055b08579",
+  "src:content/posts/wsl/images/docker-cover.webp": "8d696a89698a735c71",
+  "src:content/posts/wsl/images/configuration-cover.webp": "74535c8561629d7369",
+  "src:content/posts/wsl/images/commands-cover.webp": "8f6b6e704f4f815b5a",
+  "src:content/posts/wsl/images/backup-cover.webp": "9f807b836364997672"
 }

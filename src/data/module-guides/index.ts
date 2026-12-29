@@ -19,6 +19,7 @@ import {
 	regexGuide,
 	xpathGuide,
 } from "./writing-and-management";
+import { wslGuide } from "./wsl";
 
 export const moduleGuides: readonly ModuleGuideDefinition[] = [
 	gitGuide,
@@ -27,6 +28,7 @@ export const moduleGuides: readonly ModuleGuideDefinition[] = [
 	xpathGuide,
 	linuxGuide,
 	shellGuide,
+	wslGuide,
 	javaGuide,
 	mavenGuide,
 	pnpmGuide,
